@@ -6,6 +6,27 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Запорожская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1795968125,
+      "source_text": "29.11.2026 19:02 МСК\nОсипенко И близлежащие Опасность по БПЛА"
+    },
     "Донецкая Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -28,6 +49,30 @@
     }
   },
   "cities": [
+    {
+      "key": "осипенко|запорожская область",
+      "name": "Осипенко",
+      "lat": 46.919104,
+      "lon": 36.821647999999996,
+      "region": "Запорожская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1795968125,
+      "source_text": "29.11.2026 19:02 МСК\nОсипенко И близлежащие Опасность по БПЛА"
+    },
     {
       "key": "часов яр|донецкая народная республика",
       "name": "Часов Яр",
@@ -128,6 +173,14 @@
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 310202,
+      "text": "Осипенко\nИ близлежащие\nОпасность по БПЛА\nИ далее на восток\nЗапорожская область РФ",
+      "ts": 1795968125,
+      "time_label": "29.11.2026 19:02 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 310201,
       "text": "Дорогие наши друзья!\n❤️\n❤️\n❤️\nОгромное Вам спасибо за поддержку нашей деятельности!\nЖелающие выразить благодарность и поддержку могут перейти по ссылке:\n👇\n👇\n👇\nhttps://pay.cloudtips.ru/p/f2a9c1d8\n❤️\n❤️\n❤️\nЕщё раз огромное спасибо!",
@@ -759,14 +812,6 @@
       "time_label": "29.11.2026 11:42 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 310131,
-      "text": "Светлодарск, Дебальцево и близлежащие\nОпасность по БПЛА\nДНР",
-      "ts": 1795940823,
-      "time_label": "29.11.2026 11:27 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -776,15 +821,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1795967846,
-  "last_event_at": "2026-11-29T15:57:26Z",
-  "fetched_at": "2026-11-29T16:00:04.312311Z",
+  "timestamp": 1795968125,
+  "last_event_at": "2026-11-29T16:02:05Z",
+  "fetched_at": "2026-11-29T16:10:03.575682Z",
   "poll_interval_sec": 40,
   "meta": {
-    "generated_at": "2026-11-29T16:00:04.312311Z",
-    "source_age_seconds": 158,
-    "city_count": 4,
-    "region_count": 1,
+    "generated_at": "2026-11-29T16:10:03.575682Z",
+    "source_age_seconds": 478,
+    "city_count": 5,
+    "region_count": 2,
     "feed_count": 80
   }
 }
