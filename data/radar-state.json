@@ -58,16 +58,16 @@
       "mvsh": false,
       "mvshDim": false,
       "fpv": false,
-      "rocket": true,
-      "rocket_level": true,
-      "aviation": true,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#dc2626",
+      "fill": "#d8c06a",
       "last_event_ts": 1795948945,
-      "source_text": "29.11.2026 11:58 МСК\nЛДНР Запорожская область РФ Авиационная ракетно бомбовая опасность\n\n29.11.2026 13:42 МСК\nТрасса Р-280 Мелитополь - Приазовское - Приморск тревога по БПЛА Запорожская область РФ"
+      "source_text": "29.11.2026 13:42 МСК\nТрасса Р-280 Мелитополь - Приазовское - Приморск тревога по БПЛА Запорожская область РФ"
     },
     "Херсонская область": {
       "bpla": false,
@@ -144,14 +144,14 @@
       "fpv": false,
       "rocket": true,
       "rocket_level": true,
-      "aviation": true,
+      "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#dc2626",
       "last_event_ts": 1795946657,
-      "source_text": "29.11.2026 13:04 МСК\nКраснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск. Ракетная опасность ЛНР\n\n29.11.2026 11:58 МСК\nЛДНР Запорожская область РФ Авиационная ракетно бомбовая опасность\n\n29.11.2026 11:50 МСК\nЛисичанск ЛНР Опасность по БПЛА"
+      "source_text": "29.11.2026 13:04 МСК\nКраснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск. Ракетная опасность ЛНР\n\n29.11.2026 11:50 МСК\nЛисичанск ЛНР Опасность по БПЛА"
     },
     "Брянская область": {
       "bpla": false,
@@ -184,16 +184,16 @@
       "mvsh": false,
       "mvshDim": false,
       "fpv": false,
-      "rocket": true,
-      "rocket_level": true,
-      "aviation": true,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#dc2626",
+      "fill": "#d8c06a",
       "last_event_ts": 1795947463,
-      "source_text": "29.11.2026 11:58 МСК\nЛДНР Запорожская область РФ Авиационная ракетно бомбовая опасность\n\n29.11.2026 13:17 МСК\nДКАД, Донецк и близлежащие Опасность по БПЛА ДНР"
+      "source_text": "29.11.2026 13:17 МСК\nДКАД, Донецк и близлежащие Опасность по БПЛА ДНР"
     },
     "Курская область": {
       "bpla": false,
@@ -795,14 +795,14 @@
       "source_text": "29.11.2026 13:04 МСК\nКраснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск. Ракетная опасность ЛНР"
     },
     {
-      "key": "фрунзе|луганская народная республика",
-      "name": "Фрунзе",
-      "lat": 48.669061,
-      "lon": 38.756295,
-      "region": "Луганская Народная Республика",
+      "key": "одесская область",
+      "name": "Одесская область",
+      "lat": 46.484207,
+      "lon": 30.731689,
+      "region": null,
       "bpla": false,
       "bplaDim": false,
-      "danger": true,
+      "danger": false,
       "attention": false,
       "uab": false,
       "uabDim": false,
@@ -813,10 +813,15 @@
       "rocket_level": false,
       "aviation": false,
       "pvo": false,
-      "bplaLaunchAnim": false,
+      "bplaLaunchAnim": true,
       "fill": "#ea580c",
-      "last_event_ts": 1795906509,
-      "source_text": "29.11.2026 01:55 МСК\nФрунзе Юбилейное Луганск и близлежащие Тревога по БПЛА"
+      "last_event_ts": null,
+      "bplaLaunchTo": {
+        "to": {
+          "kind": "region",
+          "name": "Автономная Республика Крым"
+        }
+      }
     },
     {
       "key": "акимовка|запорожская область",
@@ -1375,6 +1380,22 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 310159,
+      "text": "Запуски БПЛА от Одесской области в направлении Крыма\nТарханкут готовность к объявлению тревоги к 14:15 и далее по нарастающей",
+      "ts": 1795949928,
+      "time_label": "29.11.2026 13:58 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 310158,
+      "text": "Николаевская область выходы БПЛА в море в направлении Крыма",
+      "ts": 1795949851,
+      "time_label": "29.11.2026 13:57 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 310157,
       "text": "Трасса Р-280\nМелитополь - Приазовское - Приморск тревога по БПЛА\nЗапорожская область РФ",
@@ -1998,22 +2019,6 @@
       "time_label": "29.11.2026 07:19 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 97045,
-      "text": "Московская область, Тульская область, Рязанская область, Республика Татарстан - отбой опасности по БПЛА.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1795925489,
-      "time_label": "29.11.2026 07:11 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 111617,
-      "text": "Рязанская область\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1795925442,
-      "time_label": "29.11.2026 07:10 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -2023,13 +2028,13 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1795948945,
-  "last_event_at": "2026-11-29T10:42:25Z",
-  "fetched_at": "2026-11-29T10:50:04.140660Z",
+  "timestamp": 1795949928,
+  "last_event_at": "2026-11-29T10:58:48Z",
+  "fetched_at": "2026-11-29T11:00:04.223402Z",
   "poll_interval_sec": 35,
   "meta": {
-    "generated_at": "2026-11-29T10:50:04.140660Z",
-    "source_age_seconds": 459,
+    "generated_at": "2026-11-29T11:00:04.223402Z",
+    "source_age_seconds": 76,
     "city_count": 43,
     "region_count": 10,
     "feed_count": 80
