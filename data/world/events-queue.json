@@ -933,14 +933,14 @@
    "found_at": "2026-11-16T19:26:33Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-15-bab-mandeb-houthis-control",
@@ -979,14 +979,14 @@
    "found_at": "2026-11-16T19:26:33Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 3,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-15-houthi-missiles-riyadh-eastern-province",
@@ -1020,14 +1020,14 @@
    "found_at": "2026-11-16T19:26:33Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-16-hormuz-tanker-khasab-disabled",
@@ -1097,14 +1097,14 @@
    "found_at": "2026-11-17T03:25:39Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "duplicate:2026-11-15-iran-petrol-card-restrictions"
+   "reject_reason": "schema, duplicate:2026-11-15-iran-petrol-card-restrictions"
   },
   {
    "id": "2026-11-15-third-us-carrier-iran-blockade",
@@ -1133,14 +1133,14 @@
    "found_at": "2026-11-17T03:25:39Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
-   "verdict": "ready",
-   "reject_reason": null,
+   "verdict": "rejected",
+   "reject_reason": "schema",
    "notified_at": "2026-11-17T03:34:36Z"
   },
   {
@@ -1211,14 +1211,14 @@
    "found_at": "2026-11-17T11:26:27Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-17-bali-fuel-queues",
@@ -1938,5 +1938,5 @@
    "reject_reason": "dead_url"
   }
  ],
- "validated_at": "2026-11-29T19:34:40Z"
+ "validated_at": "2026-11-30T03:34:37Z"
 }
