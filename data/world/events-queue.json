@@ -892,14 +892,14 @@
    "found_at": "2026-11-16T19:26:33Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-15-arabian-gulf-al-dhannah-struck",
@@ -1061,14 +1061,14 @@
    "found_at": "2026-11-17T03:25:39Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-15-iran-petrol-sale-restrictions",
@@ -1170,14 +1170,14 @@
    "found_at": "2026-11-17T03:25:39Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-15-hormuz-supertanker-mine-sinking",
@@ -2010,5 +2010,5 @@
    "reject_reason": "нужен второй независимый издатель"
   }
  ],
- "validated_at": "2026-11-30T19:33:56Z"
+ "validated_at": "2026-12-01T03:34:38Z"
 }
