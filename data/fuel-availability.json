@@ -1,14 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T17:29:40Z",
-    "rotation_pass": "01.12 (142-я волна, 2026-12-01T17:29:40Z): ротация 12 самых старых регионов — Дагестан, Ульяновская, Рязанская, Тюменская, Тыва, Тверская, ХМАО-Югра, Омская, Владимирская, Томская, Брянская, Алтайский край; по каждому был отдельный поиск. Горячие факты 29.11–01.12: «Газпром нефть» вернула лимиты по России (60 л на обычных АЗС, 40 л на автоматических, ДТ без ограничений); Новак признал дефицит, кабмин продлил запрет экспорта авиакеросина до 31.03.2027; Севастополь — топливо на 38 из 40 АЗС, лимит «полный бак + 20 л» с 19.11; Челябинская — внеочередной топливный штаб 30.11; Свердловская — Паслер признал простои «Лукойла» и допустил очереди; Нижний Новгород — новые очереди 01.12; Тамбовская — 189 из 214 АЗС; Краснодар — 105 АЗС, Сочи — 49; Удмуртия — перебои на 35 из 68 АЗС по сводке сервиса отметок. Биржа: АИ-95 69 940 ₽/т (24.11), зимний ДТ 80 620 ₽/т (27.11), АИ-92 64 460 ₽/т (27.11).",
+    "generated_at": "2026-12-02T05:24:05Z",
+    "rotation_pass": "02.12 (143-я волна, 2026-12-02T05:24:05Z): ротация 12 самых старых регионов — Мурманская, Марий Эл, Забайкальский край, Белгородская, Донецкая, Луганская, Псковская, Калмыкия, Орловская, Костромская, Калининградская, Карелия; по каждому был отдельный поиск. Горячие факты 01–02.12: сводка 01.12 по югу — Крым: льготный бензин 92 по 99 ₽, 95 по 100 ₽ с ограничениями, ДТ в достатке, лимит «полный бак или 20 л в канистру», очереди из-за закупок под генераторы и шторма; Севастополь — полный бак + 20 л в канистры, регулярные поставки; Сочи — 50 АЗС, все сорта; на М4 в Подмосковье часть «Роснефтей» пустует, в Воронежской 92/95 почти везде, в Липецкой и Тульской часть АЗС только с ДТ. Биржевых котировок свежее 27.11 не найдено, блок exchange не менялся.",
     "data_mode": "ОЦЕНКА / ESTIMATE",
     "confidence": "Данные о статусе сетей АЗС, лимитах, очередях и ценах — из открытых источников (региональные СМИ, пресс-релизы сетей, биржевые сводки СПбМТСБ, WebSearch результаты). Не official.",
     "refresh_seconds": 240,
     "agent": "agent:fuel-availability",
     "updated_by": "agent:fuel-availability",
-    "last_rotation_pass": "2026-12-01T17:29:40Z",
+    "last_rotation_pass": "2026-12-02T05:24:05Z",
     "update_notes": [
+      {
+        "date": "2026-12-02T05:24:05Z",
+        "action": "rotation_143_websearch_12old_6hot",
+        "regions_updated": 21,
+        "hot_topics_searches": 6,
+        "message": "143-я волна (02.12): горячие поиски (лимиты «Газпром нефть», Москва/М4, Крым/Севастополь, СПбМТСБ, «Лукойл»/«Роснефть») + ротация 12 самых старых регионов, по каждому был отдельный поиск. Фактами 01.12 обновлены: Республика Крым, Севастополь, Краснодарский край (Сочи 50 АЗС), Москва, Московская, Воронежская, Липецкая, Тульская, Ростовская. 12 регионов ротации (Мурманская, Марий Эл, Забайкальский, Белгородская, Донецкая, Луганская, Псковская, Калмыкия, Орловская, Костромская, Калининградская, Карелия) — свежих сообщений по лимитам/очередям/ценам нет, updated по факту проверки. Биржа: котировок свежее 27.11 не найдено, exchange без изменений."
+      },
       {
         "date": "2026-12-01T17:29:40Z",
         "action": "rotation_142_websearch_12old_12hot",
@@ -55,6 +62,12 @@
     "policy_events": [
       {
         "date": "2026-12-01T00:00:00Z",
+        "region": "Республика Крым",
+        "text": "01.12 власти Крыма подтвердили: льготный бензин отпускается по фиксированным ценам — АИ-92 по 99 ₽/л, АИ-95 по 100 ₽/л, но с ограничениями отпуска; дизельного топлива достаточно. Действует ограничение «полный бак или не более 20 л в канистру», очереди связаны с закупками топлива под генераторы.",
+        "source_url": "https://www.tourprom.ru/news/90721"
+      },
+      {
+        "date": "2026-12-01T00:00:00Z",
         "region": "Российская Федерация",
         "text": "01.12 «Газпром нефть» вернула лимиты на продажу бензина на АЗС по России: 60 л на стандартных заправках, 40 л на автоматических, дизельное топливо отпускается без ограничений. Власти Петербурга рекомендовали нефтекомпаниям ограничить отпуск 30 л бензина и 50 л ДТ.",
         "source_url": "https://t.me/oil_capital/27130"
@@ -94,12 +107,6 @@
         "region": "Российская Федерация",
         "text": "23.11 в России разрешили выпуск и продажу бензина класса «Евро-2» — требование к экологическому классу топлива временно снижено на фоне дефицита.",
         "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOS0tZmx6OWpmRzExQ2xINV9MMzhJcUlqdXNac0I2dk1mbDU5OXFpX2RYTEpmdFBINHRzdXN0U0xnRHVERklheTNWcWdSbHJ0U05IVk9feG5tUG15NjFPNVUtYi1kdnJQd3BRamtRbGJSZWt2b2lkVVlFZ3lYV25NV0s0LWNiVTlXUGpMOGNKZ1JQQkhlNDdXSUZSY1E?oc=5"
-      },
-      {
-        "date": "2026-11-24T00:00:00Z",
-        "region": "Российская Федерация",
-        "text": "Вице-премьер Новак поручил заранее выявлять проблемы с поставками топлива в регионы; логистические цепочки проанализируют для устранения ограничений. 23.11 регионы почти договорились с независимыми АЗС о сдерживании цен.",
-        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jY3R0M0dQZkphNU44ZWU4Vkl4QlFCMklBY3g1bFl0Rzk0ZTRoUVBZLTVmNTRCQTZobnZjMDRZeHdLc3dqeDhaWURQZzFLb2JlVFJ1TFRac0U4YjRwX0lVcDlDZlNCZU9o?oc=5"
       }
     ]
   },
@@ -226,7 +233,7 @@
       "lat": 61.79,
       "lon": 34.35,
       "level": "limited",
-      "updated": "2026-11-22T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Роснефть",
@@ -496,7 +503,7 @@
       "lat": 68.97,
       "lon": 33.08,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Лукойл/Газпромнефть/Роснефть",
@@ -520,7 +527,7 @@
       "lat": 56.63,
       "lon": 47.89,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Крупные сети",
@@ -603,7 +610,7 @@
       "lat": 55.75,
       "lon": 37.62,
       "level": "limited",
-      "updated": "2026-12-01T17:29:40Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Роснефть",
@@ -638,6 +645,7 @@
       "ai95_price_rub": 70.0,
       "diesel_price_rub": 75.0,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://t.me/oil_capital/27130",
         "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRzBDZ0lJQlV0RHpSQkZjVzVZRjFKeUwzaEhUbjBDaElSZ0xlUURqNE9XZ2VHODZIYVFieEM2T09DR2VfRW1vbEptcVBiVF92bVozc3dIbFVfNU9JUnFmU21QeDY0RVZSb1p1cUpwSXFkTWdwd3pRVQ?oc=5",
         "https://www.tourprom.ru/news/90539/",
@@ -645,7 +653,7 @@
         "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLWJfZE15WG9wWThaQ1hnRUF1NzZEZ3VuelVvaTBsNDdIMkFSLW1VWGlWWGMyNHNjQTVmTnFQWnRESTEzYnRmTm1rRjQ0UGQ4VjRiZEZnQ0FaamdrN3dXTjRWYXRwLWFmRlFib2hrZVpnM2h5a0NqOEVqSjVFYjlJUExnaldkY0dEUDk3S052SzBhUmtZM0V3U0F1QjRPSHZ2bENwdkY1TUdQeTlXMk9OR0NRN0pNUzBwVWdaWlIwTVBkOGlhMzZIY0NkVDM5R0pYeEE?oc=5",
         "https://news.google.com/rss/articles/CBMiSkFVX3lxTFByTXFjcUtpSDdqbHBwRWNzdkgzTkhZN0N0dHB1Sy1OVTlrZm1ZSVZWY3N6NDB5dkdWQVg5X0pSSm50cVBoeFpaMFZR?oc=5"
       ],
-      "note": "01.12: «Газпром нефть» вернула лимиты — 60 л на обычных АЗС и 40 л на автоматических, ДТ без ограничений. «Роснефть» держит 30 л бензина, «Лукойл» — 20 л. Полный ассортимент в городе по-прежнему только на «Нефтьмагистрали» и «Тебойле»."
+      "note": "01.12: «Газпром нефть» вернула лимиты — 60 л на обычных АЗС и 40 л на автоматических, ДТ без ограничений. «Роснефть» держит 30 л бензина, «Лукойл» — 20 л. По сводке водителей 01.12 в городе отмечены пустующие АЗС «Роснефти» и «Лукойла»; полный ассортимент — на «Нефтьмагистрали» и «Тебойле»."
     },
     {
       "region": "Башкортостан",
@@ -700,7 +708,7 @@
       "lat": 51.66,
       "lon": 39.21,
       "level": "strained",
-      "updated": "2026-12-01T17:29:40Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Роснефть",
@@ -721,6 +729,7 @@
       "ai95_price_rub": 87.25,
       "diesel_price_rub": 86.02,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://iznanka.news/articles/Poslednee/V-Rossii-vnov-dorozhaet-toplivo-i-rastut-ocheredi-na-AZS.html",
         "https://voronej.bezformata.com/listnews/ocheredi-za-benzinom/166393345",
         "https://bloknot-voronezh.ru/news/situatsiyu-s-benzinom-popytayutsya-naladit-cherez--2001595",
@@ -730,7 +739,7 @@
         "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RMzEtMlI4TzFQY3lwNkpJcHN0WWJEcDdMVWNwRTBqZ2d4UjNtRC1xX1kxNW1XbGJVaEp0R3BQTGt3OTkxeDJsM0FOWHFVX1gtM1M3R3JGQQ?oc=5",
         "https://www.tourprom.ru/news/90539/"
       ],
-      "note": "30.11–01.12: в Воронеже на части АЗС вновь выстраиваются очереди, топливо расходуется быстро; по сводкам водителей 01.12 перебои сохраняются, а водители Business FM подтвердили очереди. На «Роснефти» лимит 30 л. Дефицит в области планируют покрывать импортом."
+      "note": "30.11–01.12: в Воронеже на части АЗС вновь выстраиваются очереди, на «Роснефти» лимит 30 л. По сводкам водителей 01.12 на М4 в области бензин 92 и 95 есть почти везде; дефицит в области планируют покрывать импортом."
     },
     {
       "region": "Свердловская область",
@@ -789,7 +798,7 @@
       "lat": 52.03,
       "lon": 113.5,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Neftemarket / БРК / Роснефть",
@@ -838,7 +847,7 @@
       "lat": 45.04,
       "lon": 38.98,
       "level": "limited",
-      "updated": "2026-12-01T17:29:40Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Роснефть",
@@ -853,12 +862,20 @@
           "level": "strained",
           "limit_l": null,
           "note": "30.11: 105 работающих АЗС — АИ-92 на 88, АИ-95 на 72, АИ-100 на 15, ДТ на 102; четыре АЗС временно не отпускают топливо, шесть закрыты на ремонт или ребрендинг."
+        },
+        {
+          "name": "Сочи (50 АЗС)",
+          "status": "open",
+          "level": "strained",
+          "limit_l": null,
+          "note": "01.12: 50 АЗС, все сорта в наличии — АИ-95 на 36, АИ-92 на 35, ДТ на 38, СУГ на 13."
         }
       ],
       "queues_hours": 0.5,
       "ai95_price_rub": 75.0,
       "diesel_price_rub": 80.0,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://www.rosbalt.ru/news/2026-11-30/novak-priznal-defitsit-na-azs-snova-ocheredi-chto-proishodit-na-toplivnom-rynke-rossii-5745613",
         "https://yugtimes.com/news/117929/",
         "https://www.tourprom.ru/news/90625/",
@@ -868,7 +885,7 @@
         "https://www.tourprom.ru/news/90539/",
         "https://www.tourprom.ru/news/90457/"
       ],
-      "note": "30.11: в Краснодаре работают 105 АЗС — АИ-92 на 88, АИ-95 на 72, АИ-100 на 15, ДТ на 102; четыре не отпускают топливо, шесть закрыты на ремонт или ребрендинг. В Сочи 49 заправок: АИ-92 на 34, АИ-95 на 36, АИ-100 на 15, ДТ на 38, СУГ на 13. Лимиты «Роснефти» 30/50 л сохраняются."
+      "note": "01.12: в Сочи работают 50 АЗС — АИ-92 на 35, АИ-95 на 36, АИ-100 на 15, ДТ на 38, СУГ на 13; все сорта в наличии. В Краснодаре 30.11 работали 105 АЗС (АИ-92 на 88, АИ-95 на 72, АИ-100 на 15, ДТ на 102). Лимиты «Роснефти» 30/50 л сохраняются."
     },
     {
       "region": "Ингушетия",
@@ -901,7 +918,7 @@
       "lat": 54.2,
       "lon": 37.3,
       "level": "limited",
-      "updated": "2026-11-24T05:40:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Роснефть",
@@ -929,19 +946,20 @@
       "ai95_price_rub": 86.29,
       "diesel_price_rub": 85.0,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://www.tourprom.ru/news/90548/",
         "https://www.tourprom.ru/news/90539/",
         "https://newstula.ru/fn_1989316.html",
         "https://tulapressa.ru/2026/10/litr-tulskogo-benzina-ai-95-odin-iz-samyx-dorogostoyashhix-v-cfo/"
       ],
-      "note": "23.11: по сводкам с М4 «Дон» полный ассортимент топлива в области есть только на «Нефтьмагистрали» и «Тебойле», на остальных сетях АИ-95 и дизель «через раз». Лимит «Роснефти» 30 л с 07.11 сохраняется; на пути к Владикавказу заправляться советуют заранее на М4."
+      "note": "23.11: по сводкам с М4 «Дон» полный ассортимент есть только на «Нефтьмагистрали» и «Тебойле», на остальных сетях АИ-95 и дизель «через раз». 01.12 на М4 в области часть АЗС только с ДТ или не работает. Лимит «Роснефти» 30 л с 07.11 сохраняется."
     },
     {
       "region": "Севастополь",
       "lat": 44.6,
       "lon": 33.5,
       "level": "limited",
-      "updated": "2026-12-01T17:29:40Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "АТАН",
@@ -962,6 +980,7 @@
       "ai95_price_rub": 100.0,
       "diesel_price_rub": 100.0,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://driff.ru/fuel-dynamics/sevastopol",
         "https://eadaily.com/ru/news/2026/11/19/skupayut-po-dvesti-i-dazhe-pyatsot-litrov-v-sevastopole-vernuli-limity-na-azs",
         "https://www.tourprom.ru/news/90625/",
@@ -971,7 +990,7 @@
         "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRS1NMHBkenIzek1DN2RZRU94Ui1vdksyeU82M1lrUWNldnZKSC1nclU0a2VZWHA5VzhzWGhtMl9PbFFmMUh4Q0wzMlF2NGxHREUwVG8yUGk0MHRUQVFmWkRmanhTT1N4LWk1OXVzcVZDVEl3dmgzZ2xDUk5ZWkl4Q0g3NksxVlBN?oc=5",
         "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVBwdWMtalEtRTVONzdLTEp1cXZCaDVKN3hheXg2NjRtZl9WM1BfQ3pySGE4SEZCYllnYlpWTms5VWN3WkFnVEc0UjJLcXg2cnl6UGlsSGJTYjZxclNMOWNqdVFoZi1hQnBEejBoYmk0cmdEb0JhS0Juc2M2TzQwcm05UmM3RlBIV2ZrZFZnUkM?oc=5"
       ],
-      "note": "30.11: по сводке сервиса цен топливо есть на 38 из 40 АЗС с данными, ограничения отмечены на двух. С 19.11 на «АТАН» и «ТЭС» действует лимит «полный бак + 20 л в канистры», введённый после закупок по 200–500 л; у заправок образуются очереди. Цена — около 100 ₽/л."
+      "note": "01.12: действуют правила равного доступа — заправка в бак плюс 20 л в канистры, поставки идут регулярно. С 19.11 лимит на «АТАН» и «ТЭС» сохраняется, у заправок образуются очереди; цена около 100 ₽/л."
     },
     {
       "region": "Татарстан",
@@ -1012,7 +1031,7 @@
       "lat": 55.5,
       "lon": 37.5,
       "level": "limited",
-      "updated": "2026-12-01T17:29:40Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Лукойл",
@@ -1047,11 +1066,12 @@
       "ai95_price_rub": 84.73,
       "diesel_price_rub": 83.52,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://t.me/oil_capital/27130",
         "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRzBDZ0lJQlV0RHpSQkZjVzVZRjFKeUwzaEhUbjBDaElSZ0xlUURqNE9XZ2VHODZIYVFieEM2T09DR2VfRW1vbEptcVBiVF92bVozc3dIbFVfNU9JUnFmU21QeDY0RVZSb1p1cUpwSXFkTWdwd3pRVQ?oc=5",
         "https://www.m24.ru/news/09112026/962236"
       ],
-      "note": "01.12: «Газпром нефть» вернула лимит 60 л на обычных АЗС и 40 л на автоматических, «Роснефть» держит 30/50 л, у «Лукойла» ограничений нет. Все 53 АЗС сети «Трасса» с 09.11 не работают."
+      "note": "01.12: по сводке водителей на отдельных «Роснефтях» в области топливо отсутствует уже несколько дней, у части АЗС ведущих сетей ограничен выбор марок; трасса М4 проходима при заправках каждые 150 км, очереди 0–2 машины. «Газпром нефть» — 60/40 л, «Роснефть» — 30/50 л, у «Лукойла» ограничений нет. Все 53 АЗС сети «Трасса» с 09.11 не работают."
     },
     {
       "region": "Магаданская область",
@@ -1315,7 +1335,7 @@
       "lat": 50.6,
       "lon": 36.6,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Лукойл/Роснефть/Gazprom",
@@ -1579,7 +1599,7 @@
       "lat": 47.23,
       "lon": 39.72,
       "level": "limited",
-      "updated": "2026-11-26T17:29:20Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Роснефть",
@@ -1607,6 +1627,8 @@
       "ai95_price_rub": 71.25,
       "diesel_price_rub": 76.5,
       "source_urls": [
+        "https://rostovnadonu.bezformata.com/listnews/ocheredi-na-azs-v/166367088",
+        "https://www.tourprom.ru/news/90721",
         "https://www.tourprom.ru/news/90625/",
         "https://vpravda.ru/ekonomika/na-volgogradskih-azs-podorozhali-dva-vida-benzina-i-dizel-240413/",
         "https://www.bfm.ru/news/625004",
@@ -1618,7 +1640,7 @@
         "https://www.tourprom.ru/news/90432/",
         "https://www.donnews.ru/limity-na-otpusk-benzina-vvela-rosneft-v-rostovskoy-oblasti"
       ],
-      "note": "26.11: на «Роснефти» второй день держится лимит 50 л с запретом канистр (на трассе — до 50 л); на «Лукойле» южного участка М4 всё чаще отсутствует АИ-95. По данным Росстата за 17–23.11, АИ-92 в области стоил 74,93 ₽/л — на 5,92 ₽ дороже, чем в Волгоградской области."
+      "note": "26.11: на «Роснефти» держится лимит 50 л с запретом канистр (на трассе — до 50 л), на «Лукойле» южного участка М4 всё чаще отсутствует АИ-95. 28.11 у поворота на Аксай снова фиксировали очереди на АЗС. 01.12 по сводкам водителей на М4 в сторону Ростова топливо есть не на каждой станции, очереди 0–2 машины."
     },
     {
       "region": "Северная Осетия - Алания",
@@ -1698,7 +1720,7 @@
       "lat": 44.7,
       "lon": 34.3,
       "level": "severe",
-      "updated": "2026-11-26T17:29:20Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "АТАН",
@@ -1719,6 +1741,7 @@
       "ai95_price_rub": 100.0,
       "diesel_price_rub": 100.0,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://www.tourprom.ru/news/90625/",
         "https://ura.news/news/1053147700",
         "https://www.bfm.ru/news/625094",
@@ -1729,7 +1752,7 @@
         "https://intent.press/ru/news/obshchestvo/2026/v-krymu-snova-defitsit-benzina-na-azs-vvodiat-kartochki/",
         "https://www.tourprom.ru/news/90342/"
       ],
-      "note": "26.11: график соцпродаж — «АТАН» с 08:00 (АИ-92, АИ-95, ДТ), «ТЭС» с 14:00 (АИ-95, ДТ по «Тавриде»), с 15:00 в районах и городах, с 17:00 в Ялте; лимит 20 л в бак, канистры запрещены, наличные. Цена не выше 100 ₽/л. Вечером 26.11 Крым и Севастополь полностью обесточены из-за аварии на энергообъектах за пределами регионов — работа части АЗС зависит от резервного питания."
+      "note": "01.12: льготный бензин — АИ-92 по 99 ₽/л, АИ-95 по 100 ₽/л, отпуск с ограничениями; дизельного топлива достаточно (техника работает). Действует прежний лимит — полный бак или не более 20 л в канистру. Очереди связаны с закупками топлива под генераторы, паромные переправы временно приостановлены штормом."
     },
     {
       "region": "Челябинская область",
@@ -2077,7 +2100,7 @@
       "lat": 48.02,
       "lon": 37.8,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "ДНР (все сети)",
@@ -2101,7 +2124,7 @@
       "lat": 48.57,
       "lon": 39.3,
       "level": "critical",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "ЛНР (все сети)",
@@ -2125,7 +2148,7 @@
       "lat": 57.82,
       "lon": 28.33,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Сургутнефть / Лукойл / Роснефть",
@@ -2150,7 +2173,7 @@
       "lat": 46.31,
       "lon": 44.27,
       "level": "calm",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Элиста (город)",
@@ -2357,7 +2380,7 @@
       "lat": 52.97,
       "lon": 36.07,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Газпром",
@@ -2443,7 +2466,7 @@
       "lat": 57.76,
       "lon": 40.93,
       "level": "limited",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Федеральные сети и независимые",
@@ -2498,7 +2521,7 @@
       "lat": 54.71,
       "lon": 20.51,
       "level": "calm",
-      "updated": "2026-11-18T17:30:00Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Лукойл/Сургут/R&N",
@@ -2545,7 +2568,7 @@
       "lat": 52.61,
       "lon": 39.57,
       "level": "limited",
-      "updated": "2026-11-26T17:29:20Z",
+      "updated": "2026-12-02T05:24:05Z",
       "networks": [
         {
           "name": "Роснефть",
@@ -2566,6 +2589,7 @@
       "ai95_price_rub": 69.0,
       "diesel_price_rub": 93.0,
       "source_urls": [
+        "https://www.tourprom.ru/news/90721",
         "https://newslipetsk.ru/fn_2002742.html",
         "https://www.tourprom.ru/news/90548/",
         "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UZzZOY2FQMW9KaW5yMElQMlNEZ1dQR2FmQUktM0lPcTd3d3VNX3dLaGdOS0JoX3A2bmlrU2Z5QW41T2FISkFzU3dfX2x1ZGFjU3B1TmNKRQ?oc=5",
@@ -2573,7 +2597,7 @@
         "https://lipeck.bezformata.com/listnews/v-regione-16-sentyabrya/163804033",
         "https://www.kommersant.ru/doc/8862601"
       ],
-      "note": "25.11 в Липецке из-за снегопада водители снова заправлялись впрок — у колонок скапливались очереди из нескольких машин. Бензин всех видов в продаже есть, ограничение 30 л действует только на «Роснефти» по решению компании."
+      "note": "25.11 в Липецке из-за снегопада водители заправлялись впрок — у колонок скапливались очереди. 01.12 на М4 в области часть АЗС отдаёт только дизель или не работает; лимит 30 л действует на «Роснефти»."
     }
   ]
 }
