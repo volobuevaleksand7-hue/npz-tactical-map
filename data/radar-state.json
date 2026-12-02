@@ -108,8 +108,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796209854,
-      "source_text": "02.12.2026 14:10 МСК\nМелитопольский район Запорожская область РФ опасность по БПЛА сохраняется\n\n01.12.2026 16:36 МСК\nТрасса Р-280 Опасность по МВШ со сбросами Запорожская область РФ"
+      "last_event_ts": 1796210372,
+      "source_text": "02.12.2026 14:19 МСК\nР-280 Акимовка и близлежащие Опасность по БПЛА Запорожская область РФ\n\n01.12.2026 16:36 МСК\nТрасса Р-280 Опасность по МВШ со сбросами Запорожская область РФ"
     },
     "Херсонская область": {
       "bpla": false,
@@ -261,7 +261,7 @@
     "Воронежская область": {
       "bpla": false,
       "bplaDim": false,
-      "attention": false,
+      "attention": true,
       "danger": false,
       "uab": false,
       "uabDim": false,
@@ -275,9 +275,9 @@
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1796206387,
-      "source_text": "02.12.2026 13:13 МСК\nКурская область Воронежская область Опасность по БПЛА"
+      "fill": "#e8e4c4",
+      "last_event_ts": 1796210385,
+      "source_text": "02.12.2026 14:19 МСК\nВоронежская область отбой опасности по БПЛА переходим в режим повышенного внимания"
     },
     "Адыгея": {
       "bpla": false,
@@ -517,30 +517,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1796199881,
       "source_text": "02.12.2026 11:24 МСК\nПантелеймоновка, Корсунь, Енакиево, Ждановка и близлежащие Опасность по БПЛА сохраняется, ещё фиксации ДНР"
-    },
-    {
-      "key": "счастье|луганская народная республика",
-      "name": "Счастье",
-      "lat": 48.73784,
-      "lon": 39.23047,
-      "region": "Луганская Народная Республика",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796167336,
-      "source_text": "02.12.2026 02:22 МСК\nСчастье Луганск И близлежащие Тревога по БПЛА ЛНР"
     },
     {
       "key": "стаханов|луганская народная республика",
@@ -923,8 +899,8 @@
       "pvo": false,
       "bplaLaunchAnim": false,
       "fill": "#ea580c",
-      "last_event_ts": 1796202459,
-      "source_text": "02.12.2026 12:07 МСК\nДорожное направление Акимовка - Приазовское Опасность по БПЛА Запорожская область РФ"
+      "last_event_ts": 1796210372,
+      "source_text": "02.12.2026 14:19 МСК\nР-280 Акимовка и близлежащие Опасность по БПЛА Запорожская область РФ"
     },
     {
       "key": "черниговка|запорожская область",
@@ -1531,6 +1507,22 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 311300,
+      "text": "Воронежская область\nотбой опасности по БПЛА\nпереходим в режим повышенного внимания",
+      "ts": 1796210385,
+      "time_label": "02.12.2026 14:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 311299,
+      "text": "Р-280\nАкимовка и близлежащие\nОпасность по БПЛА\nЗапорожская область РФ",
+      "ts": 1796210372,
+      "time_label": "02.12.2026 14:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 311298,
       "text": "Трехизбенка курсом на Луганск\nОпасность по БПЛА Хорнет\nЛНР",
@@ -2154,22 +2146,6 @@
       "time_label": "02.12.2026 10:10 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 311211,
-      "text": "Полтавка ДНР ракетная опасность",
-      "ts": 1796195380,
-      "time_label": "02.12.2026 10:09 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 311210,
-      "text": "Черниговка Черниговский район Запорожская область РФ\nТревога по БПЛА и близлежащие",
-      "ts": 1796195282,
-      "time_label": "02.12.2026 10:08 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2179,14 +2155,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796210003,
-  "last_event_at": "2026-12-02T11:13:23Z",
-  "fetched_at": "2026-12-02T11:20:04.123596Z",
+  "timestamp": 1796210385,
+  "last_event_at": "2026-12-02T11:19:45Z",
+  "fetched_at": "2026-12-02T11:30:04.564202Z",
   "poll_interval_sec": 35,
   "meta": {
-    "generated_at": "2026-12-02T11:20:04.123596Z",
-    "source_age_seconds": 401,
-    "city_count": 42,
+    "generated_at": "2026-12-02T11:30:04.564202Z",
+    "source_age_seconds": 619,
+    "city_count": 41,
     "region_count": 14,
     "feed_count": 80
   }
