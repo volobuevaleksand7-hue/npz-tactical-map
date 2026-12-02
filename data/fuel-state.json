@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T04:20:00Z",
+    "generated_at": "2026-12-02T06:27Z",
     "data_mode": "ОЦЕНКА / ESTIMATE",
     "confidence": "Статусы и даты — из открытых новостей (Meduza/Moscow Times/The Bell/Kyiv Independent/Ukrainska Pravda/Reuters/Bloomberg/Euronews/GlobalPetrolPrices/Peak Oil News/CNN/FDD/RFE-RL/Business Recorder/Kyiv Independent/Pravda.com.ua/Al Jazeera/ABC News/S&P Global/The Moscow Times/RFE/RL/Kyiv Post/Novaya Gazeta Europe). Объёмы и баланс внутр./экспорт — расчётная оценка по паспортным мощностям и импортным данным. Точных real-time данных по остаткам топлива публично не существует.",
     "disclaimer": "Не является официальной/разведывательной информацией. OSINT-агрегация для аналитики. Все текстовые описания состояния и цифры — оценки на основе открытых источников.",
     "refresh_seconds": 300,
-    "updated_by": "agent:fuel-market"
+    "updated_by": "agent:strike-pipeline"
   },
   "national_balance": {
     "refining_capacity_total_mt_year": 338.6,
@@ -128,10 +128,10 @@
       "status": "down",
       "status_since": "2026-04-16",
       "est_output_pct": 0,
-      "damage": "Атака беспилотников на портовую инфраструктуру Туапсе. Оперативный штаб Краснодарского края подтвердил атаку, повреждение портовой инфраструктуры и возгорание. По данным Reuters, порт приостановил экспорт нефтепродуктов, а местный НПЗ на следующий день полностью остановил переработку из-за повреждений порта.",
+      "damage": "По сообщениям местных жителей, над Туапсе ночью пролетели не менее девяти ударных дронов, после чего раздались взрывы в разных районах города и пригорода. OSINT-каналы предварительно называли целью порт или нефтетерминал; официальных комментариев о повреждениях не поступало.",
       "note": "Экспортно ориентированный завод с единственной установкой первичной переработки АВТ-12 (12 млн т/год); товарных автобензина и низкосернистого дизтоплива для внутреннего рынка не выпускает. Остановлен с 16 апреля 2026, официальных сроков возобновления нет. Прежняя запись о статусе с 2 ноября 2026 года опиралась на материал 2024 года и заменена.",
-      "source_url": "https://news.liga.net/politics/news/ukrainskaya-ataka-ostanovila-eksport-nefteproduktov-iz-tuapse-i-rabotu-npz-reuters",
-      "confidence": "confirmed"
+      "source_url": "https://korrespondent.net/world/russia/4837089-drony-atakuuit-npz-v-krasnodarskom-krae-OSINT",
+      "confidence": "rumored"
     },
     {
       "id": "kuibyshev",
@@ -397,10 +397,10 @@
       "status": "down",
       "status_since": "2026-11-18",
       "est_output_pct": 0,
-      "damage": "16 ноября Генштаб ВСУ сообщил о поражении установок первичной переработки АТ-4, АТ-5 и АТ-6; в ночь на 17–18 ноября удары повторились — на Ильском НПЗ поражены резервуары хранения, возгорание сохранялось. Власти Краснодарского края сообщили о четырёх пострадавших при падении обломков на двух промышленных объектах в Северском районе; цели — Ильский и Афипский НПЗ — названы по данным Astra.",
+      "damage": "В ночь на 2 декабря жители Северского района и Туапсе сообщали о взрывах; мониторинговые каналы предварительно называли целью Ильский НПЗ. Официального подтверждения поражения предприятия от властей или компании нет.",
       "note": "Завод остановлен с 16 ноября, повторные удары 17–18 ноября не позволили возобновить переработку. Мощность — 6,6 млн т/год, более 6 млн т нефти в год по проекту.",
-      "source_url": "https://english.nv.ua/russian-war/ukraine-strikes-ilsky-and-afipsky-oil-refineries-damaging-units-and-tanks-50660348.html",
-      "confidence": "confirmed"
+      "source_url": "https://informator.ua/ru/drony-massirovanno-atakovali-rossiyu-porazheny-npz-neftebaza-i-port",
+      "confidence": "rumored"
     },
     {
       "id": "slavyansk",
@@ -1270,6 +1270,16 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-12-02",
+      "text": "Удар по Туапсинский НПЗ (Туапсе): По сообщениям местных жителей, над Туапсе ночью пролетели не менее девяти ударных дронов, после чего",
+      "source_url": "https://korrespondent.net/world/russia/4837089-drony-atakuuit-npz-v-krasnodarskom-krae-OSINT"
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Удар по Ильский НПЗ (Ильский (Северский район)): В ночь на 2 декабря жители Северского района и Туапсе сообщали о взрывах; мониторинговые каналы пред",
+      "source_url": "https://informator.ua/ru/drony-massirovanno-atakovali-rossiyu-porazheny-npz-neftebaza-i-port"
+    },
     {
       "date": "2026-12-01",
       "text": "Топливный рынок: оптовый индекс АИ-95 на СПбМТСБ за неделю к 27 ноября снизился на 2,16% до 70 015 руб/т, АИ-92 подорожал на 1,35%, зимнее дизтопливо — на 4,62% до 84 708 руб/т",
