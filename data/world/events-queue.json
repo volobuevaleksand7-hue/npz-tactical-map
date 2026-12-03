@@ -1288,14 +1288,14 @@
    "found_at": "2026-11-18T19:23:46Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-17-hormuz-tara-gas-lpg-tanker-abandoned",
@@ -1549,14 +1549,14 @@
    "found_at": "2026-11-20T19:20:15Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-20-houthi-evacuation-saudi-red-sea-ports",
@@ -2131,71 +2131,7 @@
    },
    "verdict": "rejected",
    "reject_reason": "dead_url"
-  },
-  {
-   "id": "2026-12-01-hormuz-two-tankers-mine-fire",
-   "occurred_at": "2026-12-01",
-   "type": "attack_shipping",
-   "region": "middle_east",
-   "status": "reported",
-   "title": "Два танкера загорелись после подрыва на минах в Ормузском проливе",
-   "summary": "По сообщению ВМС Корпуса стражей исламской революции, поздно вечером 1 декабря два танкера подорвались на минах в Ормузском проливе и загорелись: один — близ оманского порта Хасаб, другой — в восточной части пролива. Сведения о пострадавших не приводятся, независимого подтверждения нет.",
-   "fuel_effect": "На фоне этих сообщений Brent 2 декабря торговался около $96,2 за баррель (+1,49%), WTI — около $87,96 (+1,79%), по данным OilPrice.",
-   "title_en": "Two tankers catch fire after striking mines in Strait of Hormuz",
-   "summary_en": "According to the Islamic Revolutionary Guard Corps Navy, late on 1 December two tankers struck mines in the Strait of Hormuz and caught fire: one near Oman's port of Khasab and the other in the eastern part of the strait. No casualty information was given, and there is no independent confirmation.",
-   "fuel_effect_en": "Amid these reports, Brent traded near $96.2 per barrel on 2 December (+1.49%) and WTI near $87.96 (+1.79%), according to OilPrice.",
-   "lat": 26.4,
-   "lon": 56.4,
-   "precision": "zone",
-   "radius_km": 70,
-   "photo": null,
-   "sources": [
-    {
-     "publisher": "OilPrice.com",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
-     "date": "2026-12-02"
-    },
-    {
-     "publisher": "Ship & Bunker",
-     "url": "https://shipandbunker.com/news/world/757055-oil-gains-as-iran-sabre-rattling-intensifies-but-hormuz-flows-remain-intact",
-     "date": "2026-12-02"
-    }
-   ],
-   "found_at": "2026-12-03T03:26:36Z",
-   "agent": "world-events"
-  },
-  {
-   "id": "2026-12-02-japan-non-hormuz-crude-law",
-   "occurred_at": "2026-12-02",
-   "type": "other",
-   "region": "east_asia",
-   "status": "confirmed",
-   "title": "Парламент Японии принял закон о поддержке поставок нефти в обход Ормузского пролива",
-   "summary": "2 декабря парламент Японии принял закон, по которому компании, закупающие нефть маршрутами в обход Ормузского пролива, получат финансовую поддержку через государственную структуру для покрытия повышенных расходов. Об этом сообщило агентство Kyodo News; закон одобрен верхней палатой на фоне стремления Токио снизить зависимость от ближневосточной нефти в условиях войны с Ираном.",
-   "fuel_effect": "Влияние не оценено.",
-   "title_en": "Japan's parliament passes law to support crude imports bypassing Strait of Hormuz",
-   "summary_en": "On 2 December Japan's parliament enacted a law under which companies buying crude oil via routes other than the Strait of Hormuz will receive financial support through a government-linked entity to cover higher costs. The law, reported by Kyodo News and approved by the upper house, comes as Tokyo seeks to reduce its reliance on Middle Eastern oil amid the war with Iran.",
-   "fuel_effect_en": "Impact not assessed.",
-   "lat": 35.68,
-   "lon": 139.75,
-   "precision": "point",
-   "radius_km": 0,
-   "photo": null,
-   "sources": [
-    {
-     "publisher": "Ship & Bunker",
-     "url": "https://shipandbunker.com/news/apac/171267-japan-passes-law-to-provide-financial-support-for-crude-imports-outside-strait-of-hormuz",
-     "date": "2026-12-02"
-    },
-    {
-     "publisher": "SAFETY4SEA",
-     "url": "https://safety4sea.com/japan-passes-law-to-subsidize-oil-shipments-bypassing-strait-of-hormuz/",
-     "date": "2026-12-02"
-    }
-   ],
-   "found_at": "2026-12-03T03:26:36Z",
-   "agent": "world-events"
   }
  ],
- "validated_at": "2026-12-02T19:33:17Z"
+ "validated_at": "2026-12-03T03:34:39Z"
 }
