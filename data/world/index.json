@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:41:32Z",
+ "generated_at": "2026-12-04T07:39:38Z",
  "methodology_version": "0.2",
  "brand": {
   "short": "ИТН",
@@ -8,21 +8,21 @@
   "en": "Fuel Tension Index"
  },
  "world": {
-  "value": 64,
-  "level": "crisis",
-  "level_ru": "кризис",
-  "delta_1d": 0,
+  "value": 79,
+  "level": "critical",
+  "level_ru": "критично",
+  "delta_1d": 15,
   "coverage": 1.0,
   "regions_missing": []
  },
  "regions": {
   "north_america": {
    "name": "Северная Америка",
-   "value": 67,
-   "level": "crisis",
-   "level_ru": "кризис",
-   "delta_1d": 0,
-   "coverage": 0.65,
+   "value": 82,
+   "level": "critical",
+   "level_ru": "критично",
+   "delta_1d": 15,
+   "coverage": 0.5,
    "weight_world": 0.24,
    "components": [
     {
@@ -37,11 +37,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 19.0,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0002% (7-дн. среднее; p19 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
@@ -101,11 +101,11 @@
   },
   "east_asia": {
    "name": "Восточная Азия и АТР",
-   "value": 75,
+   "value": 92,
    "level": "critical",
    "level_ru": "критично",
-   "delta_1d": 0,
-   "coverage": 0.8,
+   "delta_1d": 17,
+   "coverage": 0.65,
    "weight_world": 0.3,
    "components": [
     {
@@ -120,11 +120,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 0.0,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
@@ -184,11 +184,11 @@
   },
   "europe": {
    "name": "Европа",
-   "value": 57,
+   "value": 68,
    "level": "crisis",
    "level_ru": "кризис",
-   "delta_1d": 0,
-   "coverage": 0.95,
+   "delta_1d": 11,
+   "coverage": 0.8,
    "weight_world": 0.15,
    "components": [
     {
@@ -203,11 +203,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 0.0,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
@@ -267,11 +267,11 @@
   },
   "middle_east": {
    "name": "Ближний Восток",
-   "value": 71,
-   "level": "crisis",
-   "level_ru": "кризис",
-   "delta_1d": 0,
-   "coverage": 0.65,
+   "value": 92,
+   "level": "critical",
+   "level_ru": "критично",
+   "delta_1d": 21,
+   "coverage": 0.5,
    "weight_world": 0.09,
    "components": [
     {
@@ -286,11 +286,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 0.0,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
@@ -350,11 +350,11 @@
   },
   "south_asia": {
    "name": "Южная Азия",
-   "value": 78,
+   "value": 92,
    "level": "critical",
    "level_ru": "критично",
-   "delta_1d": 0,
-   "coverage": 0.65,
+   "delta_1d": 14,
+   "coverage": 0.5,
    "weight_world": 0.07,
    "components": [
     {
@@ -369,11 +369,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 32.1,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0005% (7-дн. среднее; p32 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
@@ -433,11 +433,11 @@
   },
   "latin_america": {
    "name": "Латинская Америка",
-   "value": 30,
+   "value": 39,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": 0,
-   "coverage": 0.65,
+   "delta_1d": 9,
+   "coverage": 0.5,
    "weight_world": 0.07,
    "components": [
     {
@@ -452,11 +452,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 0.0,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
@@ -516,11 +516,11 @@
   },
   "russia_cis": {
    "name": "Россия и СНГ",
-   "value": 42,
-   "level": "tense",
-   "level_ru": "напряжённо",
-   "delta_1d": 0,
-   "coverage": 0.65,
+   "value": 55,
+   "level": "crisis",
+   "level_ru": "кризис",
+   "delta_1d": 13,
+   "coverage": 0.5,
    "weight_world": 0.04,
    "components": [
     {
@@ -535,11 +535,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 0.0,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
@@ -599,11 +599,11 @@
   },
   "africa": {
    "name": "Африка",
-   "value": 32,
+   "value": 42,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": 0,
-   "coverage": 0.65,
+   "delta_1d": 10,
+   "coverage": 0.5,
    "weight_world": 0.04,
    "components": [
     {
@@ -618,11 +618,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": 0.0,
+     "score": null,
      "weight": 0.15,
-     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 137 дн.)",
-     "as_of": "2026-12-03",
-     "source": "GDELT DOC 2.0"
+     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
+     "as_of": null,
+     "source": null
     },
     {
      "id": "retail",
