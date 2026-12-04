@@ -192,8 +192,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796369581,
-      "source_text": "04.12.2026 10:33 МСК\nГорловка и близлежащие Опасность по БПЛА и ФПВ сохраняется, ещё фиксации ДНР\n\n04.12.2026 08:46 МСК\nБелицкое, Родинское и близлежащие Опасность по БПЛА Баба Яга ДНР"
+      "last_event_ts": 1796370033,
+      "source_text": "04.12.2026 10:40 МСК\nУглегорск, Карло, Енакиево и близлежащие Опасность по БПЛА сохраняется, ещё фиксации ДНР Особое внимание на дорогах!\n\n04.12.2026 08:46 МСК\nБелицкое, Родинское и близлежащие Опасность по БПЛА Баба Яга ДНР"
     },
     "Курская область": {
       "bpla": false,
@@ -213,8 +213,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796343201,
-      "source_text": "04.12.2026 03:13 МСК\nВсего противник запустил более 500 БПЛА. Основная масса ушла на Рязанскую область, Республику Мордовия, курс на Нижегородскую область. Соседи от Нижегородской области: Владимирская область, Ивановская область, Чувашская Республика - соблюдаем меры предосторожности при БПЛА. Брянская область, Курская область, Белгородская область, Воронежская область - опасность по БПЛА сохраняется, возможно появл…"
+      "last_event_ts": 1796370268,
+      "source_text": "04.12.2026 10:44 МСК\nОт Коренево в направлении Льгов - Густомой Опасность по БПЛА Курская область"
     }
   },
   "cities": [
@@ -488,9 +488,9 @@
       "lat": 48.31488,
       "lon": 38.27179,
       "region": "Донецкая Народная Республика",
-      "bpla": false,
+      "bpla": true,
       "bplaDim": false,
-      "danger": true,
+      "danger": false,
       "attention": false,
       "uab": false,
       "uabDim": false,
@@ -503,8 +503,8 @@
       "pvo": false,
       "bplaLaunchAnim": false,
       "fill": "#ea580c",
-      "last_event_ts": 1796364892,
-      "source_text": "04.12.2026 09:14 МСК\nГорловка, Углегорск и близлежащие Тревога по БПЛА и возможным ФПВ ДНР"
+      "last_event_ts": 1796370033,
+      "source_text": "04.12.2026 10:40 МСК\nУглегорск, Карло, Енакиево и близлежащие Опасность по БПЛА сохраняется, ещё фиксации ДНР Особое внимание на дорогах!"
     },
     {
       "key": "пантелеймоновка|донецкая народная республика",
@@ -651,6 +651,30 @@
       "source_text": "04.12.2026 09:09 МСК\nТрасса Р280 Приазовское Приморск Луначарское Осипенко Опасность по БПЛА Запорожская область РФ"
     },
     {
+      "key": "коренево|курская область",
+      "name": "Коренево",
+      "lat": 51.41065,
+      "lon": 34.90008,
+      "region": "Курская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796370268,
+      "source_text": "04.12.2026 10:44 МСК\nОт Коренево в направлении Льгов - Густомой Опасность по БПЛА Курская область"
+    },
+    {
       "key": "севастополь|севастополь",
       "name": "Севастополь",
       "lat": 44.60795,
@@ -673,30 +697,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1796329352,
       "source_text": "03.12.2026 23:22 МСК\nКача Бельбек Севастополь Опасность по БПЛА сохраняется"
-    },
-    {
-      "key": "армянск|автономная республика крым",
-      "name": "Армянск",
-      "lat": 46.10919,
-      "lon": 33.69206,
-      "region": "Автономная Республика Крым",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796326746,
-      "source_text": "03.12.2026 22:39 МСК\nАрмянск, АПП Армянск, АПП Перекоп, Перекоп, Титан и близлежащие объекты Тревога по БПЛА сохраняется"
     },
     {
       "key": "донецк|донецкая народная республика",
@@ -745,30 +745,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1796369581,
       "source_text": "04.12.2026 10:33 МСК\nГорловка и близлежащие Опасность по БПЛА и ФПВ сохраняется, ещё фиксации ДНР"
-    },
-    {
-      "key": "скадовск|херсонская область",
-      "name": "Скадовск",
-      "lat": 46.11313,
-      "lon": 32.90978,
-      "region": "Херсонская область",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796326849,
-      "source_text": "03.12.2026 22:40 МСК\nСкадовск Скадовский район Тревога по БПЛА сохраняется Херсонская область РФ"
     },
     {
       "key": "приазовское|запорожская область",
@@ -848,9 +824,9 @@
       "lat": 48.23857,
       "lon": 38.20403,
       "region": "Донецкая Народная Республика",
-      "bpla": false,
+      "bpla": true,
       "bplaDim": false,
-      "danger": true,
+      "danger": false,
       "attention": false,
       "uab": false,
       "uabDim": false,
@@ -863,8 +839,8 @@
       "pvo": false,
       "bplaLaunchAnim": false,
       "fill": "#ea580c",
-      "last_event_ts": 1796332117,
-      "source_text": "04.12.2026 00:08 МСК\nГорловка, Михайловка, Пантелеймоновка, Корсунь, Енакиево и близлежащие Опасность по БПЛА ДНР"
+      "last_event_ts": 1796370033,
+      "source_text": "04.12.2026 10:40 МСК\nУглегорск, Карло, Енакиево и близлежащие Опасность по БПЛА сохраняется, ещё фиксации ДНР Особое внимание на дорогах!"
     },
     {
       "key": "ирмино|луганская народная республика",
@@ -915,30 +891,6 @@
       "source_text": "04.12.2026 10:07 МСК\nЧаплинка и близлежащие опасность по БПЛА Херсонская область РФ"
     },
     {
-      "key": "красноперекопск|автономная республика крым",
-      "name": "Красноперекопск",
-      "lat": 45.95547,
-      "lon": 33.79261,
-      "region": "Автономная Республика Крым",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796326782,
-      "source_text": "03.12.2026 22:39 МСК\nКрасноперекопск с запада от с моря тревога по БПЛА"
-    },
-    {
       "key": "новопетровка|запорожская область",
       "name": "Новопетровка",
       "lat": 46.824894,
@@ -985,30 +937,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1796327831,
       "source_text": "03.12.2026 22:57 МСК\nСелидово и близлежащие Опасность по БПЛА Баба Яга ДНР"
-    },
-    {
-      "key": "акимовка|запорожская область",
-      "name": "Акимовка",
-      "lat": 46.7011,
-      "lon": 35.16334,
-      "region": "Запорожская область",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796327039,
-      "source_text": "03.12.2026 22:43 МСК\nАкимовка, Кириловка, Дунаевка Запорожская область РФ Тревога по БПЛА От Нижние Серогозы"
     },
     {
       "key": "черниговка|запорожская область",
@@ -1444,30 +1372,6 @@
       "last_event_ts": 1796364079,
       "source_text": "04.12.2026 09:01 МСК\nБердянский район Опасность по БПЛА Запорожская область РФ"
     },
-    "UKR.9.15_1": {
-      "gid_2": "UKR.9.15_1",
-      "name_ru": "Скадовский район",
-      "region_ru": "Херсонская область",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796326849,
-      "source_text": "03.12.2026 22:40 МСК\nСкадовск Скадовский район Тревога по БПЛА сохраняется Херсонская область РФ"
-    },
     "UKR.9.12_1": {
       "gid_2": "UKR.9.12_1",
       "name_ru": "Генический район",
@@ -1495,6 +1399,22 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 312322,
+      "text": "От Коренево в направлении\nЛьгов - Густомой\nОпасность по БПЛА\nКурская область",
+      "ts": 1796370268,
+      "time_label": "04.12.2026 10:44 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 312321,
+      "text": "Углегорск, Карло, Енакиево и близлежащие\nОпасность по БПЛА сохраняется, ещё фиксации\nДНР\nОсобое внимание на дорогах!",
+      "ts": 1796370033,
+      "time_label": "04.12.2026 10:40 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 312320,
       "text": "Симферопольский р-н\nТаврическая ТЭС и близлежащие\nРеспублика Крым\nОпасность по БПЛА",
@@ -2118,22 +2038,6 @@
       "time_label": "04.12.2026 04:12 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 312274,
-      "text": "Ивановская область\nвнимание по бпла",
-      "ts": 1796346747,
-      "time_label": "04.12.2026 04:12 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 112890,
-      "text": "Сасовский район\nРязанская область\nФиксации БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1796346592,
-      "time_label": "04.12.2026 04:09 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -2143,14 +2047,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796369816,
-  "last_event_at": "2026-12-04T07:36:56Z",
-  "fetched_at": "2026-12-04T07:40:03.271827Z",
+  "timestamp": 1796370268,
+  "last_event_at": "2026-12-04T07:44:28Z",
+  "fetched_at": "2026-12-04T07:50:03.798082Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-04T07:40:03.271827Z",
-    "source_age_seconds": 187,
-    "city_count": 48,
+    "generated_at": "2026-12-04T07:50:03.798082Z",
+    "source_age_seconds": 335,
+    "city_count": 45,
     "region_count": 10,
     "feed_count": 80
   }
