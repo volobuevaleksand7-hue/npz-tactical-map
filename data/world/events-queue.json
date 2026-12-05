@@ -1380,14 +1380,14 @@
    "found_at": "2026-11-20T19:20:15Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 3,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-20-fujairah-oil-loadings-resume",
@@ -1421,14 +1421,14 @@
    "found_at": "2026-11-20T19:20:15Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-19-valero-port-arthur-refinery-blast",
@@ -1590,14 +1590,14 @@
    "found_at": "2026-11-21T11:25:55Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-21-bahrain-industrial-facility-fire",
@@ -2175,5 +2175,5 @@
    "notified_at": "2026-12-03T11:32:57Z"
   }
  ],
- "validated_at": "2026-12-04T19:34:42Z"
+ "validated_at": "2026-12-05T03:34:40Z"
 }
