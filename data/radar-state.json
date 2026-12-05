@@ -88,7 +88,7 @@
       "rocketOnRegion": false,
       "fill": "#d8c06a",
       "last_event_ts": 1796429147,
-      "source_text": "05.12.2026 03:05 МСК\nБелогорский район Республика Крым Тревога по БПЛА Единичные фиксации\n\n05.12.2026 00:54 МСК\nЗуя, Таврическая ТЭС, восток Симферопольский район Опасность по МРШ. Возможны сбросы ФПВ и БПЛА"
+      "source_text": "05.12.2026 03:05 МСК\nБелогорский район Республика Крым Тревога по БПЛА Единичные фиксации"
     },
     "Севастополь": {
       "bpla": false,
@@ -205,16 +205,16 @@
       "mvsh": false,
       "mvshDim": false,
       "fpv": false,
-      "rocket": true,
-      "rocket_level": true,
+      "rocket": false,
+      "rocket_level": false,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#dc2626",
+      "fill": "#d8c06a",
       "last_event_ts": 1796463700,
-      "source_text": "05.12.2026 10:51 МСК\nКурская область и близлежащие Авиационная ракетная бомбовая опасность Киев север авиация противника\n\n05.12.2026 12:41 МСК\nБрянская область, Смоленская область, Курская область, Орловская область - опасность по БПЛА сохраняется. 📡 Локатор России - @locatorru"
+      "source_text": "05.12.2026 12:41 МСК\nБрянская область, Смоленская область, Курская область, Орловская область - опасность по БПЛА сохраняется. 📡 Локатор России - @locatorru"
     },
     "Смоленская область": {
       "bpla": false,
@@ -1008,30 +1008,6 @@
       "source_text": "05.12.2026 11:14 МСК\nУнеча, Мглин и близлежащие, Брянская область - ещё фиксации БПЛА, курс примерно на Рославль, Смоленская область. 📡 Локатор России - @locatorru"
     },
     {
-      "key": "зуя|автономная республика крым",
-      "name": "Зуя",
-      "lat": 45.05418,
-      "lon": 34.32152,
-      "region": "Автономная Республика Крым",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": false,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": true,
-      "mvshDim": true,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796421244,
-      "source_text": "05.12.2026 00:54 МСК\nЗуя, Таврическая ТЭС, восток Симферопольский район Опасность по МРШ. Возможны сбросы ФПВ и БПЛА"
-    },
-    {
       "key": "островское|автономная республика крым",
       "name": "Островское",
       "lat": 45.7438888888889,
@@ -1273,30 +1249,6 @@
       "last_event_ts": 1796459645,
       "source_text": "05.12.2026 11:34 МСК\nМелитополь Мелитопольский район Объездная, все в/дороги Опасность по БПЛА Высокая активность Запорожская область РФ"
     },
-    "UKR.4.20_1": {
-      "gid_2": "UKR.4.20_1",
-      "name_ru": "Симферопольский район",
-      "region_ru": "Автономная Республика Крым",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": false,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796421244,
-      "source_text": "05.12.2026 00:54 МСК\nЗуя, Таврическая ТЭС, восток Симферопольский район Опасность по МРШ. Возможны сбросы ФПВ и БПЛА"
-    },
     "UKR.4.15_1": {
       "gid_2": "UKR.4.15_1",
       "name_ru": "Белогорский район",
@@ -1372,6 +1324,14 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 312645,
+      "text": "Архангельская область отбой опасности по БПЛА",
+      "ts": 1796464719,
+      "time_label": "05.12.2026 12:58 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 312644,
       "text": "Таврово - Белгород БПЛА",
@@ -2003,14 +1963,6 @@
       "time_label": "05.12.2026 07:54 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 312599,
-      "text": "Противник готовит запуски БПЛА от Николаевской области с выходом в Черное море и далее в направлении Республики Крым, Севастополя, Причерноморье Краснодарского края",
-      "ts": 1796446440,
-      "time_label": "05.12.2026 07:54 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2020,14 +1972,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796464033,
-  "last_event_at": "2026-12-05T09:47:13Z",
-  "fetched_at": "2026-12-05T09:50:03.323258Z",
+  "timestamp": 1796464719,
+  "last_event_at": "2026-12-05T09:58:39Z",
+  "fetched_at": "2026-12-05T10:00:03.811835Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-05T09:50:03.323258Z",
-    "source_age_seconds": 170,
-    "city_count": 41,
+    "generated_at": "2026-12-05T10:00:03.811835Z",
+    "source_age_seconds": 84,
+    "city_count": 40,
     "region_count": 11,
     "feed_count": 80
   }
