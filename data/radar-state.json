@@ -216,6 +216,27 @@
       "last_event_ts": 1796502647,
       "source_text": "05.12.2026 23:30 МСК\nЗапорожская область РФ Опасность по БПЛА"
     },
+    "Московская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1796505202,
+      "source_text": "06.12.2026 00:13 МСК\nГО Одинцово Московская область Сбитие БПЛА Карта опасностей - radar-vrv.ru"
+    },
     "Орловская область": {
       "bpla": false,
       "bplaDim": false,
@@ -2232,6 +2253,30 @@
       "source_text": "05.12.2026 21:20 МСК\nРохманово и близлежащие Тревога по БПЛА сохраняется"
     },
     {
+      "key": "одинцово|московская область",
+      "name": "Одинцово",
+      "lat": 55.6785359,
+      "lon": 37.2679429,
+      "region": "Московская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": true,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796505202,
+      "source_text": "06.12.2026 00:13 МСК\nГО Одинцово Московская область Сбитие БПЛА Карта опасностей - radar-vrv.ru"
+    },
+    {
       "key": "орел|курская область",
       "name": "Орел",
       "lat": 51.581884,
@@ -3665,6 +3710,38 @@
   ],
   "recent_messages": [
     {
+      "msg_id": 113242,
+      "text": "ГО Одинцово\nМосковская область\nСбитие БПЛА\nКарта опасностей -\nradar-vrv.ru",
+      "ts": 1796505202,
+      "time_label": "06.12.2026 00:13 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 113241,
+      "text": "Рязанская область\nОтбой ракетной опасности",
+      "ts": 1796505056,
+      "time_label": "06.12.2026 00:10 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 113240,
+      "text": "Тверская область\nОтбой ракетной опасности",
+      "ts": 1796505051,
+      "time_label": "06.12.2026 00:10 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 113239,
+      "text": "Тульская область\nОтбой ракетной опасности",
+      "ts": 1796504982,
+      "time_label": "06.12.2026 00:09 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
       "msg_id": 312923,
       "text": "Московская область\nотбой по бпла",
       "ts": 1796504975,
@@ -4271,38 +4348,6 @@
       "time_label": "05.12.2026 23:28 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 312894,
-      "text": "Ярцевский р-н и близлежащие\nТревога по БПЛА\nСмоленская область\nвнимание по бпла",
-      "ts": 1796502503,
-      "time_label": "05.12.2026 23:28 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 113206,
-      "text": "Мосальский район\nИзносковский район\nЮхновский район\nКалужская область\nПродолжаются фиксации групп БПЛА",
-      "ts": 1796502491,
-      "time_label": "05.12.2026 23:28 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 312893,
-      "text": "УГРОЗА ПОВТОРНОЙ АТАКИ БПЛА в Белгородском МО 23:27. Оставайтесь дома, не подходите к окнам или пройдите в укрытие.",
-      "ts": 1796502457,
-      "time_label": "05.12.2026 23:27 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 312892,
-      "text": "Брянская область, очередная волна БПЛА от Гг. Тревога сохраняется. Высокая активность.\nМеры безопасности",
-      "ts": 1796502430,
-      "time_label": "05.12.2026 23:27 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -4312,15 +4357,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796504975,
-  "last_event_at": "2026-12-05T21:09:35Z",
-  "fetched_at": "2026-12-05T21:10:04.156023Z",
+  "timestamp": 1796505202,
+  "last_event_at": "2026-12-05T21:13:22Z",
+  "fetched_at": "2026-12-05T21:20:04.548849Z",
   "poll_interval_sec": 35,
   "meta": {
-    "generated_at": "2026-12-05T21:10:04.156023Z",
-    "source_age_seconds": 29,
-    "city_count": 85,
-    "region_count": 19,
+    "generated_at": "2026-12-05T21:20:04.548849Z",
+    "source_age_seconds": 402,
+    "city_count": 86,
+    "region_count": 20,
     "feed_count": 80
   }
 }
