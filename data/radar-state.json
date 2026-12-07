@@ -27,26 +27,6 @@
       "last_event_ts": 1796655126,
       "source_text": "07.12.2026 17:52 МСК\nБердянск и близлежащие Тревога по БПЛА Запорожская область РФ"
     },
-    "Луганская Народная Республика": {
-      "bpla": false,
-      "bplaDim": false,
-      "attention": false,
-      "danger": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1796570262
-    },
     "Донецкая Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -65,10 +45,35 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796570262
+      "last_event_ts": 1796656772,
+      "source_text": "07.12.2026 18:19 МСК\nАвдеевка, Ясиноватая, Донецк и близлежащие Опасность по БПЛА и ФПВ повторно, ещё фиксации ДНР Особое внимание на дорогах!"
     }
   },
   "cities": [
+    {
+      "key": "донецк|донецкая народная республика",
+      "name": "Донецк",
+      "lat": 48.023,
+      "lon": 37.80224,
+      "region": "Донецкая Народная Республика",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796656772,
+      "source_text": "07.12.2026 18:19 МСК\nАвдеевка, Ясиноватая, Донецк и близлежащие Опасность по БПЛА и ФПВ повторно, ещё фиксации ДНР Особое внимание на дорогах!"
+    },
     {
       "key": "бердянск|запорожская область",
       "name": "Бердянск",
@@ -116,11 +121,43 @@
       "fill": "#ea580c",
       "last_event_ts": 1796655883,
       "source_text": "07.12.2026 18:04 МСК\nЗапуски БПЛА от Одесской области"
+    },
+    {
+      "key": "авдеевка|донецкая народная республика",
+      "name": "Авдеевка",
+      "lat": 48.14019,
+      "lon": 37.75008,
+      "region": "Донецкая Народная Республика",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796656772,
+      "source_text": "07.12.2026 18:19 МСК\nАвдеевка, Ясиноватая, Донецк и близлежащие Опасность по БПЛА и ФПВ повторно, ещё фиксации ДНР Особое внимание на дорогах!"
     }
   ],
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 313562,
+      "text": "Авдеевка, Ясиноватая, Донецк и близлежащие\nОпасность по БПЛА и ФПВ повторно, ещё фиксации\nДНР\nОсобое внимание на дорогах!",
+      "ts": 1796656772,
+      "time_label": "07.12.2026 18:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 313561,
       "text": "Запуски БПЛА от Одесской области",
@@ -752,14 +789,6 @@
       "time_label": "07.12.2026 13:50 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 313509,
-      "text": "Глазовка, Керчь с севера с Азовского моря тревога по БПЛА",
-      "ts": 1796640636,
-      "time_label": "07.12.2026 13:50 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -769,15 +798,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796655883,
-  "last_event_at": "2026-12-07T15:04:43Z",
-  "fetched_at": "2026-12-07T15:10:03.275320Z",
+  "timestamp": 1796656772,
+  "last_event_at": "2026-12-07T15:19:32Z",
+  "fetched_at": "2026-12-07T15:20:07.043049Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-07T15:10:03.275320Z",
-    "source_age_seconds": 320,
-    "city_count": 2,
-    "region_count": 3,
+    "generated_at": "2026-12-07T15:20:07.043049Z",
+    "source_age_seconds": 35,
+    "city_count": 4,
+    "region_count": 2,
     "feed_count": 80
   }
 }
