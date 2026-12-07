@@ -31,14 +31,15 @@ opened: <дата МСК> — <кто/что завёл>
 
 <!-- INCIDENTS BELOW (newest first) -->
 
-## [OPEN] video-reel-2026-12-07
-status: OPEN
+## [RESOLVED] video-reel-2026-12-07
+status: RESOLVED
 opened: 2026-12-07 11:50 МСК — video-watchdog
 reel за 2026-12-07: cron-missed. в video.log нет строки «reel 2026-12-07» — cron не стартовал
 Что сделать:
 - `crontab -l | grep -n daily.sh` — строка на месте? `systemctl status cron`, `grep CRON /var/log/syslog | tail`
 - запусти вручную в tmux (без pty рендер падает): `tmux new -d -s v "cd /root/npz-tactical-map/video && REEL_KIND=reel ./reel/daily.sh"`
 
+resolved: 2026-12-07 20:15 МСК — проблема исчезла (авто, сторож)
 ## [RESOLVED] video-disk-2026-12-06
 status: RESOLVED
 opened: 2026-12-06 18:20 МСК — video-watchdog
