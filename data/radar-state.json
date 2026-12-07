@@ -171,8 +171,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796631385,
-      "source_text": "07.12.2026 11:16 МСК\nЧаплынка и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
+      "last_event_ts": 1796631555,
+      "source_text": "07.12.2026 11:19 МСК\nКаланчак и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
     },
     "Запорожская область": {
       "bpla": false,
@@ -681,6 +681,30 @@
       "source_text": "07.12.2026 11:14 МСК\nБелгород Тревога по БПЛА"
     },
     {
+      "key": "каланчак|херсонская область",
+      "name": "Каланчак",
+      "lat": 46.25495,
+      "lon": 33.29061,
+      "region": "Херсонская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796631555,
+      "source_text": "07.12.2026 11:19 МСК\nКаланчак и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
+    },
+    {
       "key": "бердянск|запорожская область",
       "name": "Бердянск",
       "lat": 46.755673,
@@ -991,30 +1015,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1796605739,
       "source_text": "07.12.2026 04:08 МСК\nОсипенко, Бердянск и близлежащие Опасность по БПЛА Запорожская область РФ"
-    },
-    {
-      "key": "керченский полуостров|автономная республика крым",
-      "name": "Керченский полуостров",
-      "lat": 45.250954,
-      "lon": 36.140668,
-      "region": "Автономная Республика Крым",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796588481,
-      "source_text": "06.12.2026 23:21 МСК\nКерченский полуостров опасность по БПЛА"
     },
     {
       "key": "кирилловка|запорожская область",
@@ -1728,6 +1728,22 @@
   ],
   "recent_messages": [
     {
+      "msg_id": 313464,
+      "text": "❗️\nОпасность БпЛА по Р-280,  Мелитопольский и Приазовский районы\nНикванта подписаться\n🇷🇺\nНикванта в МАХ",
+      "ts": 1796631573,
+      "time_label": "07.12.2026 11:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 313463,
+      "text": "Каланчак и близлежащие\nОпасность по БПЛА Хорнет\nХерсонская область РФ",
+      "ts": 1796631555,
+      "time_label": "07.12.2026 11:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 313462,
       "text": "Чаплынка и близлежащие\nОпасность по БПЛА Хорнет\nХерсонская область РФ",
       "ts": 1796631385,
@@ -2350,22 +2366,6 @@
       "time_label": "07.12.2026 08:27 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 113531,
-      "text": "Республика Удмуртия\nОпасность по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1796621149,
-      "time_label": "07.12.2026 08:25 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 113530,
-      "text": "Геленджик и близлежащие\nАнапа и близлежащие\nНовороссийск и близлежащие\nКраснодарский край\nОтбой опасности по БПЛА\nНа территории региона опасность сохраняется",
-      "ts": 1796621104,
-      "time_label": "07.12.2026 08:25 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -2375,13 +2375,13 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796631385,
-  "last_event_at": "2026-12-07T08:16:25Z",
-  "fetched_at": "2026-12-07T08:20:03.515430Z",
+  "timestamp": 1796631573,
+  "last_event_at": "2026-12-07T08:19:33Z",
+  "fetched_at": "2026-12-07T08:30:03.465430Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-07T08:20:03.515430Z",
-    "source_age_seconds": 218,
+    "generated_at": "2026-12-07T08:30:03.465430Z",
+    "source_age_seconds": 630,
     "city_count": 41,
     "region_count": 16,
     "feed_count": 80
