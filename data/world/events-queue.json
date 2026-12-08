@@ -339,13 +339,13 @@
    "agent": "world-events",
    "checks": {
     "schema": "fail: старше 14 дней",
-    "urls_alive": "fail",
+    "urls_alive": "unknown",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "schema, dead_url, duplicate:2026-10-30-hormuz-irgc-four-tankers-mine-claim"
+   "reject_reason": "schema, duplicate:2026-10-30-hormuz-irgc-four-tankers-mine-claim"
   },
   {
    "id": "2026-11-01-hormuz-selat-storm-tug-struck",
@@ -1723,14 +1723,14 @@
    "found_at": "2026-11-23T19:24:35Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 3,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-23-pakistan-petrol-dealers-strike",
@@ -1764,14 +1764,14 @@
    "found_at": "2026-11-23T19:24:35Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-24-hormuz-three-tankers-mines",
@@ -1887,14 +1887,14 @@
    "found_at": "2026-11-24T19:26:09Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-11-24-iraq-opec-capacity-dispute",
@@ -2431,5 +2431,5 @@
    "reject_reason": "duplicate:2026-12-05-hormuz-five-tankers-fire-irgc"
   }
  ],
- "validated_at": "2026-12-07T19:34:26Z"
+ "validated_at": "2026-12-08T03:34:40Z"
 }
