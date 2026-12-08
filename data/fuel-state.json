@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T04:47Z",
+    "generated_at": "2026-12-08T16:07:58Z",
     "data_mode": "ОЦЕНКА / ESTIMATE",
     "confidence": "Статусы и даты — из открытых новостей (Meduza/Moscow Times/The Bell/Kyiv Independent/Ukrainska Pravda/Reuters/Bloomberg/Euronews/GlobalPetrolPrices/Peak Oil News/CNN/FDD/RFE-RL/Business Recorder/Kyiv Independent/Pravda.com.ua/Al Jazeera/ABC News/S&P Global/The Moscow Times/RFE/RL/Kyiv Post/Novaya Gazeta Europe). Объёмы и баланс внутр./экспорт — расчётная оценка по паспортным мощностям и импортным данным. Точных real-time данных по остаткам топлива публично не существует.",
     "disclaimer": "Не является официальной/разведывательной информацией. OSINT-агрегация для аналитики. Все текстовые описания состояния и цифры — оценки на основе открытых источников.",
     "refresh_seconds": 300,
-    "updated_by": "agent:strike-pipeline"
+    "updated_by": "agent:npz-status"
   },
   "national_balance": {
     "refining_capacity_total_mt_year": 338.6,
@@ -570,7 +570,7 @@
       "type": "Балтика, нефть+нефтепродукты",
       "status": "hit",
       "status_since": "2026-09-05",
-      "note": "На 8 октября — терминал остаётся приостановленным. Порт приостановил отгрузку по данным Reuters. Потеря ~40% хранилищ в результате ударов. Балтийские терминалы (Приморск + Усть-Луга) обеспечивают ~40% морского экспорта РФ. Восстановление требует значительного времени и ресурсов. 23–24 ноября, по данным Reuters, штормы и предупреждения о БПЛА задержали погрузку более десяти танкеров в балтийских портах; при улучшении погоды отгрузка может возобновиться в ближайшие дни. Сведений о состоянии самого терминала после сентября нет."
+      "note": "На 8 октября — терминал остаётся приостановленным. Порт приостановил отгрузку по данным Reuters. Потеря ~40% хранилищ в результате ударов. Балтийские терминалы (Приморск + Усть-Луга) обеспечивают ~40% морского экспорта РФ. Восстановление требует значительного времени и ресурсов. 23–24 ноября, по данным Reuters, штормы и предупреждения о БПЛА задержали погрузку более десяти танкеров в балтийских портах; при улучшении погоды отгрузка может возобновиться в ближайшие дни. Сведений о состоянии самого терминала после сентября нет. 8 декабря Bloomberg/Maritime сообщили, что морские отгрузки российской нефти из западных портов в декабре должны вырасти примерно на 500 тыс. баррелей в сутки на фоне простоя переработки, что указывает на продолжение погрузки в балтийских терминалах. Данных о полном восстановлении повреждённых мощностей Приморска нет."
     },
     {
       "id": "ust-luga",
@@ -1308,6 +1308,16 @@
   "events": [
     {
       "date": "2026-12-08",
+      "text": "Аналитика: Reuters со ссылкой на источники сообщил, что после ударов по НПЗ простаивает около половины нефтеперерабатывающих мощностей России; независимого подтверждения оценки нет, официальных данных о загрузке отрасли не публикуется (RBC-Ukraine, Reuters).",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWUtiLV9mNlFtbmtuODVYZ2gtMm5CQWlzd1V3VXZjMG05aHN5Qk1HVldBdk5idGZpNzctLTZZZlZqOXNDOWQ4anRjOExPWFZMSl9DUWZfVjJ2LVRUSWdzZU8zVk5KZUZvTDNoZU1adXAyY0l5czB6dHVtQ1ZzV25abnJQN01NWVBHNmtTUGlEWTBGcFVGT2c?oc=5"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Экспорт: морские отгрузки российской нефти из западных портов в декабре, по оценке Bloomberg, должны вырасти примерно на 500 тыс. баррелей в сутки на фоне простоя переработки; рост поставок идёт в Турцию и Азию, при этом запрет на экспорт бензина и дизеля действует до 31 января 2027 года.",
+      "source_url": "https://www.msn.com/en-gb/money/economy/russia-s-seaborne-oil-exports-set-to-rise-as-drone-attacks-curb-refining/ar-AA2j6fIv"
+    },
+    {
+      "date": "2026-12-08",
       "text": "Удар по Газпром нефтехим Салават (Салават): В Салавате зафиксировано падение обломков БПЛА",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkJkeVJYYk8xZlMzQ0MwbjJGUmxFNzZuVUl5SldwRWs1SnhiRWl5azVPOHZFV3hqZ2NXWDlXTE0yUThsLXlwN3dhbXlmdFRDd09xNU1RbWg1Yk1yX3hrN1NqVklrcFIyNS1uZm9GbUszRTlMdV9Hd0RPeUNCME1IdXJMS1lZQlZlMGU5bEpSV21GNlZLY180TU9pc0YtelZHTzdON09EUWVUOXZaQ3NDXzNkck0?oc=5"
     },
@@ -1345,21 +1355,6 @@
       "date": "2026-12-06",
       "text": "Топливный рынок: сеть АЗС «Татнефть» ввела по всей России лимит 50 л бензина на физическое лицо с 2 декабря и запрет продажи в канистры с 4 декабря; на официальных ресурсах компании объявлений не было, сроки отмены не называются. Только в Москве и Московской области работают около 150 АЗС сети (The Insider, dp.ru, MSK1.RU).",
       "source_url": "https://theins.ru/news/300315"
-    },
-    {
-      "date": "2026-12-06",
-      "text": "Топливный рынок: в Мордовии с 6 декабря региональный оперштаб вернул лимиты на АЗС — не более 40 л бензина на одно транспортное средство, 60 л дизеля для легкового автомобиля и 300 л для грузового; заправка в канистры снова запрещена. Решение принято по обращениям нефтяных компаний («Инфо РМ», rosbalt).",
-      "source_url": "https://info-rm.com/lenta/societyru/vlasti-mordovii-snova-ogranichili-prodazhu-benzina-i-dizelnogo-topliva/"
-    },
-    {
-      "date": "2026-12-05",
-      "text": "Топливный рынок: несмотря на удары по НПЗ, морской экспорт дизельного топлива из России в ноябре вырос примерно на 42% к октябрю и достиг пятимесячного максимума; поставки шли в Турцию и Бразилию после смягчения санкций США, при этом ни одна партия не дошла до США. Экспорт сырой нефти также вырос на фоне простоя переработки (Bloomberg, Energy Intelligence, Baird Maritime, 3–5 декабря).",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXUwWDBmNnEwbXgyOWw5bVI3Sy1meXppYml1VF8wTEoweFNST3VCb1pic05DY1VOLW5yNG9JazhuQWNDZG9fbWdiU0txOXlKb2s1czlOUXo1N2RWQ3hjWEd6akJkaXN0am5vck9kUkRCbXl3cGk1OEl5Q09iczJZakFiMmFmRUZpTzNMMkh4NlNwMW56d0ZvQXZTSUlxQUtmSHBiOW16V3oxc3g1c2V4QmhWa2o?oc=5"
-    },
-    {
-      "date": "2026-12-04",
-      "text": "Топливный рынок: биржевые оптовые продажи бензина за неделю выросли примерно на 40%, дизтоплива — на 46% (СПбМТСБ), при этом бензин в опте дешевел; Росстат зафиксировал ускорение роста розничных цен на бензин до 0,76% за неделю к 30 ноября после 0,52% неделей ранее (Русская служба The Moscow Times, Интерфакс).",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDJYUk1Gekt5cXJleUxIb0cyY2lhRnNRLVh2YVVJbi1yMTJvbjhNVFlqY1VPUVh2bE1yOFV5YktweENGakpUbElhMVNjUm5rU1lranRaSlJnOXZ3TWNEc3hYdDRXMWowcUlqdzZWZzVQNElxYWEyVFFQdGxlZExlWUkxTGpDYUtkcFEzVUp5TENXalRsY0ppaGtIMlNlWklhRkxsSGtlSEoxT29vNjJQWVZUWmdjQmNLeVpRQk5MbnpXTVMwbWc?oc=5"
     }
   ]
 }
