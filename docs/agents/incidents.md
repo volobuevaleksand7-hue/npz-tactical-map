@@ -31,6 +31,13 @@ opened: <дата МСК> — <кто/что завёл>
 
 <!-- INCIDENTS BELOW (newest first) -->
 
+## [OPEN] video-reel-2026-12-09
+status: OPEN
+opened: 2026-12-09 20:20 МСК — video-watchdog
+reel за 2026-12-09: build-failed. ролик не собран, rc=2
+Что сделать:
+- найди «не собран» в video.log, исправь причину, перезапусти в tmux
+
 ## [RESOLVED] video-reel-2026-12-09
 status: RESOLVED
 opened: 2026-12-09 09:30 МСК — video-watchdog
