@@ -213,8 +213,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796774183,
-      "source_text": "09.12.2026 02:56 МСК\nВолжский Волгоградская область Сбитие БПЛА"
+      "last_event_ts": 1796776654,
+      "source_text": "09.12.2026 03:37 МСК\nВолгоградская область Тревога по БПЛА сохраняется"
     },
     "Херсонская область": {
       "bpla": false,
@@ -423,8 +423,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796776116,
-      "source_text": "09.12.2026 03:28 МСК\nНефтегорский район Самарская область Сбитие БПЛА Карта опасностей - radar-vrv.ru"
+      "last_event_ts": 1796776593,
+      "source_text": "09.12.2026 03:36 МСК\nНефтегорский район Самарская область Работа ПВО по БПЛА Карта опасностей - radar-vrv.ru"
     },
     "Калужская область": {
       "bpla": false,
@@ -2272,30 +2272,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1796763160,
       "source_text": "08.12.2026 23:52 МСК\nКрасный Луч Антрацит Ровеньки И близлежащие Тревога по БПЛА ЛНР"
-    },
-    {
-      "key": "разумное|белгородская область",
-      "name": "Разумное",
-      "lat": 50.5347515,
-      "lon": 36.6859568,
-      "region": "Белгородская область",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796733459,
-      "source_text": "08.12.2026 15:37 МСК\nРазумное Белгородский МО И близлежащие Тревога по БПЛА"
     },
     {
       "key": "вешенская|ростовская область",
@@ -4840,8 +4816,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#ea580c",
-      "last_event_ts": 1796775444,
-      "source_text": "09.12.2026 03:17 МСК\nБольшеглушицкий район Самарская область Фиксации БПЛА Карта опасностей - radar-vrv.ru"
+      "last_event_ts": 1796776538,
+      "source_text": "09.12.2026 03:35 МСК\nБольшеглушицкий район Самарская область Фиксации БПЛА Карта опасностей - radar-vrv.ru"
     },
     "RUS.47.32_1": {
       "gid_2": "RUS.47.32_1",
@@ -4895,9 +4871,9 @@
       "gid_2": "RUS.62.18_1",
       "name_ru": "Нефтегорский район",
       "region_ru": "Самарская область",
-      "bpla": false,
+      "bpla": true,
       "bplaDim": false,
-      "danger": true,
+      "danger": false,
       "attention": false,
       "uab": false,
       "uabDim": false,
@@ -4907,13 +4883,13 @@
       "rocket": false,
       "rocket_level": false,
       "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
+      "pvo": true,
+      "explosionOnRegion": true,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#ea580c",
-      "last_event_ts": 1796776116,
-      "source_text": "09.12.2026 03:28 МСК\nНефтегорский район Самарская область Сбитие БПЛА Карта опасностей - radar-vrv.ru"
+      "last_event_ts": 1796776593,
+      "source_text": "09.12.2026 03:36 МСК\nНефтегорский район Самарская область Работа ПВО по БПЛА Карта опасностей - radar-vrv.ru"
     }
   },
   "airport_markers": [
@@ -4963,6 +4939,30 @@
     }
   ],
   "recent_messages": [
+    {
+      "msg_id": 314205,
+      "text": "Волгоградская область\nТревога по БПЛА сохраняется",
+      "ts": 1796776654,
+      "time_label": "09.12.2026 03:37 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 113885,
+      "text": "Нефтегорский район\nСамарская область\nРабота ПВО по БПЛА\nКарта опасностей -\nradar-vrv.ru",
+      "ts": 1796776593,
+      "time_label": "09.12.2026 03:36 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 113884,
+      "text": "Большеглушицкий район\nСамарская область\nФиксации БПЛА\nКарта опасностей -\nradar-vrv.ru",
+      "ts": 1796776538,
+      "time_label": "09.12.2026 03:35 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
     {
       "msg_id": 113883,
       "text": "Нефтегорский район\nСамарская область\nСбитие БПЛА\nКарта опасностей -\nradar-vrv.ru",
@@ -5578,30 +5578,6 @@
       "time_label": "09.12.2026 00:53 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 113845,
-      "text": "Среднеахтубинский район\nВолгоградская область\nРабота ПВО по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1796766815,
-      "time_label": "09.12.2026 00:53 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 314184,
-      "text": "Павловский район\nНиколаевский район\nНовоспасский район\nУльяновская область",
-      "ts": 1796766731,
-      "time_label": "09.12.2026 00:52 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 314183,
-      "text": "Большечерниговский район\nПестравский район\nХворостянский район\nПриволжский район\nСамарская область",
-      "ts": 1796766686,
-      "time_label": "09.12.2026 00:51 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -5611,14 +5587,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796776116,
-  "last_event_at": "2026-12-09T00:28:36Z",
-  "fetched_at": "2026-12-09T00:30:03.618511Z",
+  "timestamp": 1796776654,
+  "last_event_at": "2026-12-09T00:37:34Z",
+  "fetched_at": "2026-12-09T00:40:04.011196Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-09T00:30:03.618511Z",
-    "source_age_seconds": 87,
-    "city_count": 91,
+    "generated_at": "2026-12-09T00:40:04.011196Z",
+    "source_age_seconds": 150,
+    "city_count": 90,
     "region_count": 37,
     "feed_count": 80
   }
