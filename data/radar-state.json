@@ -6,6 +6,27 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Белгородская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1796817399,
+      "source_text": "09.12.2026 14:56 МСК\nЯковлевский МО Опасность по БПЛА Белгородская область"
+    },
     "Калмыкия": {
       "bpla": false,
       "bplaDim": false,
@@ -150,8 +171,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796815422,
-      "source_text": "09.12.2026 14:23 МСК\nАскания Нова Новотроицкое и близлежащие Опасность по БПЛА Херсонская область РФ"
+      "last_event_ts": 1796817311,
+      "source_text": "09.12.2026 14:55 МСК\nКаланчак и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
     },
     "Запорожская область": {
       "bpla": false,
@@ -306,6 +327,30 @@
       "source_text": "09.12.2026 14:10 МСК\nТаганрог, Матвеев Курган, Новошахтинск, Азов и близлежащие, Ростовская область - опасность по БПЛА. 📡 Локатор России - @locatorru"
     },
     {
+      "key": "каланчак|херсонская область",
+      "name": "Каланчак",
+      "lat": 46.25495,
+      "lon": 33.29061,
+      "region": "Херсонская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796817311,
+      "source_text": "09.12.2026 14:55 МСК\nКаланчак и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
+    },
+    {
       "key": "новопсков|луганская народная республика",
       "name": "Новопсков",
       "lat": 49.52977,
@@ -424,9 +469,58 @@
       "fill": "#ea580c",
       "last_event_ts": 1796815422,
       "source_text": "09.12.2026 14:23 МСК\nАскания Нова Новотроицкое и близлежащие Опасность по БПЛА Херсонская область РФ"
+    },
+    {
+      "key": "яковлевский|белгородская область",
+      "name": "Яковлевский",
+      "lat": 50.7321022,
+      "lon": 36.2290154,
+      "region": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796817399,
+      "source_text": "09.12.2026 14:56 МСК\nЯковлевский МО Опасность по БПЛА Белгородская область"
     }
   ],
-  "districts": {},
+  "districts": {
+    "RUS.7.27_1": {
+      "gid_2": "RUS.7.27_1",
+      "name_ru": "Яковлевский район",
+      "region_ru": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796817399,
+      "source_text": "09.12.2026 14:56 МСК\nЯковлевский МО Опасность по БПЛА Белгородская область"
+    }
+  },
   "airport_markers": [
     {
       "key": "саратов (гагарин)",
@@ -442,6 +536,30 @@
   ],
   "recent_messages": [
     {
+      "msg_id": 314363,
+      "text": "Яковлевский МО\nОпасность по БПЛА\nБелгородская область",
+      "ts": 1796817399,
+      "time_label": "09.12.2026 14:56 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 314362,
+      "text": "Каланчак и близлежащие\nОпасность по БПЛА Хорнет\nХерсонская область РФ",
+      "ts": 1796817311,
+      "time_label": "09.12.2026 14:55 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 113948,
+      "text": "Красноармейский район\nСаратовская область\nФиксация реактивной цели\nКарта опасностей -\nradar-vrv.ru",
+      "ts": 1796817014,
+      "time_label": "09.12.2026 14:50 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
       "msg_id": 314360,
       "text": "ЛДНР\nЗапорожская область РФ\nОтбой Авиационной Ракетной бомбовой опасности",
       "ts": 1796816822,
@@ -451,7 +569,7 @@
     },
     {
       "msg_id": 314359,
-      "text": "Энгельс\nСаратов\nСаратовская область\nвнимание по бпла",
+      "text": "Энгельс\nСаратов\nСаратовская область",
       "ts": 1796816165,
       "time_label": "09.12.2026 14:36 МСК",
       "source_id": "lpr1_treugolnik",
@@ -515,23 +633,15 @@
     },
     {
       "msg_id": 314355,
-      "text": "Саратовская область\nвнимание по бпла",
+      "text": "Саратовская область",
       "ts": 1796815629,
       "time_label": "09.12.2026 14:27 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
     },
     {
-      "msg_id": 9762,
-      "text": "▫️\nАэропорты\n—\nВОЛГОГРАД\n—\nСАРАТОВ\n(Гагарин)\n✈️\nВВЕДЕНЫ\nвременные ограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения необходимы для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMАХ",
-      "ts": 1796815615,
-      "time_label": "09.12.2026 14:26 МСК",
-      "source_id": "favt_info",
-      "source_label": "Росавиация"
-    },
-    {
       "msg_id": 314354,
-      "text": "Волгоградская область\nПовторно\nвнимание по бпла",
+      "text": "Волгоградская область\nПовторно",
       "ts": 1796815576,
       "time_label": "09.12.2026 14:26 МСК",
       "source_id": "lpr1_treugolnik",
@@ -651,7 +761,7 @@
     },
     {
       "msg_id": 314344,
-      "text": "Волгоградская область\nвнимание по бпла",
+      "text": "Волгоградская область",
       "ts": 1796815010,
       "time_label": "09.12.2026 14:16 МСК",
       "source_id": "lpr1_treugolnik",
@@ -659,7 +769,7 @@
     },
     {
       "msg_id": 314343,
-      "text": "Волгоградская область\nвнимание по бпла",
+      "text": "Волгоградская область",
       "ts": 1796815004,
       "time_label": "09.12.2026 14:16 МСК",
       "source_id": "lpr1_treugolnik",
@@ -891,7 +1001,7 @@
     },
     {
       "msg_id": 314329,
-      "text": "Калужская область\nотбой по бпла",
+      "text": "Калужская область",
       "ts": 1796812234,
       "time_label": "09.12.2026 13:30 МСК",
       "source_id": "lpr1_treugolnik",
@@ -1064,22 +1174,6 @@
       "time_label": "09.12.2026 13:13 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 314317,
-      "text": "Калужская область\nСмоленская область\nТульская область\nотбой по бпла",
-      "ts": 1796811119,
-      "time_label": "09.12.2026 13:11 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 314316,
-      "text": "Московская область\nотбой по бпла",
-      "ts": 1796811094,
-      "time_label": "09.12.2026 13:11 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1089,15 +1183,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796816822,
-  "last_event_at": "2026-12-09T11:47:02Z",
-  "fetched_at": "2026-12-09T11:50:03.190252Z",
+  "timestamp": 1796817399,
+  "last_event_at": "2026-12-09T11:56:39Z",
+  "fetched_at": "2026-12-09T12:00:04.101599Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-09T11:50:03.190252Z",
-    "source_age_seconds": 181,
-    "city_count": 6,
-    "region_count": 13,
+    "generated_at": "2026-12-09T12:00:04.101599Z",
+    "source_age_seconds": 205,
+    "city_count": 8,
+    "region_count": 14,
     "feed_count": 80
   }
 }
