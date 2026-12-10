@@ -48,6 +48,27 @@
       "last_event_ts": 1796879194,
       "source_text": "10.12.2026 08:06 МСК\nВитино Уютное Молочное Заозёрное Саки Новофедоровка Евпатория и близлежащие Ещё фиксации реактивных БПЛА Принять меры безопасности Республика Крым"
     },
+    "Донецкая Народная Республика": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1796882123,
+      "source_text": "10.12.2026 08:55 МСК\nГорловка и близлежащие ДНР опасность по БПЛА"
+    },
     "Краснодарский край": {
       "bpla": false,
       "bplaDim": false,
@@ -108,8 +129,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796878107,
-      "source_text": "10.12.2026 07:48 МСК\nСтаробельск и близлежащие ЛНР опасность по БПЛА сохраняется"
+      "last_event_ts": 1796881823,
+      "source_text": "10.12.2026 08:50 МСК\nтрасса Счастье-Широкий ЛНР опасность по БПЛА"
     },
     "Севастополь": {
       "bpla": false,
@@ -298,6 +319,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1796879194,
       "source_text": "10.12.2026 08:06 МСК\nВитино Уютное Молочное Заозёрное Саки Новофедоровка Евпатория и близлежащие Ещё фиксации реактивных БПЛА Принять меры безопасности Республика Крым"
+    },
+    {
+      "key": "горловка|донецкая народная республика",
+      "name": "Горловка",
+      "lat": 48.29986,
+      "lon": 38.01709,
+      "region": "Донецкая Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796882123,
+      "source_text": "10.12.2026 08:55 МСК\nГорловка и близлежащие ДНР опасность по БПЛА"
     },
     {
       "key": "витино|автономная республика крым",
@@ -591,6 +636,22 @@
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 314840,
+      "text": "Горловка и близлежащие\nДНР\nопасность по БПЛА",
+      "ts": 1796882123,
+      "time_label": "10.12.2026 08:55 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 314839,
+      "text": "трасса Счастье-Широкий\nЛНР\nопасность по БПЛА",
+      "ts": 1796881823,
+      "time_label": "10.12.2026 08:50 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 314838,
       "text": "трасса Червоное поле- Осипенко\nЗапорожская область РФ\nопасность по БПЛА\nмножественные фиксации",
@@ -1214,22 +1275,6 @@
       "time_label": "10.12.2026 05:44 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 314786,
-      "text": "Скворцово\nМежгорное\nШафранное\nТревога по БПЛА\nРеспублика Крым",
-      "ts": 1796870154,
-      "time_label": "10.12.2026 05:35 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 314785,
-      "text": "Бердянкий район\nБердянск и близлежащие\nОпасность по БПЛА\nЗапорожская область РФ",
-      "ts": 1796870055,
-      "time_label": "10.12.2026 05:34 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1239,15 +1284,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796881485,
-  "last_event_at": "2026-12-10T05:44:45Z",
-  "fetched_at": "2026-12-10T05:50:04.057487Z",
-  "poll_interval_sec": 20,
+  "timestamp": 1796882123,
+  "last_event_at": "2026-12-10T05:55:23Z",
+  "fetched_at": "2026-12-10T06:00:04.339816Z",
+  "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-10T05:50:04.057487Z",
-    "source_age_seconds": 319,
-    "city_count": 18,
-    "region_count": 7,
+    "generated_at": "2026-12-10T06:00:04.339816Z",
+    "source_age_seconds": 281,
+    "city_count": 19,
+    "region_count": 8,
     "feed_count": 80
   }
 }
