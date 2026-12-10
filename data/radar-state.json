@@ -111,6 +111,27 @@
       "last_event_ts": 1796894153,
       "source_text": "10.12.2026 12:15 МСК\nКраснодарский край Авиационно ракетно бомбовая опасность"
     },
+    "Курская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": true,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1796896017,
+      "source_text": "10.12.2026 12:46 МСК\nКурская область и близлежащие Авиационная ракетно бомбовая опасность"
+    },
     "Херсонская область": {
       "bpla": false,
       "bplaDim": false,
@@ -171,8 +192,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796891620,
-      "source_text": "10.12.2026 11:33 МСК\nСеверодонецк и близлежащие Опасность по БПЛА ЛНР"
+      "last_event_ts": 1796895646,
+      "source_text": "10.12.2026 12:40 МСК\nЛуганск и близлежащие Опасность по БПЛА ЛНР"
     },
     "Севастополь": {
       "bpla": false,
@@ -308,8 +329,8 @@
       "pvo": false,
       "bplaLaunchAnim": false,
       "fill": "#ea580c",
-      "last_event_ts": 1796886741,
-      "source_text": "10.12.2026 10:12 МСК\nЛуганск и близлежащие Опасность по БПЛА ЛНР"
+      "last_event_ts": 1796895646,
+      "source_text": "10.12.2026 12:40 МСК\nЛуганск и близлежащие Опасность по БПЛА ЛНР"
     },
     {
       "key": "алчевск|луганская народная республика",
@@ -1469,6 +1490,22 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 314906,
+      "text": "Курская область и близлежащие\nАвиационная ракетно бомбовая опасность",
+      "ts": 1796896017,
+      "time_label": "10.12.2026 12:46 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 314905,
+      "text": "Луганск и близлежащие\nОпасность по БПЛА\nЛНР",
+      "ts": 1796895646,
+      "time_label": "10.12.2026 12:40 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 314904,
       "text": "Новоивановка - Приазовское\nОпасность по БПЛА\nЗапорожская область РФ",
       "ts": 1796895216,
@@ -2091,22 +2128,6 @@
       "time_label": "10.12.2026 08:25 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 314831,
-      "text": "Ростовская область\nКраснодарский край\nотбой ракетной опасности\nрежим повышенного внимания сохраняется",
-      "ts": 1796880309,
-      "time_label": "10.12.2026 08:25 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 114032,
-      "text": "Краснодарский край\nРеспублика Адыгея\nОтбой ракетной опасности\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1796880240,
-      "time_label": "10.12.2026 08:24 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -2116,15 +2137,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796895216,
-  "last_event_at": "2026-12-10T09:33:36Z",
-  "fetched_at": "2026-12-10T09:40:02.659695Z",
+  "timestamp": 1796896017,
+  "last_event_at": "2026-12-10T09:46:57Z",
+  "fetched_at": "2026-12-10T09:50:03.197972Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-10T09:40:02.659695Z",
-    "source_age_seconds": 386,
+    "generated_at": "2026-12-10T09:50:03.197972Z",
+    "source_age_seconds": 186,
     "city_count": 47,
-    "region_count": 11,
+    "region_count": 12,
     "feed_count": 80
   }
 }
