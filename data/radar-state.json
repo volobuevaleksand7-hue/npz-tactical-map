@@ -51,7 +51,7 @@
     "Калужская область": {
       "bpla": false,
       "bplaDim": false,
-      "attention": true,
+      "attention": false,
       "danger": false,
       "uab": false,
       "uabDim": false,
@@ -65,9 +65,9 @@
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#e8e4c4",
-      "last_event_ts": 1796980300,
-      "source_text": "11.12.2026 12:11 МСК\nКалужская область Смоленская область внимание по бпла"
+      "fill": "#d8c06a",
+      "last_event_ts": 1796980965,
+      "source_text": "11.12.2026 12:22 МСК\nБрянская область, Калужская область - опасность по БПЛА. 📡 Локатор России - @locatorru"
     },
     "Автономная Республика Крым": {
       "bpla": false,
@@ -110,6 +110,27 @@
       "fill": "#d8c06a",
       "last_event_ts": 1796928194,
       "source_text": "10.12.2026 21:43 МСК\nСтавропольский край Опасность по МВШ от Краснодарского края"
+    },
+    "Белгородская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1796981325,
+      "source_text": "11.12.2026 12:28 МСК\nВалуйки Ракетная опасность Белгородская область"
     },
     "Запорожская область": {
       "bpla": false,
@@ -192,8 +213,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796980287,
-      "source_text": "11.12.2026 12:11 МСК\nКурская область Брянская область Опасность по БПЛА"
+      "last_event_ts": 1796980965,
+      "source_text": "11.12.2026 12:22 МСК\nБрянская область, Калужская область - опасность по БПЛА. 📡 Локатор России - @locatorru"
     },
     "Луганская Народная Республика": {
       "bpla": false,
@@ -213,13 +234,13 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1796980712,
-      "source_text": "11.12.2026 12:18 МСК\nЕщё фиксации БПЛА ЛНР в направлении Воронежской области"
+      "last_event_ts": 1796981299,
+      "source_text": "11.12.2026 12:28 МСК\nБелокуракино Беловодск Концовка Фиксации БПЛА"
     },
     "Смоленская область": {
       "bpla": false,
       "bplaDim": false,
-      "attention": true,
+      "attention": false,
       "danger": false,
       "uab": false,
       "uabDim": false,
@@ -233,12 +254,84 @@
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#e8e4c4",
-      "last_event_ts": 1796980300,
-      "source_text": "11.12.2026 12:11 МСК\nКалужская область Смоленская область внимание по бпла"
+      "fill": "#d8c06a",
+      "last_event_ts": 1796980945,
+      "source_text": "11.12.2026 12:22 МСК\nКалужская область Смоленская область Опасность по БПЛА Карта опасностей - radar-vrv.ru"
     }
   },
   "cities": [
+    {
+      "key": "валуйки|белгородская область",
+      "name": "Валуйки",
+      "lat": 50.19661,
+      "lon": 38.11674,
+      "region": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1796981325,
+      "source_text": "11.12.2026 12:28 МСК\nВалуйки Ракетная опасность Белгородская область"
+    },
+    {
+      "key": "белгород|белгородская область",
+      "name": "Белгород",
+      "lat": 50.5955595,
+      "lon": 36.5873394,
+      "region": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1796981304,
+      "source_text": "11.12.2026 12:28 МСК\nБелгород, Белгородский район и ситуативно Белгородская область! Ракетная опасность! Займите Безопасные места! внимание по бпла"
+    },
+    {
+      "key": "беловодск|луганская народная республика",
+      "name": "Беловодск",
+      "lat": 49.20846,
+      "lon": 39.58975,
+      "region": "Луганская Народная Республика",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796981299,
+      "source_text": "11.12.2026 12:28 МСК\nБелокуракино Беловодск Концовка Фиксации БПЛА"
+    },
     {
       "key": "стаханов|луганская народная республика",
       "name": "Стаханов",
@@ -334,6 +427,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1796979654,
       "source_text": "11.12.2026 12:00 МСК\nДорога Червоное поле- Осипенко Опасность по БПЛА Запорожская область РФ"
+    },
+    {
+      "key": "белокуракино|луганская народная республика",
+      "name": "Белокуракино",
+      "lat": 49.53458,
+      "lon": 38.72723,
+      "region": "Луганская Народная Республика",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796981299,
+      "source_text": "11.12.2026 12:28 МСК\nБелокуракино Беловодск Концовка Фиксации БПЛА"
     },
     {
       "key": "севск|брянская область",
@@ -552,30 +669,6 @@
       "source_text": "11.12.2026 11:59 МСК\nТроицкое ЛНР на восток группа БПЛА"
     },
     {
-      "key": "ирмино|луганская народная республика",
-      "name": "Ирмино",
-      "lat": 48.59905,
-      "lon": 38.58824,
-      "region": "Луганская Народная Республика",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796978809,
-      "source_text": "11.12.2026 11:46 МСК\nИрмино Стаханов и близлежащие Опасность по БПЛА Хорнет ЛНР"
-    },
-    {
       "key": "рыльск|курская область",
       "name": "Рыльск",
       "lat": 51.570538,
@@ -598,6 +691,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1796980624,
       "source_text": "11.12.2026 12:17 МСК\nРыльск и близлежащие, Курская область - опасность по БПЛА. 📡 Локатор России - @locatorru"
+    },
+    {
+      "key": "ирмино|луганская народная республика",
+      "name": "Ирмино",
+      "lat": 48.59905,
+      "lon": 38.58824,
+      "region": "Луганская Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796978809,
+      "source_text": "11.12.2026 11:46 МСК\nИрмино Стаханов и близлежащие Опасность по БПЛА Хорнет ЛНР"
     }
   ],
   "districts": {
@@ -624,6 +741,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1796979317,
       "source_text": "11.12.2026 11:55 МСК\nПочеп Почепский район Опасность по БПЛА Брянская область"
+    },
+    "RUS.7.4_1": {
+      "gid_2": "RUS.7.4_1",
+      "name_ru": "Белгородский район",
+      "region_ru": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": true,
+      "fill": "#dc2626",
+      "last_event_ts": 1796981304,
+      "source_text": "11.12.2026 12:28 МСК\nБелгород, Белгородский район и ситуативно Белгородская область! Ракетная опасность! Займите Безопасные места! внимание по бпла"
     },
     "RUS.8.9_1": {
       "gid_2": "RUS.8.9_1",
@@ -676,6 +817,62 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 315661,
+      "text": "Валуйки\nРакетная опасность\nБелгородская область",
+      "ts": 1796981325,
+      "time_label": "11.12.2026 12:28 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 98562,
+      "text": "Пуски на Валуйки и район!\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1796981312,
+      "time_label": "11.12.2026 12:28 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
+    {
+      "msg_id": 315660,
+      "text": "Белгород, Белгородский район и ситуативно Белгородская область!\nРакетная опасность! Займите Безопасные места!\nПотенциальная опасность для Курской области и Воронежской области\nвнимание по бпла",
+      "ts": 1796981304,
+      "time_label": "11.12.2026 12:28 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 315659,
+      "text": "Белокуракино\nБеловодск\nКонцовка\nФиксации БПЛА и далее на восток\nЛНР",
+      "ts": 1796981299,
+      "time_label": "11.12.2026 12:28 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 98561,
+      "text": "Белгородская область - ракетная опасность!\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1796981287,
+      "time_label": "11.12.2026 12:28 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
+    {
+      "msg_id": 98560,
+      "text": "Брянская область, Калужская область - опасность по БПЛА.\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1796980965,
+      "time_label": "11.12.2026 12:22 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
+    {
+      "msg_id": 114261,
+      "text": "Калужская область\nСмоленская область\nОпасность по БПЛА\nКарта опасностей -\nradar-vrv.ru",
+      "ts": 1796980945,
+      "time_label": "11.12.2026 12:22 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
     {
       "msg_id": 315658,
       "text": "Ещё фиксации БПЛА ЛНР в направлении Воронежской области",
@@ -1259,62 +1456,6 @@
       "time_label": "11.12.2026 10:55 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315606,
-      "text": "Таганрог, Ростов-на-Дону ракетная опасность",
-      "ts": 1796975699,
-      "time_label": "11.12.2026 10:54 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315605,
-      "text": "Луганск\nРакетная опасность\nЛНР",
-      "ts": 1796975677,
-      "time_label": "11.12.2026 10:54 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315604,
-      "text": "Счасть и далее на Юг\nФиксации ракет\nЛНР",
-      "ts": 1796975652,
-      "time_label": "11.12.2026 10:54 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315603,
-      "text": "ЛДНР\nРакетная опасность",
-      "ts": 1796975647,
-      "time_label": "11.12.2026 10:54 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315602,
-      "text": "Ставропольский край ракетная опасность\nвнимание по бпла",
-      "ts": 1796975631,
-      "time_label": "11.12.2026 10:53 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315600,
-      "text": "Краснодарский Край\nРакетная опасность",
-      "ts": 1796975563,
-      "time_label": "11.12.2026 10:52 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315599,
-      "text": "Волгоградская область\nвнимание по бпла",
-      "ts": 1796975551,
-      "time_label": "11.12.2026 10:52 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1324,15 +1465,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796980712,
-  "last_event_at": "2026-12-11T09:18:32Z",
-  "fetched_at": "2026-12-11T09:20:03.952842Z",
-  "poll_interval_sec": 30,
+  "timestamp": 1796981325,
+  "last_event_at": "2026-12-11T09:28:45Z",
+  "fetched_at": "2026-12-11T09:30:04.852990Z",
+  "poll_interval_sec": 35,
   "meta": {
-    "generated_at": "2026-12-11T09:20:03.952842Z",
-    "source_age_seconds": 91,
-    "city_count": 15,
-    "region_count": 11,
+    "generated_at": "2026-12-11T09:30:04.852990Z",
+    "source_age_seconds": 79,
+    "city_count": 19,
+    "region_count": 12,
     "feed_count": 80
   }
 }
