@@ -289,16 +289,16 @@
       "mvsh": false,
       "mvshDim": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1796971023,
-      "source_text": "11.12.2026 09:37 МСК\nЮг ЛНР Опасность по БПЛА"
+      "fill": "#dc2626",
+      "last_event_ts": 1796971393,
+      "source_text": "11.12.2026 09:43 МСК\nЛНР Ракетная опасность\n\n11.12.2026 09:37 МСК\nЮг ЛНР Опасность по БПЛА"
     },
     "Смоленская область": {
       "bpla": false,
@@ -1273,30 +1273,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1796934536,
       "source_text": "10.12.2026 23:28 МСК\nКрасногвардейское и близлежащие Опасность по БПЛА Республика Крым"
-    },
-    {
-      "key": "докучаевск|донецкая народная республика",
-      "name": "Докучаевск",
-      "lat": 47.7522,
-      "lon": 37.67761,
-      "region": "Донецкая Народная Республика",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1796928488,
-      "source_text": "10.12.2026 21:48 МСК\nДокучаевск и близлежащие Тревога по БПЛА ДНР"
     },
     {
       "key": "рузский|московская область",
@@ -5048,8 +5024,24 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 315573,
+      "text": "Возможно фиксация ракет в направлении Новоайдар\nЛНР",
+      "ts": 1796971444,
+      "time_label": "11.12.2026 09:44 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 315572,
+      "text": "ЛНР\nРакетная опасность",
+      "ts": 1796971393,
+      "time_label": "11.12.2026 09:43 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 315571,
-      "text": "Республика Адыгея",
+      "text": "Республика Адыгея\nотбой по бпла",
       "ts": 1796971101,
       "time_label": "11.12.2026 09:38 МСК",
       "source_id": "lpr1_treugolnik",
@@ -5670,22 +5662,6 @@
       "time_label": "11.12.2026 05:19 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 114220,
-      "text": "Гатчинский район\nЛенинградская область\nСбитие БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1796955426,
-      "time_label": "11.12.2026 05:17 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 114219,
-      "text": "Тосно\nТосненский район\nЛенинградская область\nФиксации БПЛА",
-      "ts": 1796955393,
-      "time_label": "11.12.2026 05:16 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -5695,14 +5671,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796971101,
-  "last_event_at": "2026-12-11T06:38:21Z",
-  "fetched_at": "2026-12-11T06:40:03.352305Z",
+  "timestamp": 1796971444,
+  "last_event_at": "2026-12-11T06:44:04Z",
+  "fetched_at": "2026-12-11T06:50:04.058373Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-11T06:40:03.352305Z",
-    "source_age_seconds": 102,
-    "city_count": 104,
+    "generated_at": "2026-12-11T06:50:04.058373Z",
+    "source_age_seconds": 360,
+    "city_count": 103,
     "region_count": 18,
     "feed_count": 80
   }
