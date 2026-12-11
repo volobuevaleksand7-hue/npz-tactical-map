@@ -66,8 +66,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#dc2626",
-      "last_event_ts": 1796975699,
-      "source_text": "11.12.2026 10:54 МСК\nТаганрог, Ростов-на-Дону ракетная опасность"
+      "last_event_ts": 1796976191,
+      "source_text": "11.12.2026 11:03 МСК\nРостовская область, Волгоградская область - ракетная опасность! 📡 Локатор России - @locatorru"
     },
     "Автономная Республика Крым": {
       "bpla": false,
@@ -213,8 +213,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#dc2626",
-      "last_event_ts": 1796975677,
-      "source_text": "11.12.2026 10:54 МСК\nЛуганск Ракетная опасность ЛНР\n\n11.12.2026 10:46 МСК\nЛДНР Запорожская область РФ Авиационная ракетно бомбовая опасность"
+      "last_event_ts": 1796976228,
+      "source_text": "11.12.2026 10:54 МСК\nЛуганск Ракетная опасность ЛНР\n\n11.12.2026 10:46 МСК\nЛДНР Запорожская область РФ Авиационная ракетно бомбовая опасность\n\n11.12.2026 11:03 МСК\nБунтарь.. В районе Свердловск Червонопартизанск опасность по БПЛА ЛНР"
     },
     "Донецкая Народная Республика": {
       "bpla": false,
@@ -240,23 +240,23 @@
     "Волгоградская область": {
       "bpla": false,
       "bplaDim": false,
-      "attention": true,
+      "attention": false,
       "danger": false,
       "uab": false,
       "uabDim": false,
       "mvsh": false,
       "mvshDim": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#e8e4c4",
-      "last_event_ts": 1796975551,
-      "source_text": "11.12.2026 10:52 МСК\nВолгоградская область внимание по бпла"
+      "fill": "#dc2626",
+      "last_event_ts": 1796976191,
+      "source_text": "11.12.2026 11:03 МСК\nРостовская область, Волгоградская область - ракетная опасность! 📡 Локатор России - @locatorru"
     }
   },
   "cities": [
@@ -451,11 +451,67 @@
       "fill": "#ea580c",
       "last_event_ts": 1796975948,
       "source_text": "11.12.2026 10:59 МСК\nЩелкино и близлежащие Тревога по БПЛА, в т.ч. на электротяге Республика Крым"
+    },
+    {
+      "key": "свердловск|луганская народная республика",
+      "name": "Свердловск",
+      "lat": 48.08964,
+      "lon": 39.65243,
+      "region": "Луганская Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1796976228,
+      "source_text": "11.12.2026 11:03 МСК\nБунтарь.. В районе Свердловск Червонопартизанск опасность по БПЛА ЛНР"
     }
   ],
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 315611,
+      "text": "Бунтарь.. В районе Свердловск\nЧервонопартизанск  опасность по БПЛА\nЛНР",
+      "ts": 1796976228,
+      "time_label": "11.12.2026 11:03 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 98547,
+      "text": "Ростовская область, Волгоградская область - ракетная опасность!\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1796976191,
+      "time_label": "11.12.2026 11:03 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
+    {
+      "msg_id": 114252,
+      "text": "Ростовская область\nРакетная опасность\nКарта опасностей -\nradar-vrv.ru",
+      "ts": 1796976190,
+      "time_label": "11.12.2026 11:03 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 114251,
+      "text": "Волгоградская область\nРакетная опасность\nКарта опасностей -\nradar-vrv.ru",
+      "ts": 1796976173,
+      "time_label": "11.12.2026 11:02 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
     {
       "msg_id": 315610,
       "text": "Щелкино и близлежащие\nТревога по БПЛА, в т.ч. на электротяге\nРеспублика Крым",
@@ -1063,38 +1119,6 @@
       "time_label": "11.12.2026 07:53 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315546,
-      "text": "Орловская область\nОпасность по БПЛА сохраняется",
-      "ts": 1796964760,
-      "time_label": "11.12.2026 07:52 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315545,
-      "text": "",
-      "ts": 1796964117,
-      "time_label": "11.12.2026 07:41 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 315544,
-      "text": "Новгородская область\nотбой по бпла",
-      "ts": 1796963925,
-      "time_label": "11.12.2026 07:38 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 114240,
-      "text": "Новгородская область\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1796963860,
-      "time_label": "11.12.2026 07:37 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1104,14 +1128,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1796975948,
-  "last_event_at": "2026-12-11T07:59:08Z",
-  "fetched_at": "2026-12-11T08:00:04.907221Z",
-  "poll_interval_sec": 30,
+  "timestamp": 1796976228,
+  "last_event_at": "2026-12-11T08:03:48Z",
+  "fetched_at": "2026-12-11T08:10:03.460453Z",
+  "poll_interval_sec": 35,
   "meta": {
-    "generated_at": "2026-12-11T08:00:04.907221Z",
-    "source_age_seconds": 56,
-    "city_count": 8,
+    "generated_at": "2026-12-11T08:10:03.460453Z",
+    "source_age_seconds": 375,
+    "city_count": 9,
     "region_count": 12,
     "feed_count": 80
   }
