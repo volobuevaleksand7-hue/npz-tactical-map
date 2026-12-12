@@ -48,6 +48,27 @@
       "last_event_ts": 1797056087,
       "source_text": "12.12.2026 09:14 МСК\nБелогорский район Зуя Особое внимание Трасса Таврида Опасность по МРШ Республика Крым"
     },
+    "Белгородская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1797059415,
+      "source_text": "12.12.2026 10:10 МСК\nШебекино и близлежащие Белгородская область Тревога по БПЛА"
+    },
     "Запорожская область": {
       "bpla": false,
       "bplaDim": false,
@@ -137,6 +158,30 @@
       "source_text": "12.12.2026 00:49 МСК\nСенокосное Красноперекопский район Армянск и близлежащие Опасность по МРШ со сбросами Республика Крым"
     },
     {
+      "key": "шебекино|белгородская область",
+      "name": "Шебекино",
+      "lat": 50.41342,
+      "lon": 36.92537,
+      "region": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797059415,
+      "source_text": "12.12.2026 10:10 МСК\nШебекино и близлежащие Белгородская область Тревога по БПЛА"
+    },
+    {
       "key": "приморск|запорожская область",
       "name": "Приморск",
       "lat": 46.734536,
@@ -159,30 +204,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1797050427,
       "source_text": "12.12.2026 07:40 МСК\nтрасса Р - 280 Акимовка- Мелитополь Мелитополь-Владимировка Владимировка-Приморск Приморск-Бердянск Бердянск-Червоное Поле Запорожская область РФ опасность по БПЛА/фпв"
-    },
-    {
-      "key": "витино|автономная республика крым",
-      "name": "Витино",
-      "lat": 45.208513,
-      "lon": 33.153134,
-      "region": "Автономная Республика Крым",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": false,
-      "attention": true,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#f0c4a0",
-      "last_event_ts": 1797049099,
-      "source_text": "12.12.2026 07:18 МСК\nВитино и близлежащие Республика Крым внимание по БПЛА"
     },
     {
       "key": "каштановка|автономная республика крым",
@@ -405,6 +426,14 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 316300,
+      "text": "Шебекино и близлежащие\nБелгородская область\nТревога по БПЛА",
+      "ts": 1797059415,
+      "time_label": "12.12.2026 10:10 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 316299,
       "text": "Луганск\nОсобое внимание трасса\nОпасность по БПЛА Хорнет\nЛНР",
@@ -1036,14 +1065,6 @@
       "time_label": "12.12.2026 03:49 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 114785,
-      "text": "Рыбинск\nЯрославская область\nФиксация БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797036537,
-      "time_label": "12.12.2026 03:48 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1053,15 +1074,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797057277,
-  "last_event_at": "2026-12-12T06:34:37Z",
-  "fetched_at": "2026-12-12T07:10:03.487167Z",
-  "poll_interval_sec": 30,
+  "timestamp": 1797059415,
+  "last_event_at": "2026-12-12T07:10:15Z",
+  "fetched_at": "2026-12-12T07:20:04.530809Z",
+  "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-12T07:10:03.487167Z",
-    "source_age_seconds": 2126,
+    "generated_at": "2026-12-12T07:20:04.530809Z",
+    "source_age_seconds": 589,
     "city_count": 10,
-    "region_count": 5,
+    "region_count": 6,
     "feed_count": 80
   }
 }
