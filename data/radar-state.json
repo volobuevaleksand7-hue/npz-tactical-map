@@ -30,30 +30,6 @@
       "last_event_ts": 1797081857,
       "source_text": "12.12.2026 16:24 МСК\nЧерноморский р-н Раздольненский р-н Мыс Тарханкут и близлежащие Республика Крым С моря с северо-запада фиксации реактивных БПЛА в направлении\n\n11.12.2026 23:52 МСК\nКаштановка Бахчевка Соколы Орловка Серебрянка и близлежащие Опасность по МРШ со сбросами Республика Крым"
     },
-    "Калужская область": {
-      "bpla": false,
-      "bplaDim": false,
-      "attention": false,
-      "danger": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "bplaFill": true,
-      "uabFill": false,
-      "mvshFill": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1797084746,
-      "source_text": "12.12.2026 17:12 МСК\nУльяновский район Калужская область Фиксация БПЛА Карта опасностей - radar-vrv.ru"
-    },
     "Луганская Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -319,6 +295,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1797080189,
       "source_text": "12.12.2026 15:56 МСК\nРубежное и близлежащие ЛНР опасность по БПЛА"
+    },
+    {
+      "key": "шалаево|белгородская область",
+      "name": "Шалаево",
+      "lat": 50.0840039,
+      "lon": 38.0790306,
+      "region": "Белгородская область",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797089310,
+      "source_text": "12.12.2026 18:28 МСК\nШалаево Валуйский МО Тревога по БПЛА Белгородская область"
     },
     {
       "key": "борки|белгородская область",
@@ -1018,30 +1018,6 @@
     }
   ],
   "districts": {
-    "RUS.23.25_1": {
-      "gid_2": "RUS.23.25_1",
-      "name_ru": "Ульяновский район",
-      "region_ru": "Калужская область",
-      "bpla": true,
-      "bplaDim": false,
-      "danger": false,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797084746,
-      "source_text": "12.12.2026 17:12 МСК\nУльяновский район Калужская область Фиксация БПЛА Карта опасностей - radar-vrv.ru"
-    },
     "RUS.52.2_1": {
       "gid_2": "RUS.52.2_1",
       "name_ru": "Дмитровский район",
@@ -1475,20 +1451,32 @@
       "source_text": "12.12.2026 15:25 МСК\nСкадовский район и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
     }
   },
-  "airport_markers": [
-    {
-      "key": "калуга (грабцево)",
-      "name": "КАЛУГА",
-      "match_text": "КАЛУГА (Грабцево)",
-      "lat": 54.549999,
-      "lon": 36.366669,
-      "closed": true,
-      "last_event_ts": 1797084653,
-      "city": "Калуга",
-      "source_text": "▫️\nАэропорт\nКАЛУГА\n(Грабцево)\n✈️\nВВЕДЕНЫ\nвременные ограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения необходимы для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMAX"
-    }
-  ],
+  "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 316411,
+      "text": "УГРОЗА ПОВТОРНОЙ АТАКИ БПЛА в Валуйском МО Оставайтесь дома, не подходите к окнам или пройдите в укрытие\nБелгородская область",
+      "ts": 1797089846,
+      "time_label": "12.12.2026 18:37 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 316410,
+      "text": "Калужская область\nотбой по бпла",
+      "ts": 1797089522,
+      "time_label": "12.12.2026 18:32 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 9801,
+      "text": "⬜️\nАэропорт\nКАЛУГА\n(Грабцево)\n✈️\nСНЯТЫ\nограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения вводили для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMAX",
+      "ts": 1797089423,
+      "time_label": "12.12.2026 18:30 МСК",
+      "source_id": "favt_info",
+      "source_label": "Росавиация"
+    },
     {
       "msg_id": 316409,
       "text": "Шалаево\nВалуйский МО\nТревога по БПЛА\nБелгородская область",
@@ -2104,30 +2092,6 @@
       "time_label": "12.12.2026 16:08 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 316361,
-      "text": "Рубежное и близлежащие\nЛНР\nопасность по БПЛА",
-      "ts": 1797080189,
-      "time_label": "12.12.2026 15:56 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 316360,
-      "text": "Противник готовит пуски БПЛА от Одесской области",
-      "ts": 1797079534,
-      "time_label": "12.12.2026 15:45 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 316358,
-      "text": "Грушевка\nКорчма\nОпасность по БПЛА Хорнет\nХерсонская область РФ",
-      "ts": 1797078675,
-      "time_label": "12.12.2026 15:31 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2137,15 +2101,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797089310,
-  "last_event_at": "2026-12-12T15:28:30Z",
-  "fetched_at": "2026-12-12T15:30:04.339106Z",
+  "timestamp": 1797089846,
+  "last_event_at": "2026-12-12T15:37:26Z",
+  "fetched_at": "2026-12-12T15:40:03.441055Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-12T15:30:04.339106Z",
-    "source_age_seconds": 94,
-    "city_count": 30,
-    "region_count": 12,
+    "generated_at": "2026-12-12T15:40:03.441055Z",
+    "source_age_seconds": 157,
+    "city_count": 31,
+    "region_count": 11,
     "feed_count": 80
   }
 }
