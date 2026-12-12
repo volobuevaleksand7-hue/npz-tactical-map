@@ -150,6 +150,30 @@
       "last_event_ts": 1797059966,
       "source_text": "12.12.2026 10:19 МСК\nОт Волоконовки в направлении Красногвардейский район фиксация БПЛА Белгородская область"
     },
+    "Воронежская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1797063757,
+      "source_text": "12.12.2026 11:22 МСК\nРоссошь Россошанский район И близлежащие Тревога по БПЛА Воронежская область"
+    },
     "Херсонская область": {
       "bpla": false,
       "bplaDim": false,
@@ -171,8 +195,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#dc2626",
-      "last_event_ts": 1797061677,
-      "source_text": "12.12.2026 10:47 МСК\nСкадовский район Ракетная опасность Херсонская область РФ"
+      "last_event_ts": 1797064017,
+      "source_text": "12.12.2026 10:47 МСК\nСкадовский район Ракетная опасность Херсонская область РФ\n\n12.12.2026 11:26 МСК\nЧаплынка и близлежащие Внимание по БПЛА Херсонская область РФ"
     }
   },
   "cities": [
@@ -415,6 +439,54 @@
       "fill": "#ea580c",
       "last_event_ts": 1797050427,
       "source_text": "12.12.2026 07:40 МСК\nтрасса Р - 280 Акимовка- Мелитополь Мелитополь-Владимировка Владимировка-Приморск Приморск-Бердянск Бердянск-Червоное Поле Запорожская область РФ опасность по БПЛА/фпв"
+    },
+    {
+      "key": "россошь|воронежская область",
+      "name": "Россошь",
+      "lat": 51.1209,
+      "lon": 38.5116,
+      "region": "Воронежская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797063757,
+      "source_text": "12.12.2026 11:22 МСК\nРоссошь Россошанский район И близлежащие Тревога по БПЛА Воронежская область"
+    },
+    {
+      "key": "чаплынка|херсонская область",
+      "name": "Чаплынка",
+      "lat": 46.36454,
+      "lon": 33.54087,
+      "region": "Херсонская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": true,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#f0c4a0",
+      "last_event_ts": 1797064017,
+      "source_text": "12.12.2026 11:26 МСК\nЧаплынка и близлежащие Внимание по БПЛА Херсонская область РФ"
     }
   ],
   "districts": {
@@ -489,10 +561,50 @@
       "fill": "#dc2626",
       "last_event_ts": 1797061677,
       "source_text": "12.12.2026 10:47 МСК\nСкадовский район Ракетная опасность Херсонская область РФ"
+    },
+    "RUS.79.30_1": {
+      "gid_2": "RUS.79.30_1",
+      "name_ru": "Россошанский район",
+      "region_ru": "Воронежская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797063757,
+      "source_text": "12.12.2026 11:22 МСК\nРоссошь Россошанский район И близлежащие Тревога по БПЛА Воронежская область"
     }
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 316316,
+      "text": "Чаплынка и близлежащие\nВнимание по БПЛА\nХерсонская область РФ",
+      "ts": 1797064017,
+      "time_label": "12.12.2026 11:26 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 316315,
+      "text": "Россошь\nРоссошанский район\nИ близлежащие\nТревога по БПЛА\nВоронежская область",
+      "ts": 1797063757,
+      "time_label": "12.12.2026 11:22 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 316314,
       "text": "Белгородская область\nКурская область\nОрловская область\nОтбой авиационной ракетно-бомбовой опасности",
@@ -500,14 +612,6 @@
       "time_label": "12.12.2026 11:04 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 114813,
-      "text": "Просим службы МЧС РСЧС\nи подразделения ДРО РЛС ПВН ПВО выйти с нами на связь по контакту обратной связи\n@vrv_support\nа\nтак же, ОД(оперативных дежурных) , работников НПЗ, аэродромов и тд, обладающих информацией\nУ нас в команде более 275 человек(со служб ~245), работаем с мая 24 года\nДля подписчиков, свидетелей пролетов/сбитий БПЛА есть обратная связь по кнопке снизу в TG(в MAX в описании, в ВК кнопка сверху страницы)\nОбратная связь MAX для военных:\nhttps://max.ru/u/f9LHodD0cOICV1Ss9Q5rHZiKLYFTeEDqJNO_zKdRskqMng1_JszeCQi7PEE\n❗️\nПоделитесь каналом с близкими\n❗️",
-      "ts": 1797062568,
-      "time_label": "12.12.2026 11:02 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     },
     {
       "msg_id": 316313,
@@ -1124,14 +1228,6 @@
       "time_label": "12.12.2026 04:32 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 114792,
-      "text": "Республика Татарстан\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797039113,
-      "time_label": "12.12.2026 04:31 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1141,15 +1237,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797062689,
-  "last_event_at": "2026-12-12T08:04:49Z",
-  "fetched_at": "2026-12-12T08:20:03.943841Z",
+  "timestamp": 1797064017,
+  "last_event_at": "2026-12-12T08:26:57Z",
+  "fetched_at": "2026-12-12T08:30:03.396358Z",
   "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-12T08:20:03.943841Z",
-    "source_age_seconds": 914,
-    "city_count": 10,
-    "region_count": 7,
+    "generated_at": "2026-12-12T08:30:03.396358Z",
+    "source_age_seconds": 186,
+    "city_count": 12,
+    "region_count": 8,
     "feed_count": 80
   }
 }
