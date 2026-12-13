@@ -291,8 +291,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797123786,
-      "source_text": "13.12.2026 04:03 МСК\nСмоленская область Единичные фиксации от Почепского района Брянской области внимание по бпла"
+      "last_event_ts": 1797124662,
+      "source_text": "13.12.2026 04:17 МСК\nЖуковка и близлежащие Тревога по БПЛА Брянская область"
     },
     "Автономная Республика Крым": {
       "bpla": false,
@@ -871,6 +871,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1797092464,
       "source_text": "12.12.2026 19:21 МСК\nСтаробельск И близлежащие Опасность по БПЛА Хорнет Особое внимание трассы ЛНР"
+    },
+    {
+      "key": "жуковка|брянская область",
+      "name": "Жуковка",
+      "lat": 53.53381,
+      "lon": 33.73075,
+      "region": "Брянская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797124662,
+      "source_text": "13.12.2026 04:17 МСК\nЖуковка и близлежащие Тревога по БПЛА Брянская область"
     }
   ],
   "districts": {
@@ -1094,12 +1118,28 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 316548,
+      "text": "Жуковка и близлежащие\nТревога по БПЛА\nБрянская область",
+      "ts": 1797124662,
+      "time_label": "13.12.2026 04:17 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 316547,
       "text": "Смоленская область\nЕдиничные фиксации от Почепского района Брянской области\nвнимание по бпла",
       "ts": 1797123786,
       "time_label": "13.12.2026 04:03 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 114865,
+      "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\nСписок в TG\nСписок в MAX",
+      "ts": 1797123778,
+      "time_label": "13.12.2026 04:02 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
     },
     {
       "msg_id": 316546,
@@ -1716,22 +1756,6 @@
       "time_label": "12.12.2026 22:51 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 316502,
-      "text": "Пензенская область\nвнимание по бпла",
-      "ts": 1797105022,
-      "time_label": "12.12.2026 22:50 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 316501,
-      "text": "Саратовская область\nвнимание по бпла",
-      "ts": 1797104981,
-      "time_label": "12.12.2026 22:49 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1741,14 +1765,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797123786,
-  "last_event_at": "2026-12-13T01:03:06Z",
-  "fetched_at": "2026-12-13T01:10:02.603776Z",
+  "timestamp": 1797124662,
+  "last_event_at": "2026-12-13T01:17:42Z",
+  "fetched_at": "2026-12-13T01:20:04.217305Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-13T01:10:02.603776Z",
-    "source_age_seconds": 416,
-    "city_count": 21,
+    "generated_at": "2026-12-13T01:20:04.217305Z",
+    "source_age_seconds": 142,
+    "city_count": 22,
     "region_count": 15,
     "feed_count": 80
   }
