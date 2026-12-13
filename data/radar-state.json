@@ -78,6 +78,30 @@
       "last_event_ts": 1797109123,
       "source_text": "12.12.2026 23:58 МСК\nРостовская область Опасность по БПЛА сохраняется"
     },
+    "Калужская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1797121202,
+      "source_text": "13.12.2026 03:20 МСК\nБрянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется. По всем остальным регионам тишина и спокойствие. 📡 Локатор России - @locatorru"
+    },
     "Смоленская область": {
       "bpla": false,
       "bplaDim": false,
@@ -267,8 +291,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797111711,
-      "source_text": "13.12.2026 00:41 МСК\nБрянская область - опасность по БПЛА сохраняется. Пока единичные. Без массовости. 📡 Локатор России - @locatorru"
+      "last_event_ts": 1797121202,
+      "source_text": "13.12.2026 03:20 МСК\nБрянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется. По всем остальным регионам тишина и спокойствие. 📡 Локатор России - @locatorru"
     },
     "Автономная Республика Крым": {
       "bpla": false,
@@ -315,8 +339,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797101898,
-      "source_text": "12.12.2026 21:58 МСК\nОрловская область Опасность по БПЛА сохраняется"
+      "last_event_ts": 1797121202,
+      "source_text": "13.12.2026 03:20 МСК\nБрянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется. По всем остальным регионам тишина и спокойствие. 📡 Локатор России - @locatorru"
     },
     "Донецкая Народная Республика": {
       "bpla": false,
@@ -1018,30 +1042,6 @@
       "last_event_ts": 1797083248,
       "source_text": "12.12.2026 16:47 МСК\nКромской район Орловская область Фиксации БПЛА Карта опасностей - radar-vrv.ru"
     },
-    "UKR.9.15_1": {
-      "gid_2": "UKR.9.15_1",
-      "name_ru": "Скадовский район",
-      "region_ru": "Херсонская область",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797078321,
-      "source_text": "12.12.2026 15:25 МСК\nСкадовский район и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
-    },
     "RUS.8.20_1": {
       "gid_2": "RUS.8.20_1",
       "name_ru": "Погарский район",
@@ -1093,6 +1093,14 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 98751,
+      "text": "Брянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется.\nПо всем остальным регионам тишина и спокойствие.\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1797121202,
+      "time_label": "13.12.2026 03:20 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
     {
       "msg_id": 316544,
       "text": "Краснодар\nЗвуки опасности не несут",
@@ -1724,14 +1732,6 @@
       "time_label": "12.12.2026 22:47 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 114847,
-      "text": "Тамбовская область\nРакетная опасность\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797104861,
-      "time_label": "12.12.2026 22:47 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1741,15 +1741,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797121032,
-  "last_event_at": "2026-12-13T00:17:12Z",
-  "fetched_at": "2026-12-13T00:20:03.551372Z",
-  "poll_interval_sec": 25,
+  "timestamp": 1797121202,
+  "last_event_at": "2026-12-13T00:20:02Z",
+  "fetched_at": "2026-12-13T00:30:03.600171Z",
+  "poll_interval_sec": 40,
   "meta": {
-    "generated_at": "2026-12-13T00:20:03.551372Z",
-    "source_age_seconds": 171,
+    "generated_at": "2026-12-13T00:30:03.600171Z",
+    "source_age_seconds": 601,
     "city_count": 21,
-    "region_count": 14,
+    "region_count": 15,
     "feed_count": 80
   }
 }
