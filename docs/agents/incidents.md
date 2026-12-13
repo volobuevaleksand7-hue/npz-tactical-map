@@ -31,28 +31,31 @@ opened: <дата МСК> — <кто/что завёл>
 
 <!-- INCIDENTS BELOW (newest first) -->
 
-## [OPEN] video-weekly-2026-12-13
-status: OPEN
+## [RESOLVED] video-weekly-2026-12-13
+status: RESOLVED
 opened: 2026-12-13 18:20 МСК — video-watchdog
 weekly за 2026-12-13: cron-missed. в video.log нет строки «weekly 2026-12-13» — cron не стартовал
 Что сделать:
 - `crontab -l | grep -n weekly` — строка на месте? `systemctl status cron`, `grep CRON /var/log/syslog | tail`
 - запусти вручную в tmux (без pty рендер падает): `tmux new -d -s v "cd /root/npz-tactical-map/video && ./weekly/weekly.sh"`
 
-## [OPEN] video-disk-2026-12-13
-status: OPEN
+resolved: 2026-12-13 20:15 МСК — проблема исчезла (авто, сторож)
+## [RESOLVED] video-disk-2026-12-13
+status: RESOLVED
 opened: 2026-12-13 10:10 МСК — video-watchdog
 сервер за 2026-12-13: disk-low. свободно 3.0 ГБ
 Что сделать:
 - освободи место: `du -xh /root --max-depth=2 | sort -h | tail -20`; `video/cleanup.sh`; не трогать video/reel/cache/tts, /root/tts-models, data/
 
-## [OPEN] video-reel-2026-12-13
-status: OPEN
+resolved: 2026-12-13 20:15 МСК — проблема исчезла (авто, сторож)
+## [RESOLVED] video-reel-2026-12-13
+status: RESOLVED
 opened: 2026-12-13 09:30 МСК — video-watchdog
 reel за 2026-12-13: build-failed. ролик не собран, rc=2
 Что сделать:
 - найди «не собран» в video.log, исправь причину, перезапусти в tmux
 
+resolved: 2026-12-13 20:15 МСК — проблема исчезла (авто, сторож)
 ## [RESOLVED] video-disk-2026-12-13
 status: RESOLVED
 opened: 2026-12-13 03:00 МСК — video-watchdog
