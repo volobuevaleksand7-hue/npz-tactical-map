@@ -43,16 +43,16 @@
       "uabFill": false,
       "mvshFill": true,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": true,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1797147487,
-      "source_text": "13.12.2026 10:38 МСК\nНовоалексеевка и близлежащие Опасность по БПЛА Херсонская область РФ Особое внимание трассы\n\n13.12.2026 09:20 МСК\nХерсонская область РФ Опасность по МРШ Особое внимание Корчма и близлежащие Херсонская область РФ"
+      "fill": "#dc2626",
+      "last_event_ts": 1797148069,
+      "source_text": "13.12.2026 10:47 МСК\nХерсонская область РФ Авиационная ракетно бомбовая опасность\n\n13.12.2026 10:38 МСК\nНовоалексеевка и близлежащие Опасность по БПЛА Херсонская область РФ Особое внимание трассы\n\n13.12.2026 09:20 МСК\nХерсонская область РФ Опасность по МРШ Особое внимание Корчма и близлежащие Херсонская область РФ"
     },
     "Севастополь": {
       "bpla": false,
@@ -99,8 +99,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797146528,
-      "source_text": "13.12.2026 10:22 МСК\nМелитопольский район Акимовка и близлежащие Особое внимание трассы Опасность по БПЛА Запорожская область РФ"
+      "last_event_ts": 1797148055,
+      "source_text": "13.12.2026 10:47 МСК\nПриазовское Ещё фиксации БПЛА Запорожская область РФ"
     },
     "Курская область": {
       "bpla": false,
@@ -245,8 +245,8 @@
       "pvo": false,
       "bplaLaunchAnim": false,
       "fill": "#ea580c",
-      "last_event_ts": 1797146254,
-      "source_text": "13.12.2026 10:17 МСК\nДорожное направление Червоное Поле -Осипенко-Приморск Тревога по БПЛА Запорожская область РФ"
+      "last_event_ts": 1797147980,
+      "source_text": "13.12.2026 10:46 МСК\nПриморск и близлежащие Тревога по БПЛА с запада Запорожская область РФ"
     },
     {
       "key": "севастополь|севастополь",
@@ -679,6 +679,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1797147487,
       "source_text": "13.12.2026 10:38 МСК\nНовоалексеевка и близлежащие Опасность по БПЛА Херсонская область РФ Особое внимание трассы"
+    },
+    {
+      "key": "приазовское|запорожская область",
+      "name": "Приазовское",
+      "lat": 46.73123,
+      "lon": 35.64082,
+      "region": "Запорожская область",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797148055,
+      "source_text": "13.12.2026 10:47 МСК\nПриазовское Ещё фиксации БПЛА Запорожская область РФ"
     }
   ],
   "districts": {
@@ -902,6 +926,54 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 316599,
+      "text": "Херсонская область РФ\nАвиационная ракетно бомбовая опасность",
+      "ts": 1797148069,
+      "time_label": "13.12.2026 10:47 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 316598,
+      "text": "Приазовское\nЕщё фиксации БПЛА\nЗапорожская область РФ",
+      "ts": 1797148055,
+      "time_label": "13.12.2026 10:47 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 316597,
+      "text": "Север Бердянска\nрн Малиновка курсом на Юго-Восток фиксация БПЛА\nЗапорожская область РФ",
+      "ts": 1797148031,
+      "time_label": "13.12.2026 10:47 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 316596,
+      "text": "Приморск и близлежащие\nТревога по БПЛА с запада\nЗапорожская область РФ",
+      "ts": 1797147980,
+      "time_label": "13.12.2026 10:46 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 316595,
+      "text": "Вся трасса Р-280\nВысокая активность БПЛА противника\nПринять меры безопасности",
+      "ts": 1797147884,
+      "time_label": "13.12.2026 10:44 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 316594,
+      "text": "Приазовское и близлежащие\nОпасность по БПЛА\nЗапорожская область РФ",
+      "ts": 1797147836,
+      "time_label": "13.12.2026 10:43 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 316593,
       "text": "Новоалексеевка и близлежащие\nОпасность по БПЛА\nХерсонская область РФ\nОсобое внимание трассы",
       "ts": 1797147487,
@@ -1020,22 +1092,6 @@
       "time_label": "13.12.2026 10:14 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 316580,
-      "text": "Основной канал:\nhttps://t.me/lpr1_treugolnik\nОсновной канал в МАХ\nhttps://max.ru/channel_LPR1_treugolnik\nЧат-бот:\nt.me//treugolniklnr_bot\nРезервный: Чат-бот\nt.me//Ipr1_treugolnik_bot\nТерриториальные Каналы тревог в Телеграм\nhttps://t.me/lpr1_treugolnik/313924\nТерриториальные каналы тревог в МАХ\nhttps://t.me/lpr1_treugolnik/316484\nLPR 1 Методика, новости\nhttps://t.me/lpr1novosti\nРеклама:\nt.me//Lpr1reklama",
-      "ts": 1797145655,
-      "time_label": "13.12.2026 10:07 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 316579,
-      "text": "Основной канал:\nhttps://t.me/lpr1_treugolnik\nОсновной канал в МАХ\nhttps://max.ru/channel_LPR1_treugolnik\nЧат-бот:\nt.me//treugolniklnr_bot\nРезервный: Чат-бот\nt.me//Ipr1_treugolnik_bot\nТерриториальные Каналы тревог в Телеграм\nhttps://t.me/lpr1_treugolnik/313924\nТерриториальные каналы тревог в МАХ\nРеспублика Крым и Севастополь\nhttps://max.ru/channel_lpr1Crime\nКраснодарский край\nhttps://max.ru/channel_lpr1Krasnodar\nLPR 1 Методика, новости\nhttps://t.me/lpr1novosti\nРеклама:\nt.me//Lpr1reklama",
-      "ts": 1797145532,
-      "time_label": "13.12.2026 10:05 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     },
     {
       "msg_id": 316578,
@@ -1508,38 +1564,6 @@
       "time_label": "12.12.2026 23:59 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 114863,
-      "text": "Ростовская область\nОтбой ракетной опасности\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797109163,
-      "time_label": "12.12.2026 23:59 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 316537,
-      "text": "Ростовская область\nОпасность по БПЛА сохраняется",
-      "ts": 1797109123,
-      "time_label": "12.12.2026 23:58 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 316536,
-      "text": "Ростовская область\nОтбой Ракетной опасности",
-      "ts": 1797109073,
-      "time_label": "12.12.2026 23:57 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 316535,
-      "text": "Таганрог\nРостовская область\nРакетная опасность\nПовторно",
-      "ts": 1797108891,
-      "time_label": "12.12.2026 23:54 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1549,14 +1573,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797147487,
-  "last_event_at": "2026-12-13T07:38:07Z",
-  "fetched_at": "2026-12-13T07:40:03.871460Z",
+  "timestamp": 1797148069,
+  "last_event_at": "2026-12-13T07:47:49Z",
+  "fetched_at": "2026-12-13T07:50:03.964718Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-13T07:40:03.871460Z",
-    "source_age_seconds": 116,
-    "city_count": 21,
+    "generated_at": "2026-12-13T07:50:03.964718Z",
+    "source_age_seconds": 134,
+    "city_count": 22,
     "region_count": 7,
     "feed_count": 80
   }
