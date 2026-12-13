@@ -369,6 +369,30 @@
   },
   "cities": [
     {
+      "key": "одесская область",
+      "name": "Одесская область",
+      "lat": 46.484207,
+      "lon": 30.731689,
+      "region": null,
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": true,
+      "fill": "#ea580c",
+      "last_event_ts": 1797122315,
+      "source_text": "13.12.2026 03:38 МСК\nОдесса Ожидаются запуски БПЛА"
+    },
+    {
       "key": "туапсе|краснодарский край",
       "name": "Туапсе",
       "lat": 44.0984747,
@@ -487,30 +511,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1797114707,
       "source_text": "13.12.2026 01:31 МСК\nМайское Белгород и близлежащие Тревога по БПЛА Белгородская область"
-    },
-    {
-      "key": "грушевка|херсонская область",
-      "name": "Грушевка",
-      "lat": 46.225599,
-      "lon": 33.11342,
-      "region": "Херсонская область",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797078675,
-      "source_text": "12.12.2026 15:31 МСК\nГрушевка Корчма Опасность по БПЛА Хорнет Херсонская область РФ"
     },
     {
       "key": "суземка|брянская область",
@@ -1093,6 +1093,14 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 316545,
+      "text": "Одесса\nОжидаются запуски БПЛА",
+      "ts": 1797122315,
+      "time_label": "13.12.2026 03:38 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 98751,
       "text": "Брянская область, Калужская область, Орловская область - опасность по БПЛА сохраняется.\nПо всем остальным регионам тишина и спокойствие.\n📡\nЛокатор России -\n@locatorru",
@@ -1724,14 +1732,6 @@
       "time_label": "12.12.2026 22:48 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 114848,
-      "text": "Саратовская область\nРакетная опасность\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797104874,
-      "time_label": "12.12.2026 22:47 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1741,13 +1741,13 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797121202,
-  "last_event_at": "2026-12-13T00:20:02Z",
-  "fetched_at": "2026-12-13T00:30:03.600171Z",
-  "poll_interval_sec": 40,
+  "timestamp": 1797122315,
+  "last_event_at": "2026-12-13T00:38:35Z",
+  "fetched_at": "2026-12-13T00:40:03.884122Z",
+  "poll_interval_sec": 55,
   "meta": {
-    "generated_at": "2026-12-13T00:30:03.600171Z",
-    "source_age_seconds": 601,
+    "generated_at": "2026-12-13T00:40:03.884122Z",
+    "source_age_seconds": 88,
     "city_count": 21,
     "region_count": 15,
     "feed_count": 80
