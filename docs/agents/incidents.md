@@ -31,6 +31,14 @@ opened: <дата МСК> — <кто/что завёл>
 
 <!-- INCIDENTS BELOW (newest first) -->
 
+## [OPEN] video-weekly-2026-12-13
+status: OPEN
+opened: 2026-12-13 18:20 МСК — video-watchdog
+weekly за 2026-12-13: cron-missed. в video.log нет строки «weekly 2026-12-13» — cron не стартовал
+Что сделать:
+- `crontab -l | grep -n weekly` — строка на месте? `systemctl status cron`, `grep CRON /var/log/syslog | tail`
+- запусти вручную в tmux (без pty рендер падает): `tmux new -d -s v "cd /root/npz-tactical-map/video && ./weekly/weekly.sh"`
+
 ## [OPEN] video-disk-2026-12-13
 status: OPEN
 opened: 2026-12-13 10:10 МСК — video-watchdog
