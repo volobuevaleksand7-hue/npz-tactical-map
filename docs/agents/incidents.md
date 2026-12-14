@@ -31,13 +31,28 @@ opened: <дата МСК> — <кто/что завёл>
 
 <!-- INCIDENTS BELOW (newest first) -->
 
+## [OPEN] video-reel-2026-12-14
+status: OPEN
+opened: 2026-12-14 09:30 МСК — video-watchdog
+reel за 2026-12-14: build-failed. ролик не собран, rc=2
+Что сделать:
+- найди «не собран» в video.log, исправь причину, перезапусти в tmux
+
 ## [OPEN] video-disk-2026-12-14
 status: OPEN
+opened: 2026-12-14 09:30 МСК — video-watchdog
+сервер за 2026-12-14: disk-low. свободно 3.0 ГБ
+Что сделать:
+- освободи место: `du -xh /root --max-depth=2 | sort -h | tail -20`; `video/cleanup.sh`; не трогать video/reel/cache/tts, /root/tts-models, data/
+
+## [RESOLVED] video-disk-2026-12-14
+status: RESOLVED
 opened: 2026-12-14 03:00 МСК — video-watchdog
 сервер за 2026-12-14: disk-low. свободно 1.8 ГБ
 Что сделать:
 - освободи место: `du -xh /root --max-depth=2 | sort -h | tail -20`; `video/cleanup.sh`; не трогать video/reel/cache/tts, /root/tts-models, data/
 
+resolved: 2026-12-14 08:15 МСК — проблема исчезла (авто, сторож)
 ## [OPEN] video-reel-evening-2026-12-13
 status: OPEN
 opened: 2026-12-13 21:00 МСК — video-watchdog
