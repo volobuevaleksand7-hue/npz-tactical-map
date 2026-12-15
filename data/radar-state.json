@@ -91,16 +91,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1797296316,
-      "source_text": "15.12.2026 03:58 МСК\nТаганрог близлежащие Ростовская область Опасность по БПЛА"
+      "fill": "#dc2626",
+      "last_event_ts": 1797296568,
+      "source_text": "15.12.2026 04:00 МСК\nРостовская область Ракетная опасность\n\n15.12.2026 04:02 МСК\nТаганрог и близлежащие Опасность по БПЛА Принять меры безопасности Ростовская область"
     },
     "Севастополь": {
       "bpla": false,
@@ -147,8 +147,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797295622,
-      "source_text": "15.12.2026 03:47 МСК\nБердянкий район Бердянск и близлежащие Опасность по БПЛА Повторно Запорожская область РФ"
+      "last_event_ts": 1797296580,
+      "source_text": "15.12.2026 04:03 МСК\nБердянск Бердянский район Опасность по БПЛА Запорожская область РФ"
     },
     "Луганская Народная Республика": {
       "bpla": false,
@@ -365,8 +365,8 @@
       "pvo": false,
       "bplaLaunchAnim": false,
       "fill": "#ea580c",
-      "last_event_ts": 1797295622,
-      "source_text": "15.12.2026 03:47 МСК\nБердянкий район Бердянск и близлежащие Опасность по БПЛА Повторно Запорожская область РФ"
+      "last_event_ts": 1797296580,
+      "source_text": "15.12.2026 04:03 МСК\nБердянск Бердянский район Опасность по БПЛА Запорожская область РФ"
     },
     {
       "key": "новоайдар|луганская народная республика",
@@ -455,14 +455,14 @@
       "mvsh": false,
       "mvshDim": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797296316,
-      "source_text": "15.12.2026 03:58 МСК\nТаганрог близлежащие Ростовская область Опасность по БПЛА"
+      "fill": "#dc2626",
+      "last_event_ts": 1797296568,
+      "source_text": "15.12.2026 04:00 МСК\nТаганрог И близлежащие Ракетная опасность Ростовская область\n\n15.12.2026 04:02 МСК\nТаганрог и близлежащие Опасность по БПЛА Принять меры безопасности Ростовская область"
     },
     {
       "key": "антрацит|луганская народная республика",
@@ -1354,6 +1354,30 @@
       "last_event_ts": 1797271247,
       "source_text": "14.12.2026 21:00 МСК\nПоселок Волна и близлежащие Темрюкский район Опасность по БПЛА Краснодарский Край"
     },
+    "UKR.26.16_1": {
+      "gid_2": "UKR.26.16_1",
+      "name_ru": "Бердянский район",
+      "region_ru": "Запорожская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797296580,
+      "source_text": "15.12.2026 04:03 МСК\nБердянск Бердянский район Опасность по БПЛА Запорожская область РФ"
+    },
     "RUS.7.4_1": {
       "gid_2": "RUS.7.4_1",
       "name_ru": "Белгородский район",
@@ -1463,6 +1487,70 @@
     }
   ],
   "recent_messages": [
+    {
+      "msg_id": 115273,
+      "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\nСписок в TG\nСписок в MAX",
+      "ts": 1797296702,
+      "time_label": "15.12.2026 04:05 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 317831,
+      "text": "Бердянск\nБердянский район\nОпасность по БПЛА\nЗапорожская область РФ",
+      "ts": 1797296580,
+      "time_label": "15.12.2026 04:03 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317830,
+      "text": "Таганрог и близлежащие\nОпасность по БПЛА\nПринять меры безопасности\nРостовская область",
+      "ts": 1797296568,
+      "time_label": "15.12.2026 04:02 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317829,
+      "text": "Южная часть\nРостовской области\nОпасность по БПЛА",
+      "ts": 1797296520,
+      "time_label": "15.12.2026 04:02 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317828,
+      "text": "Ростовская область\nРакетная опасность",
+      "ts": 1797296433,
+      "time_label": "15.12.2026 04:00 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317827,
+      "text": "Таганрог\nИ близлежащие\nРакетная опасность\nРостовская область",
+      "ts": 1797296411,
+      "time_label": "15.12.2026 04:00 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 115272,
+      "text": "Таганрог близлежащие\nРостовская область\nРакетная опасность",
+      "ts": 1797296409,
+      "time_label": "15.12.2026 04:00 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 115271,
+      "text": "Ростовская область\nРакетная опасность",
+      "ts": 1797296400,
+      "time_label": "15.12.2026 04:00 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
     {
       "msg_id": 115270,
       "text": "Таганрог близлежащие\nРостовская область\nОпасность по БПЛА",
@@ -2038,70 +2126,6 @@
       "time_label": "14.12.2026 23:38 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 115267,
-      "text": "❗️\nВладимир Зеленский подтвердил \"праздничное перемирие\" со стороны Украины в согласованное с РФ и США время.\n#СВO",
-      "ts": 1797280372,
-      "time_label": "14.12.2026 23:32 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 98993,
-      "text": "Брянская область - опасность по БПЛА сохраняется.\nСельцо, меры предосторожности при сбитии БПЛА.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1797278418,
-      "time_label": "14.12.2026 23:00 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 317759,
-      "text": "Бежица\nБежицкий район\nИ близлежащие\nОпасность по БПЛА\nБрянская область",
-      "ts": 1797278382,
-      "time_label": "14.12.2026 22:59 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 317758,
-      "text": "Сельцо\nИ ближайшие\nВнимание по БПЛА\nБрянская область",
-      "ts": 1797278286,
-      "time_label": "14.12.2026 22:58 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 317757,
-      "text": "Брянская область\nОпасность по БПЛА",
-      "ts": 1797278276,
-      "time_label": "14.12.2026 22:57 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 317756,
-      "text": "Херсонская область РФ\nЕдиничные фиксации БПЛА",
-      "ts": 1797278210,
-      "time_label": "14.12.2026 22:56 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 317755,
-      "text": "Красный Луч и близлежащие\nОпасность по БПЛА\nЛНР",
-      "ts": 1797276513,
-      "time_label": "14.12.2026 22:28 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 317754,
-      "text": "Евпатория и близлежащие\nОтбой опасности БПЛА по ранее объявленным.\nРеспублика Крым",
-      "ts": 1797276100,
-      "time_label": "14.12.2026 22:21 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2111,13 +2135,13 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797296316,
-  "last_event_at": "2026-12-15T00:58:36Z",
-  "fetched_at": "2026-12-15T01:00:03.470918Z",
+  "timestamp": 1797296702,
+  "last_event_at": "2026-12-15T01:05:02Z",
+  "fetched_at": "2026-12-15T01:10:03.733215Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-15T01:00:03.470918Z",
-    "source_age_seconds": 87,
+    "generated_at": "2026-12-15T01:10:03.733215Z",
+    "source_age_seconds": 301,
     "city_count": 41,
     "region_count": 13,
     "feed_count": 80
