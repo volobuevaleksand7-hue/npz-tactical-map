@@ -33,13 +33,13 @@
     "Севастополь": {
       "bpla": false,
       "bplaDim": false,
-      "attention": true,
+      "attention": false,
       "danger": false,
       "uab": false,
       "uabDim": false,
       "mvsh": false,
       "mvshDim": false,
-      "bplaFill": false,
+      "bplaFill": true,
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
@@ -50,9 +50,9 @@
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#e8e4c4",
-      "last_event_ts": 1797333078,
-      "source_text": "15.12.2026 14:11 МСК\nТарханкут Оленевка и близлежащие Отбой опасности по БПЛА Режим повышенного внимания сохраняется Республика Крым"
+      "fill": "#d8c06a",
+      "last_event_ts": 1797340308,
+      "source_text": "15.12.2026 16:11 МСК\nМолочное Ковыльное Ветрянка Серебрянка Красноармейское и близлежащие Опасность по БПЛА Республика Крым"
     },
     "Запорожская область": {
       "bpla": false,
@@ -163,16 +163,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": true,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1797321375,
-      "source_text": "15.12.2026 10:56 МСК\nОрёл Опасность по БПЛА"
+      "fill": "#dc2626",
+      "last_event_ts": 1797340684,
+      "source_text": "15.12.2026 16:18 МСК\nКурская область и близлежащие Авиационная ракетно бомбовая опасность\n\n15.12.2026 10:56 МСК\nОрёл Опасность по БПЛА"
     },
     "Белгородская область": {
       "bpla": false,
@@ -273,13 +273,13 @@
     "Автономная Республика Крым": {
       "bpla": false,
       "bplaDim": false,
-      "attention": true,
+      "attention": false,
       "danger": false,
       "uab": false,
       "uabDim": false,
       "mvsh": false,
       "mvshDim": false,
-      "bplaFill": false,
+      "bplaFill": true,
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
@@ -290,9 +290,9 @@
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#e8e4c4",
-      "last_event_ts": 1797333078,
-      "source_text": "15.12.2026 14:11 МСК\nТарханкут Оленевка и близлежащие Отбой опасности по БПЛА Режим повышенного внимания сохраняется Республика Крым"
+      "fill": "#d8c06a",
+      "last_event_ts": 1797340308,
+      "source_text": "15.12.2026 16:11 МСК\nМолочное Ковыльное Ветрянка Серебрянка Красноармейское и близлежащие Опасность по БПЛА Республика Крым"
     }
   },
   "cities": [
@@ -1063,6 +1063,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1797337927,
       "source_text": "15.12.2026 15:32 МСК\nНоводмитровка вторая Чкалово Федоровка Новотроицкое и близлежащие Опасность по БПЛА Херсонская область РФ"
+    },
+    {
+      "key": "молочное|автономная республика крым",
+      "name": "Молочное",
+      "lat": 45.1972222222222,
+      "lon": 33.2247222222222,
+      "region": "Автономная Республика Крым",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797340308,
+      "source_text": "15.12.2026 16:11 МСК\nМолочное Ковыльное Ветрянка Серебрянка Красноармейское и близлежащие Опасность по БПЛА Республика Крым"
     }
   ],
   "districts": {
@@ -1224,10 +1248,42 @@
   ],
   "recent_messages": [
     {
+      "msg_id": 317963,
+      "text": "Курская область и близлежащие\nАвиационная ракетно бомбовая опасность",
+      "ts": 1797340684,
+      "time_label": "15.12.2026 16:18 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317962,
+      "text": "Курская область\nАвиационная ракетно бомбовая опасность",
+      "ts": 1797340659,
+      "time_label": "15.12.2026 16:17 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317961,
+      "text": "Молочное\nКовыльное\nВетрянка\nСеребрянка\nКрасноармейское и близлежащие\nОпасность по БПЛА\nРеспублика Крым",
+      "ts": 1797340308,
+      "time_label": "15.12.2026 16:11 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 317960,
       "text": "Белгородский МО\nОпасность по БПЛА\nБелгородская область",
       "ts": 1797340128,
       "time_label": "15.12.2026 16:08 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317959,
+      "text": "Дорогие Друзья, коллеги!\nНапоминаем Вам, что предыдущие региональные каналы тревог в ТГ, МАХ, ВК больше нам не принадлежат, и не имеют отношения к ресурсу ЛПР 1. Мы не знаем, что в них публикуется, и не несём ответственности за чужую информацию!\n❗️\nНаши новые каналы тревог по территориальности в ТГ\n❗️\n1. Республика Крым и Севастополь\nhttps://t.me/lpr1Crimea_alarm\n2. Краснодарский Край\nhttps://t.me/lpr1Krasnodar_alarm\n3. Ростовская область\nhttps://t.me/lpr1Rostov_alarm\n4. Белгородская область\nhttps://t.me/lpr1Belgorod_alarm\n5. Курская область\nhttps://t.me/lpr1Kursk_alarm\n6. Брянская область\nhttps://t.me/lpr1Bryansk_alarm\n7. Орловская область\nhttps://t.me/lpr1Orlov_alarm\n8. Воронежская область\nhttps://t.me/lpr1Voronezh_alarm\n9. Херсонская и Запорожская области РФ\nhttps://t.me/lpr1Kherson_alarm\n10. Луганская и Донецкая Народные Республики\nhttps://t.me/Lpr1LDPR_alarm\n11. Харьковская область РФ\nОсновной канал тревог\nhttps://t.me/lpr1_treugolnik\nhttps://t.me/Lpr1_alarm\nMAX\nОсновные  канал тревог\nhttps://max.ru/channel_LPR1_treugolnik\nТерриториальные каналы тревог в МАХ\nhttps://t.me/lpr1_treugolnik/316484\nКанал тревог коллег по тыловым региона:\nhttps://t.me/kupolrussia\nНажимаем на канал своего региона, подписываемся, включаем звук оповещения и получаем тревоги.\nвнимание по бпла",
+      "ts": 1797339827,
+      "time_label": "15.12.2026 16:03 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
     },
@@ -1830,38 +1886,6 @@
       "time_label": "15.12.2026 11:41 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 99006,
-      "text": "Ростовская область - опасность по БПЛА по северу.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1797324060,
-      "time_label": "15.12.2026 11:41 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 115286,
-      "text": "Волгоградская область\nОпасность по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797324031,
-      "time_label": "15.12.2026 11:40 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 317899,
-      "text": "Сегодня мы встречаем профессиональный праздник военнослужащих, которые обеспечивают радиолокационную разведку и контроль воздушного пространства.\nУважаемые, дорогие наши военнослужащие и ветераны радиотехнических войск!\nПоздравляем Вас с профессиональным праздником!\nВаша служба — это невидимый, но прочный щит, который круглосуточно охраняет воздушные рубежи нашей Родины!\nВы первыми обнаруживаете угрозу и передаёте точные данные для принятия решений. Желаем Вам крепчайшего здоровья, надёжности техники, чёткого сигнала и мирного неба! Спасибо за вашу бдительность и преданность долгу!\nПусть радиолокаторы всегда работают без сбоев, а на экранах будут только мирные цели!\nС Уважением!\nКоманда LPR1\nвнимание по бпла",
-      "ts": 1797323671,
-      "time_label": "15.12.2026 11:34 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 317898,
-      "text": "Сватово и близлежащие\nОпасность по БПЛА\nЛНР",
-      "ts": 1797323325,
-      "time_label": "15.12.2026 11:28 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1871,14 +1895,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797340128,
-  "last_event_at": "2026-12-15T13:08:48Z",
-  "fetched_at": "2026-12-15T13:10:03.370853Z",
-  "poll_interval_sec": 25,
+  "timestamp": 1797340684,
+  "last_event_at": "2026-12-15T13:18:04Z",
+  "fetched_at": "2026-12-15T13:20:03.662706Z",
+  "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2026-12-15T13:10:03.370853Z",
-    "source_age_seconds": 75,
-    "city_count": 32,
+    "generated_at": "2026-12-15T13:20:03.662706Z",
+    "source_age_seconds": 119,
+    "city_count": 33,
     "region_count": 12,
     "feed_count": 80
   }
