@@ -91,16 +91,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": true,
-      "rocket_level": true,
-      "aviation": true,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#dc2626",
+      "fill": "#d8c06a",
       "last_event_ts": 1797347355,
-      "source_text": "15.12.2026 16:18 МСК\nКурская область и близлежащие Авиационная ракетно бомбовая опасность\n\n15.12.2026 18:09 МСК\nРыльск Тревога по БПЛА Курская область"
+      "source_text": "15.12.2026 18:09 МСК\nРыльск Тревога по БПЛА Курская область"
     },
     "Белгородская область": {
       "bpla": false,
@@ -1576,14 +1576,6 @@
       "source_label": "ЛПР"
     },
     {
-      "msg_id": 115293,
-      "text": "📡\nТочные данные 24/7 — благодаря каждому из вас.\nМы не зарабатываем на безопасности, мы помогаем её обеспечить.\n🙌\nСпасибо всем, кто ценит наш труд. Ваша поддержка помогает нам быть в строю каждую ночь.\nПоддержать канал:\n👉\nhttps://clck.ru/3VgBJu",
-      "ts": 1797345049,
-      "time_label": "15.12.2026 17:30 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
       "msg_id": 317982,
       "text": "От Каховки на юго-восток, в направлении Зеленый Под и далее\nТревога по БПЛА\nОсобое внимание трассы\nХерсонская область РФ",
       "ts": 1797344915,
@@ -2078,6 +2070,14 @@
       "time_label": "15.12.2026 13:59 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 317924,
+      "text": "Ещё фиксации БПЛА в направлении\nТарханкут\nОленевка\nПринять меры безопасности\nРеспублика Крым",
+      "ts": 1797332190,
+      "time_label": "15.12.2026 13:56 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2089,11 +2089,11 @@
   ],
   "timestamp": 1797347355,
   "last_event_at": "2026-12-15T15:09:15Z",
-  "fetched_at": "2026-12-15T15:10:04.256789Z",
+  "fetched_at": "2026-12-15T15:20:04.780146Z",
   "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2026-12-15T15:10:04.256789Z",
-    "source_age_seconds": 49,
+    "generated_at": "2026-12-15T15:20:04.780146Z",
+    "source_age_seconds": 649,
     "city_count": 43,
     "region_count": 9,
     "feed_count": 80
