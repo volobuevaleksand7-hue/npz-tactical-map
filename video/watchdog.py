@@ -174,6 +174,17 @@ def load_state():
         return {}
 
 
+def _alert_due(key, state, now):
+    """Повторять алерт раз в сутки, пока проблема не решена (раньше — один раз навсегда)."""
+    prev = state.get(key)
+    if not prev:
+        return True
+    try:
+        return (now - datetime.fromisoformat(prev)) >= timedelta(hours=24)
+    except Exception:  # noqa: BLE001
+        return True
+
+
 def run(now, dry):
     day, now_min = now.strftime("%Y-%m-%d"), now.hour * 60 + now.minute
     state, want, closed, msgs = load_state(), {}, set(), []
@@ -191,13 +202,13 @@ def run(now, dry):
             continue
         want[iid] = incident_block(iid, reason, kind, day, detail)
         key = f"{iid}:{reason}"
-        if key not in state:
+        if _alert_due(key, state, now):
             msgs.append((key, tg_text(reason, kind, day, detail, iid)))
     free = shutil.disk_usage("/").free / 2**30
     if free < MIN_FREE_GB:
         iid, key = f"video-disk-{day}", f"video-disk-{day}:disk-low"
         want[iid] = incident_block(iid, "disk-low", "сервер", day, f"свободно {free:.1f} ГБ")
-        if key not in state:
+        if _alert_due(key, state, now):
             msgs.append((key, tg_text("disk-low", "сервер", day, f"свободно {free:.1f} ГБ (рендеру нужно ~3 ГБ)", iid)))
     changed = update_incidents(want, closed, dry)
     for key, text in msgs:
