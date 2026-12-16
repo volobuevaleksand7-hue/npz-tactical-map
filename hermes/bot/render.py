@@ -210,6 +210,74 @@ def _world_lines():
     return ['🌍 <b>Мир:</b> <a href="https://npz-tactical-map.vercel.app/world">%s</a>' % esc(" · ".join(bits))]
 
 
+def _plural_ru(n, one, few, many):
+    n = abs(int(n)) % 100
+    if 11 <= n <= 19:
+        return many
+    n1 = n % 10
+    if n1 == 1:
+        return one
+    if 2 <= n1 <= 4:
+        return few
+    return many
+
+
+def _focus_headline(kind, date_iso, fuel, azs, exch):
+    """Заголовок для дня без свежих ударов. Раньше render брал лид из всего
+    архива и сутками крутил одну и ту же Керчь. Теперь фокус меняется по теме
+    (переработка / биржа / АЗС / мир) и по дню, утро и вечер — разные."""
+    candidates = []
+    nb = fuel.get("national_balance", {}) or {}
+    refineries = fuel.get("refineries", []) or []
+    down = sum(1 for r in refineries if r.get("status") == "down")
+    partial = sum(1 for r in refineries if r.get("status") == "partial")
+    offline = nb.get("capacity_offline_pct")
+    if down or partial or offline:
+        bits = []
+        if down:
+            bits.append("стоит %d НПЗ" % down)
+        if partial:
+            bits.append("частично %d" % partial)
+        if offline:
+            bits.append("выбито ~%s%%" % offline)
+        candidates.append("Переработка: " + ", ".join(bits))
+    if exch.get("ai95_spb_rub_t"):
+        tr = {"spike": "скачок", "rising": "рост", "falling": "спад",
+              "stable": "стабильно"}.get(exch.get("trend"), "")
+        s = "Биржа: АИ-95 %s ₽/т" % spaced(exch["ai95_spb_rub_t"])
+        if exch.get("ai92_spb_rub_t"):
+            s += ", АИ-92 %s ₽/т" % spaced(exch["ai92_spb_rub_t"])
+        if tr:
+            s += " (%s)" % tr
+        candidates.append(s)
+    ndef = sum(1 for r in azs if r.get("level") in DEFICIT_LEVELS)
+    severe = [r.get("region", "") for r in azs if r.get("level") in ("critical", "severe")]
+    if severe or ndef:
+        s = "АЗС:"
+        if severe:
+            s += " сухо — %s" % ", ".join(severe[:2])
+        if ndef > len(severe):
+            rest = ndef - len(severe)
+            s += "; лимиты — ещё %d %s" % (rest, _plural_ru(rest, "регион", "региона", "регионов"))
+        candidates.append(s)
+    try:
+        wl = _world_lines()
+        if wl:
+            txt = re.sub(r"<[^>]+>", "", wl[0]).replace("🌍 ", "").strip()
+            if txt:
+                candidates.append(txt)
+    except Exception:  # noqa: BLE001
+        pass
+    if not candidates:
+        return "Топливный фронт РФ — %s сводка" % ("утренняя" if kind == "morning" else "вечерняя")
+    try:
+        day = datetime.date.fromisoformat(str(date_iso)[:10]).toordinal()
+    except Exception:  # noqa: BLE001
+        day = int(datetime.datetime.now(datetime.timezone.utc).strftime("%j"))
+    idx = (day + (0 if kind == "morning" else 1)) % len(candidates)
+    return candidates[idx][:90]
+
+
 def render_briefing(data, kind="morning"):
     """Строит сводку по редполитике v2. data — dict с ключами:
        strikes (list), voices (list), azs (list), exchange (dict), fuel (dict),
@@ -243,7 +311,9 @@ def render_briefing(data, kind="morning"):
         k in (str(s.get("target", "")) + str(s.get("title", ""))).lower()
         for k in ("нпз", "нефтеперераб", "тэц", "энерг", "подстанц")))
 
-    lead_strike = None if molniya_ref else _pick_lead(recent or strikes)
+    # 16.12.2026: не откатываемся ко всему архиву — иначе каждый день в лиде
+    # одна и та же старая Керчь. Нет свежих ударов → фокус дня из топлива/биржи/АЗС/мира.
+    lead_strike = None if molniya_ref else _pick_lead(recent)
 
     L = []
 
@@ -253,7 +323,7 @@ def render_briefing(data, kind="morning"):
     elif lead_strike:
         headline = "%s: %s" % (lead_strike.get("city", "РФ"), _short_target(lead_strike))
     else:
-        headline = "Топливный фронт РФ — %s сводка" % kind_label.lower()
+        headline = _focus_headline(kind, date_iso, fuel, azs, exch)
     headline = headline[:90]
 
     L.append("🔴 <b>%s</b>" % esc(headline))
@@ -283,7 +353,8 @@ def render_briefing(data, kind="morning"):
         L.append(lead_line)
         L.append("Статус: %s." % conf)
     else:
-        L.append("Существенных изменений за отчётный период не зафиксировано.")
+        L.append("Новых ударов за сутки не зафиксировано." if not recent
+                 else "Существенных изменений за отчётный период не зафиксировано.")
     L.append("")
 
     # ── Удары за сутки ──
@@ -335,7 +406,8 @@ def render_briefing(data, kind="morning"):
         if severe_regions:
             line += " сухо — %s" % esc(", ".join(severe_regions[:4]))
         if ndef > len(severe_regions):
-            line += "; лимиты/талоны — ещё %d регионов" % (ndef - len(severe_regions))
+            rest = ndef - len(severe_regions)
+            line += "; лимиты/талоны — ещё %d %s" % (rest, _plural_ru(rest, "регион", "региона", "регионов"))
         L.append(line)
 
     if exch.get("ai95_spb_rub_t"):
@@ -359,10 +431,15 @@ def render_briefing(data, kind="morning"):
         detail_bits.append("экспорт бензина под запретом")
     blackouts = grid.get("blackout_regions") or []
     if blackouts:
-        bo_txt = "; ".join("%s — %s" % (bo.get("region", ""),
-                            {"rolling": "веерные отключения", "full": "блэкаут"}.get(bo.get("scope"), ""))
-                            for bo in blackouts[:3])
-        detail_bits.append("⚡ %s" % bo_txt)
+        scope_ru = {"rolling": "веерные отключения", "full": "блэкаут",
+                    "partial": "частичные отключения", "total": "полное отключение"}
+        bo_parts = []
+        for bo in blackouts[:3]:
+            sc = scope_ru.get(bo.get("scope"), "")
+            if sc:
+                bo_parts.append("%s — %s" % (bo.get("region", ""), sc))
+        if bo_parts:
+            detail_bits.append("⚡ %s" % "; ".join(bo_parts))
     if detail_bits:
         L.append("<blockquote expandable>%s</blockquote>" % esc("; ".join(detail_bits)))
     L.append("")
