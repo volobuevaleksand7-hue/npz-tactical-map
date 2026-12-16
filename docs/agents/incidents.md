@@ -33,11 +33,19 @@ opened: <дата МСК> — <кто/что завёл>
 
 ## [OPEN] video-disk-2026-12-16
 status: OPEN
+opened: 2026-12-16 08:20 МСК — video-watchdog
+сервер за 2026-12-16: disk-low. свободно 2.6 ГБ
+Что сделать:
+- освободи место: `du -xh /root --max-depth=2 | sort -h | tail -20`; `video/cleanup.sh`; не трогать video/reel/cache/tts, /root/tts-models, data/
+
+## [RESOLVED] video-disk-2026-12-16
+status: RESOLVED
 opened: 2026-12-16 03:00 МСК — video-watchdog
 сервер за 2026-12-16: disk-low. свободно 1.1 ГБ
 Что сделать:
 - освободи место: `du -xh /root --max-depth=2 | sort -h | tail -20`; `video/cleanup.sh`; не трогать video/reel/cache/tts, /root/tts-models, data/
 
+resolved: 2026-12-16 08:15 МСК — проблема исчезла (авто, сторож)
 ## [OPEN] video-reel-evening-2026-12-15
 status: OPEN
 opened: 2026-12-15 21:00 МСК — video-watchdog
