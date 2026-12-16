@@ -226,9 +226,17 @@ fi
 # partial changes and DO NOT commit — better no update than a corrupt/partial one.
 # The skipped heartbeat is the watchdog's signal that this run failed.
 if [ "$RC" != "0" ]; then
-  echo "!! agent failed (RC=$RC) — reverting data/, no commit"
-  git checkout HEAD -- data/ 2>/dev/null || true
-  exit "$RC"
+  # 16.12.2026: движок может вернуть rc=1 уже ПОСЛЕ того, как агент записал
+  # валидный strikes-inbox (checkpoint/subagent). Не терять найденные удары:
+  # если inbox непустой и JSON валиден — идём в merge, а не откатываем.
+  if [[ "$LABEL" == strikes* ]] && [ -f "$AGENT_OUT" ] && python3 -c "import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if isinstance(d,list) and len(d)>0 else 1)" "$AGENT_OUT" 2>/dev/null; then
+    echo "!! agent RC=$RC, но $AGENT_OUT содержит валидные удары — не откатываю, иду в merge"
+    RC=0
+  else
+    echo "!! agent failed (RC=$RC) — reverting data/, no commit"
+    git checkout HEAD -- data/ 2>/dev/null || true
+    exit "$RC"
+  fi
 fi
 
 # Validate ALL data json — revert everything on any corruption.
