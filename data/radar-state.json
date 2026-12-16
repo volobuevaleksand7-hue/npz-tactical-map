@@ -195,8 +195,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797429975,
-      "source_text": "16.12.2026 17:06 МСК\nГрафовка И близлежащие Тревога по БПЛА Белгородская область"
+      "last_event_ts": 1797431522,
+      "source_text": "16.12.2026 17:32 МСК\nСтарая Нелидовка Новая Нелидовка Тревога по БПЛА Белгородская область"
     },
     "Краснодарский край": {
       "bpla": false,
@@ -339,8 +339,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797430949,
-      "source_text": "16.12.2026 17:22 МСК\nДонецк Донецкий аэропорт И близлежащие Тревога по БПЛА сохраняется ДНР"
+      "last_event_ts": 1797431472,
+      "source_text": "16.12.2026 17:31 МСК\nАртёмовск Тревога по БПЛА Хорнет Особе внимание трассы ДНР"
     }
   },
   "cities": [
@@ -1185,30 +1185,6 @@
       "source_text": "16.12.2026 15:37 МСК\nдорога Желобок-Смелое ЛНР опасность по БПЛА"
     },
     {
-      "key": "николаевская область",
-      "name": "Николаевская область",
-      "lat": 46.975571,
-      "lon": 31.993811,
-      "region": null,
-      "bpla": false,
-      "bplaDim": false,
-      "danger": false,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": true,
-      "fill": "#ea580c",
-      "last_event_ts": 1797424747,
-      "source_text": "16.12.2026 15:39 МСК\nпротивник готовит запуск БПЛА от Николаевской области"
-    },
-    {
       "key": "долинское|херсонская область",
       "name": "Долинское",
       "lat": 46.449993,
@@ -1309,6 +1285,30 @@
           "name": "Белгородская область"
         }
       }
+    },
+    {
+      "key": "артемовск|донецкая народная республика",
+      "name": "Артемовск",
+      "lat": 48.589471,
+      "lon": 38.001988,
+      "region": "Донецкая Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797431472,
+      "source_text": "16.12.2026 17:31 МСК\nАртёмовск Тревога по БПЛА Хорнет Особе внимание трассы ДНР"
     }
   ],
   "districts": {
@@ -1495,6 +1495,22 @@
     }
   ],
   "recent_messages": [
+    {
+      "msg_id": 318440,
+      "text": "Старая Нелидовка\nНовая Нелидовка\nТревога по БПЛА\nБелгородская область",
+      "ts": 1797431522,
+      "time_label": "16.12.2026 17:32 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 318439,
+      "text": "Артёмовск\nТревога по БПЛА Хорнет\nОсобе внимание трассы\nДНР",
+      "ts": 1797431472,
+      "time_label": "16.12.2026 17:31 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 318438,
       "text": "Донецк\nДонецкий аэропорт\nИ близлежащие\nТревога по БПЛА сохраняется\nДНР",
@@ -2118,22 +2134,6 @@
       "time_label": "16.12.2026 12:17 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 318361,
-      "text": "Крымский Мост\nОпасность по БПЛА с севера\nРеспублика Крым",
-      "ts": 1797412439,
-      "time_label": "16.12.2026 12:13 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 318360,
-      "text": "Курская область\nОпасность по БПЛА",
-      "ts": 1797412293,
-      "time_label": "16.12.2026 12:11 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2143,13 +2143,13 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797430949,
-  "last_event_at": "2026-12-16T14:22:29Z",
-  "fetched_at": "2026-12-16T14:30:05.263832Z",
+  "timestamp": 1797431522,
+  "last_event_at": "2026-12-16T14:32:02Z",
+  "fetched_at": "2026-12-16T14:40:03.001840Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-16T14:30:05.263832Z",
-    "source_age_seconds": 456,
+    "generated_at": "2026-12-16T14:40:03.001840Z",
+    "source_age_seconds": 481,
     "city_count": 40,
     "region_count": 14,
     "feed_count": 80
