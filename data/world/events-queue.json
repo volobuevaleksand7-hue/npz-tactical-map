@@ -2082,14 +2082,14 @@
    "found_at": "2026-12-02T19:25:32Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-12-02-eu-gas-storage-mandate-phaseout",
@@ -2123,14 +2123,14 @@
    "found_at": "2026-12-02T19:25:32Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-12-02-iran-threatens-gulf-oil-exports",
@@ -2164,14 +2164,14 @@
    "found_at": "2026-12-03T11:24:43Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
-   "verdict": "ready",
-   "reject_reason": null,
+   "verdict": "rejected",
+   "reject_reason": "schema",
    "notified_at": "2026-12-03T11:32:57Z"
   },
   {
@@ -2523,5 +2523,5 @@
    "reject_reason": "нужен второй независимый издатель"
   }
  ],
- "validated_at": "2026-12-16T19:28:02Z"
+ "validated_at": "2026-12-17T03:27:55Z"
 }
