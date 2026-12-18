@@ -102,30 +102,6 @@
       "last_event_ts": 1797581733,
       "source_text": "18.12.2026 11:15 МСК\nАрмянск и близлежащие Республика Крым внимание по БПЛА"
     },
-    "Курская область": {
-      "bpla": false,
-      "bplaDim": false,
-      "attention": false,
-      "danger": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "bplaFill": false,
-      "uabFill": false,
-      "mvshFill": false,
-      "fpv": false,
-      "rocket": true,
-      "rocket_level": true,
-      "aviation": true,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#dc2626",
-      "last_event_ts": 1797579082,
-      "source_text": "18.12.2026 10:31 МСК\nКурская область и близлежащие авиационная ракетно бомбовая опасность"
-    },
     "Луганская Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -147,8 +123,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1797582251,
-      "source_text": "18.12.2026 11:24 МСК\nЛисичанск и близлежащие ЛНР опасность по БПЛА"
+      "last_event_ts": 1797586642,
+      "source_text": "18.12.2026 12:37 МСК\nЛуганск опасность по БПЛА Хорнет ЛНР"
     }
   },
   "cities": [
@@ -175,6 +151,30 @@
       "fill": "#ea580c",
       "last_event_ts": 1797584686,
       "source_text": "18.12.2026 12:04 МСК\nот Скадовск в направлении север Республики Крым фиксация реактивного БПЛА"
+    },
+    {
+      "key": "луганск|луганская народная республика",
+      "name": "Луганск",
+      "lat": 48.56814,
+      "lon": 39.30553,
+      "region": "Луганская Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797586642,
+      "source_text": "18.12.2026 12:37 МСК\nЛуганск опасность по БПЛА Хорнет ЛНР"
     },
     {
       "key": "старобельск|луганская народная республика",
@@ -397,6 +397,30 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 319975,
+      "text": "Луганск опасность по БПЛА Хорнет\nЛНР",
+      "ts": 1797586642,
+      "time_label": "18.12.2026 12:37 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 319974,
+      "text": "Луганск и близлежащие\nВнимание по БПЛА Хорнет\nОсобое внимание трассы\nЛНР",
+      "ts": 1797586619,
+      "time_label": "18.12.2026 12:36 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 319973,
+      "text": "Смелое - Долгое - Желтое Хорнет вдоль трассы\nЛНР\nПринять меры безопасности",
+      "ts": 1797586328,
+      "time_label": "18.12.2026 12:32 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 319972,
       "text": "Старобельск Хорнет над городом\nПринять меры безопасности\nЛНР",
@@ -1012,30 +1036,6 @@
       "time_label": "18.12.2026 06:33 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 319917,
-      "text": "Республика Адыгея\nОтбой опасности по БПЛА",
-      "ts": 1797564761,
-      "time_label": "18.12.2026 06:32 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 99416,
-      "text": "Республика Адыгея - отбой опасности по БПЛА.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1797564553,
-      "time_label": "18.12.2026 06:29 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 115828,
-      "text": "Краснодарский край\nРеспублика Адыгея\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797564540,
-      "time_label": "18.12.2026 06:29 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1045,15 +1045,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797585952,
-  "last_event_at": "2026-12-18T09:25:52Z",
-  "fetched_at": "2026-12-18T09:30:18.128135Z",
-  "poll_interval_sec": 45,
+  "timestamp": 1797586642,
+  "last_event_at": "2026-12-18T09:37:22Z",
+  "fetched_at": "2026-12-18T09:40:03.053902Z",
+  "poll_interval_sec": 50,
   "meta": {
-    "generated_at": "2026-12-18T09:30:18.128135Z",
-    "source_age_seconds": 266,
-    "city_count": 8,
-    "region_count": 6,
+    "generated_at": "2026-12-18T09:40:03.053902Z",
+    "source_age_seconds": 161,
+    "city_count": 9,
+    "region_count": 5,
     "feed_count": 80
   }
 }
