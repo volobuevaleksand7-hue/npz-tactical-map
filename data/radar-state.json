@@ -6,6 +6,30 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Ростовская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": false,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1797569320,
+      "source_text": "18.12.2026 07:48 МСК\nТаганрог Ростовская область ракетная опасность"
+    },
     "Запорожская область": {
       "bpla": false,
       "bplaDim": false,
@@ -31,10 +55,43 @@
       "source_text": "18.12.2026 07:22 МСК\nОт нп Стульнево курсом на юг, фиксация БПЛА на электротяге Запорожская область РФ"
     }
   },
-  "cities": [],
+  "cities": [
+    {
+      "key": "таганрог|ростовская область",
+      "name": "Таганрог",
+      "lat": 47.215495,
+      "lon": 38.928362,
+      "region": "Ростовская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1797569320,
+      "source_text": "18.12.2026 07:48 МСК\nТаганрог Ростовская область ракетная опасность"
+    }
+  ],
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 319927,
+      "text": "Таганрог\nРостовская область\nракетная опасность",
+      "ts": 1797569320,
+      "time_label": "18.12.2026 07:48 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 319926,
       "text": "",
@@ -666,14 +723,6 @@
       "time_label": "18.12.2026 04:08 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 319871,
-      "text": "Раздольненский район\nЧерноморский район\nОтбой опасности по БПЛА\nРежим повышенного внимания сохраняется\nРеспублика Крым",
-      "ts": 1797556035,
-      "time_label": "18.12.2026 04:07 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -683,15 +732,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797568612,
-  "last_event_at": "2026-12-18T04:36:52Z",
-  "fetched_at": "2026-12-18T04:40:03.557952Z",
+  "timestamp": 1797569320,
+  "last_event_at": "2026-12-18T04:48:40Z",
+  "fetched_at": "2026-12-18T04:50:04.219459Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-18T04:40:03.557952Z",
-    "source_age_seconds": 191,
-    "city_count": 0,
-    "region_count": 1,
+    "generated_at": "2026-12-18T04:50:04.219459Z",
+    "source_age_seconds": 84,
+    "city_count": 1,
+    "region_count": 2,
     "feed_count": 80
   }
 }
