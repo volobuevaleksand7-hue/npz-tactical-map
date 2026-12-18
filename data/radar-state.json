@@ -5,11 +5,69 @@
   "source_label": "RadarMap public state",
   "upstream_type": "state",
   "upstream_version": 23,
-  "regions": {},
-  "cities": [],
+  "regions": {
+    "Луганская Народная Республика": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1797578208,
+      "source_text": "18.12.2026 10:16 МСК\nЛисичанск и близлежащие ЛНР опасность по БПЛА"
+    }
+  },
+  "cities": [
+    {
+      "key": "лисичанск|луганская народная республика",
+      "name": "Лисичанск",
+      "lat": 48.90421,
+      "lon": 38.44094,
+      "region": "Луганская Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797578208,
+      "source_text": "18.12.2026 10:16 МСК\nЛисичанск и близлежащие ЛНР опасность по БПЛА"
+    }
+  ],
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 319950,
+      "text": "Лисичанск и близлежащие\nЛНР\nопасность по БПЛА",
+      "ts": 1797578208,
+      "time_label": "18.12.2026 10:16 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 115837,
       "text": "Отбой опасности и внимания по БПЛА по ранее объявленным регионам\nСпасибо ПВО\n🤍",
@@ -641,14 +699,6 @@
       "time_label": "18.12.2026 05:56 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 115818,
-      "text": "Нижегородская область\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797562541,
-      "time_label": "18.12.2026 05:55 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -658,15 +708,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797577180,
-  "last_event_at": "2026-12-18T06:59:40Z",
-  "fetched_at": "2026-12-18T07:10:04.511665Z",
-  "poll_interval_sec": 50,
+  "timestamp": 1797578208,
+  "last_event_at": "2026-12-18T07:16:48Z",
+  "fetched_at": "2026-12-18T07:20:03.399970Z",
+  "poll_interval_sec": 40,
   "meta": {
-    "generated_at": "2026-12-18T07:10:04.511665Z",
-    "source_age_seconds": 624,
-    "city_count": 0,
-    "region_count": 0,
+    "generated_at": "2026-12-18T07:20:03.399970Z",
+    "source_age_seconds": 195,
+    "city_count": 1,
+    "region_count": 1,
     "feed_count": 80
   }
 }
