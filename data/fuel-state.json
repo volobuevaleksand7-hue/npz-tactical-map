@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T21:07Z",
+    "generated_at": "2026-12-19T16:05:13Z",
     "data_mode": "ОЦЕНКА / ESTIMATE",
     "confidence": "Статусы и даты — из открытых новостей (Meduza/Moscow Times/The Bell/Kyiv Independent/Ukrainska Pravda/Reuters/Bloomberg/Euronews/GlobalPetrolPrices/Peak Oil News/CNN/FDD/RFE-RL/Business Recorder/Kyiv Independent/Pravda.com.ua/Al Jazeera/ABC News/S&P Global/The Moscow Times/RFE/RL/Kyiv Post/Novaya Gazeta Europe). Объёмы и баланс внутр./экспорт — расчётная оценка по паспортным мощностям и импортным данным. Точных real-time данных по остаткам топлива публично не существует.",
     "disclaimer": "Не является официальной/разведывательной информацией. OSINT-агрегация для аналитики. Все текстовые описания состояния и цифры — оценки на основе открытых источников.",
     "refresh_seconds": 300,
-    "updated_by": "agent:strike-pipeline"
+    "updated_by": "agent:npz-status"
   },
   "national_balance": {
     "refining_capacity_total_mt_year": 338.6,
@@ -397,10 +397,10 @@
       "status": "down",
       "status_since": "2026-11-18",
       "est_output_pct": 0,
-      "damage": "По данным украинских источников, вечером 18 декабря нанесён удар по Ильскому НПЗ в Северском районе Краснодарского края; опубликованы кадры пожара на территории предприятия. Сообщается о продолжении атаки. Официального подтверждения российских властей и компании нет.",
-      "note": "Завод остановлен с 16 ноября, повторные удары 17–18 ноября не позволили возобновить переработку. Мощность — 6,6 млн т/год, более 6 млн т нефти в год по проекту.",
-      "source_url": "https://t.me/exilenova_plus/36151",
-      "confidence": "reported"
+      "damage": "В ночь на 18 декабря нанесён удар по Ильскому НПЗ в Северском районе Краснодарского края; украинские источники публиковали кадры пожара на территории предприятия. 19 декабря спутниковые данные NASA (FIRMS) и Bloomberg подтвердили крупный очаг возгорания на заводе; по данным украинских источников, горит резервуарный парк, повреждены железнодорожные пути. Официального подтверждения российских властей и компании нет.",
+      "note": "Завод остановлен с 16 ноября; повторные удары 17–18 ноября и атака 18–19 декабря не позволили возобновить переработку. Мощность — 6,6 млн т/год, более 6 млн т нефти в год по проекту.",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenVPclJ1ZGlOaVU5MUhzUXl5M2JiclpsTTVDMXVjeTl0LXNmdHpUa25Jb0VOQWloQmxVcHN3Yk84ZzdDUE1GSnk1UndFQWR1RGJfNmI2U0dSeUhMelJNYVh5TW9CU0ROeWctZVMtMVdhUHdYd2M4RFlKMWRDdjVZTGxRSm9acU44SC02WV93MEtYSURqQ1cxVng2dWhhTkx4NUlyUmlLbTFNVlpGTkhjbU1DQjc?oc=5",
+      "confidence": "confirmed"
     },
     {
       "id": "slavyansk",
@@ -1316,9 +1316,19 @@
   ],
   "events": [
     {
+      "date": "2026-12-19",
+      "text": "Ильский НПЗ: спутниковые данные NASA (FIRMS) и Bloomberg подтвердили крупный пожар после атаки 18 декабря; по данным украинских источников, горят резервуары, повреждены железнодорожные пути. Генштаб ВСУ заявил о поражении завода, официальных данных российских властей нет.",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenVPclJ1ZGlOaVU5MUhzUXl5M2JiclpsTTVDMXVjeTl0LXNmdHpUa25Jb0VOQWloQmxVcHN3Yk84ZzdDUE1GSnk1UndFQWR1RGJfNmI2U0dSeUhMelJNYVh5TW9CU0ROeWctZVMtMVdhUHdYd2M4RFlKMWRDdjVZTGxRSm9acU44SC02WV93MEtYSURqQ1cxVng2dWhhTkx4NUlyUmlLbTFNVlpGTkhjbU1DQjc?oc=5"
+    },
+    {
       "date": "2026-12-18",
       "text": "Удар по Ильский НПЗ (Ильский): Ильский НПЗ: пожар после атаки БПЛА",
       "source_url": "https://t.me/exilenova_plus/36151"
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Аналитика: Reuters со ссылкой на отраслевые источники сообщил, что переработка нефти в России остаётся на минимальном уровне с момента распада СССР; независимого подтверждения оценок объёмов нет.",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFBDZHBKLUtoZGZNX0N1aXZkZFNnemFQbW1pVGlFcVBBMUNTWXl4a1RVN3hsTUtPanRQZ1F2SzBwbi10ZmJ1TWs0U1R0QVhZRmNhYlZ5M1M3N2JWSDdtUkpMaGtaUDFUbTB2dDlxZ0hLQzNoT3h1MmptX2dpbzVvRDlEaF9tTTNmQmgzbFY3LWdGaFVjTkZCbEVKdkowa09mUG1iUGtVaGIyZGRzR1E?oc=5"
     },
     {
       "date": "2026-12-17",
@@ -1354,31 +1364,6 @@
       "date": "2026-12-15",
       "text": "Экспорт: власти России запретили экспорт сжиженного углеводородного газа (LPG) компаниями-непроизводителями до конца апреля 2027 года для защиты внутреннего рынка (Marine Link, Maritime Gateway).",
       "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY1aDh2d3N6Y1VrajgwMjlmaXF2WkdTQmF6a3Bad1lMMFhQSnRGeXpZaXdhbS1nWVZhLXFnX3dfRV9qQkE3U3IxMEoxbDFZdHFQSWZ4VGNJZHZIUlMwY05tZTY2azhOdEV3aG1HZndVUGQydUNMRmpWS3ZOM204eVllZkZvalBkTHl2SDRUOTlWMXNlLV9CU3V3am9sYmpy?oc=5"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Производство бензина: среднесуточный выпуск бензина в России в ноябре снизился примерно на 24% к октябрю на фоне ударов по НПЗ; с 30 октября по 25 ноября удары наносились по 16 крупным заводам (Reuters, «Медуза»).",
-      "source_url": "https://meduza.io/en/news/2026/12/07/fuel-purchase-limits-spread-to-at-least-eight-russian-regions"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Топливный рынок: губернатор Ставрополья Владимир Владимиров назвал ситуацию с топливом в крае непростой и поручил создать аварийный запас для экстренных служб, заправлять их на АЗС в первую очередь; водители сообщают о перебоях с бензином (Интерфакс, АТВ Ставрополь, «Блокнот Ставрополь»).",
-      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeVlvLVJSNGhsRWJqMmhwMFlONEdLSjkxLWJsWGFSTks5QUNrbWs5enZ0czBtcTZfRHZmZVhJZTUxTjJpNkxxdWVPZjN0SkdsRjVWbVlfektTNlNrOXFfaHZDdlFJRE04dGlXZ1c0VmlFQWNxRDk4UWtwdFdVbmtLQklsbGNQRVN6c3M5X1hQczJBU2d3NUlQTTFGS2ZCOWJHcnRnSURVRndsdXFnSjU5Z1dQWjY4UVNjVW41R0lIUnR0X0xycGJTeWotV3BIZlVJbGc5M1dYQzFYRlZFbWdaemVHZ1JYSFBhT1hR?oc=5"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Аналитика: Reuters со ссылкой на источники сообщил, что после ударов по НПЗ простаивает около половины нефтеперерабатывающих мощностей России; независимого подтверждения оценки нет, официальных данных о загрузке отрасли не публикуется (RBC-Ukraine, Reuters).",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWUtiLV9mNlFtbmtuODVYZ2gtMm5CQWlzd1V3VXZjMG05aHN5Qk1HVldBdk5idGZpNzctLTZZZlZqOXNDOWQ4anRjOExPWFZMSl9DUWZfVjJ2LVRUSWdzZU8zVk5KZUZvTDNoZU1adXAyY0l5czB6dHVtQ1ZzV25abnJQN01NWVBHNmtTUGlEWTBGcFVGT2c?oc=5"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Экспорт: морские отгрузки российской нефти из западных портов в декабре, по оценке Bloomberg, должны вырасти примерно на 500 тыс. баррелей в сутки на фоне простоя переработки; рост поставок идёт в Турцию и Азию, при этом запрет на экспорт бензина и дизеля действует до 31 января 2027 года.",
-      "source_url": "https://www.msn.com/en-gb/money/economy/russia-s-seaborne-oil-exports-set-to-rise-as-drone-attacks-curb-refining/ar-AA2j6fIv"
-    },
-    {
-      "date": "2026-12-08",
-      "text": "Удар по Газпром нефтехим Салават (Салават): В Салавате зафиксировано падение обломков БПЛА",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkJkeVJYYk8xZlMzQ0MwbjJGUmxFNzZuVUl5SldwRWs1SnhiRWl5azVPOHZFV3hqZ2NXWDlXTE0yUThsLXlwN3dhbXlmdFRDd09xNU1RbWg1Yk1yX3hrN1NqVklrcFIyNS1uZm9GbUszRTlMdV9Hd0RPeUNCME1IdXJMS1lZQlZlMGU5bEpSV21GNlZLY180TU9pc0YtelZHTzdON09EUWVUOXZaQ3NDXzNkck0?oc=5"
     }
   ]
 }
