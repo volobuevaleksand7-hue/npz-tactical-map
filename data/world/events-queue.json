@@ -488,13 +488,13 @@
    "agent": "world-events",
    "checks": {
     "schema": "fail: старше 14 дней",
-    "urls_alive": "ok",
+    "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "schema, duplicate:2026-11-01-hormuz-irgc-two-tankers-mine-claim"
+   "reject_reason": "schema, dead_url, duplicate:2026-11-01-hormuz-irgc-two-tankers-mine-claim"
   },
   {
    "id": "2026-11-07-gulf-oman-huda-centcom",
@@ -2380,14 +2380,14 @@
    "found_at": "2026-12-06T03:25:53Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "dead_url"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-12-07-hormuz-tankers-mine-iran-claim",
@@ -2523,5 +2523,5 @@
    "reject_reason": "нужен второй независимый издатель"
   }
  ],
- "validated_at": "2026-12-18T19:27:54Z"
+ "validated_at": "2026-12-19T03:27:55Z"
 }
