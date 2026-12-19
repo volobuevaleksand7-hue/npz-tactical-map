@@ -6,6 +6,30 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Белгородская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1797657541,
+      "source_text": "19.12.2026 08:19 МСК\nБелгородский район Опасность по БПЛА Белгородская область"
+    },
     "Запорожская область": {
       "bpla": false,
       "bplaDim": false,
@@ -657,30 +681,6 @@
       "source_text": "18.12.2026 22:37 МСК\nСветлодарск и близлежащие Тревога по БПЛА сохраняется Возможно сбросы фпв ЛДНР"
     },
     {
-      "key": "подгоровка|луганская народная республика",
-      "name": "Подгоровка",
-      "lat": 49.296533,
-      "lon": 38.892982,
-      "region": "Луганская Народная Республика",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797614008,
-      "source_text": "18.12.2026 20:13 МСК\nПодгоровка, Марковка и близлежащие Тревога по БПЛА сохраняется ЛНР"
-    },
-    {
       "key": "романовское|запорожская область",
       "name": "Романовское",
       "lat": 47.379706,
@@ -943,30 +943,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1797620172,
       "source_text": "18.12.2026 21:56 МСК\nМоспино Иловайск Тревога по БПЛА сохраняется Ещё фиксации"
-    },
-    {
-      "key": "макеевка|донецкая народная республика",
-      "name": "Макеевка",
-      "lat": 48.04782,
-      "lon": 37.92576,
-      "region": "Донецкая Народная Республика",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797614107,
-      "source_text": "18.12.2026 20:15 МСК\nДонецк, Макеевка и близлежащие Тревога по БПЛА ДНР"
     },
     {
       "key": "северодонецк|луганская народная республика",
@@ -1569,10 +1545,42 @@
       "fill": "#ea580c",
       "last_event_ts": 1797615770,
       "source_text": "18.12.2026 20:42 МСК\nМелитополь Мелитопольский район Тревога по БПЛА Запорожская область РФ"
+    },
+    "RUS.7.4_1": {
+      "gid_2": "RUS.7.4_1",
+      "name_ru": "Белгородский район",
+      "region_ru": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1797657541,
+      "source_text": "19.12.2026 08:19 МСК\nБелгородский район Опасность по БПЛА Белгородская область"
     }
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 320549,
+      "text": "Белгородский район\nОпасность по БПЛА\nБелгородская область",
+      "ts": 1797657541,
+      "time_label": "19.12.2026 08:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 99524,
       "text": "г.Геленджик, г.Анапа, г.Новороссийск, Абинский район, Крымский район, Темрюкский район, Краснодарский край - отбой опасности по БПЛА.\n📡\nЛокатор России -\n@locatorru",
@@ -2204,14 +2212,6 @@
       "time_label": "19.12.2026 01:18 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 320507,
-      "text": "Ейск и близлежащие\nракетная опасность",
-      "ts": 1797632233,
-      "time_label": "19.12.2026 01:17 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2221,15 +2221,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797656681,
-  "last_event_at": "2026-12-19T05:04:41Z",
-  "fetched_at": "2026-12-19T05:10:03.575148Z",
+  "timestamp": 1797657541,
+  "last_event_at": "2026-12-19T05:19:01Z",
+  "fetched_at": "2026-12-19T05:20:04.269127Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-19T05:10:03.575148Z",
-    "source_age_seconds": 322,
-    "city_count": 58,
-    "region_count": 5,
+    "generated_at": "2026-12-19T05:20:04.269127Z",
+    "source_age_seconds": 63,
+    "city_count": 56,
+    "region_count": 6,
     "feed_count": 80
   }
 }
