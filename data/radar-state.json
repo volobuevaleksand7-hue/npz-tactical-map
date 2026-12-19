@@ -19,16 +19,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1797663336,
-      "source_text": "19.12.2026 09:55 МСК\nВалуйки и близлежащие Тревога по БПЛА Белгородская область"
+      "fill": "#dc2626",
+      "last_event_ts": 1797664126,
+      "source_text": "19.12.2026 10:08 МСК\nВалуйский МО Ракетная опасность Белгородская область\n\n19.12.2026 09:55 МСК\nВалуйки и близлежащие Тревога по БПЛА Белгородская область"
     },
     "Курская область": {
       "bpla": false,
@@ -849,6 +849,30 @@
       "source_text": "18.12.2026 23:51 МСК\nСчастье и близлежащие Тревога по БПЛА ЛНР"
     },
     {
+      "key": "валуйский|белгородская область",
+      "name": "Валуйский",
+      "lat": 50.1632256,
+      "lon": 37.9638901,
+      "region": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1797664126,
+      "source_text": "19.12.2026 10:08 МСК\nВалуйский МО Ракетная опасность Белгородская область"
+    },
+    {
       "key": "мелитополь|запорожская область",
       "name": "Мелитополь",
       "lat": 46.85754363636364,
@@ -1018,6 +1042,30 @@
     }
   ],
   "districts": {
+    "RUS.7.24_1": {
+      "gid_2": "RUS.7.24_1",
+      "name_ru": "Валуйский район",
+      "region_ru": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": true,
+      "fill": "#dc2626",
+      "last_event_ts": 1797664126,
+      "source_text": "19.12.2026 10:08 МСК\nВалуйский МО Ракетная опасность Белгородская область"
+    },
     "RUS.7.4_1": {
       "gid_2": "RUS.7.4_1",
       "name_ru": "Белгородский район",
@@ -1045,6 +1093,14 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 320562,
+      "text": "Отбой ракетной опасности\nБелгородская область",
+      "ts": 1797664332,
+      "time_label": "19.12.2026 10:12 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 320561,
       "text": "Валуйский МО\nРакетная опасность\nБелгородская область",
@@ -1676,14 +1732,6 @@
       "time_label": "19.12.2026 01:29 МСК",
       "source_id": "favt_info",
       "source_label": "Росавиация"
-    },
-    {
-      "msg_id": 115944,
-      "text": "Пермский край\nОтбой ракетной опасности\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797632913,
-      "time_label": "19.12.2026 01:28 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1693,14 +1741,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797664126,
-  "last_event_at": "2026-12-19T07:08:46Z",
-  "fetched_at": "2026-12-19T07:10:03.278143Z",
-  "poll_interval_sec": 25,
+  "timestamp": 1797664332,
+  "last_event_at": "2026-12-19T07:12:12Z",
+  "fetched_at": "2026-12-19T07:20:03.802501Z",
+  "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-19T07:10:03.278143Z",
-    "source_age_seconds": 77,
-    "city_count": 36,
+    "generated_at": "2026-12-19T07:20:03.802501Z",
+    "source_age_seconds": 471,
+    "city_count": 37,
     "region_count": 6,
     "feed_count": 80
   }
