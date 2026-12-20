@@ -41,7 +41,7 @@
       "mvshDim": false,
       "bplaFill": true,
       "uabFill": false,
-      "mvshFill": true,
+      "mvshFill": false,
       "fpv": false,
       "rocket": false,
       "rocket_level": false,
@@ -52,7 +52,7 @@
       "rocketOnRegion": false,
       "fill": "#d8c06a",
       "last_event_ts": 1797756304,
-      "source_text": "20.12.2026 11:45 МСК\nЛНР опасность по БПЛА\n\n19.12.2026 14:45 МСК\nЛутугино Георгиевка Роскошное Луганск и близлежащие Опасность по МРШ со сбросами ЛНР"
+      "source_text": "20.12.2026 11:45 МСК\nЛНР опасность по БПЛА"
     },
     "Донецкая Народная Республика": {
       "bpla": false,
@@ -753,30 +753,6 @@
       "source_text": "20.12.2026 03:19 МСК\nНовоалексеевка Херсонская область РФ. Тревога по БПЛА сохраняется фиксация в направлении Московская трасса"
     },
     {
-      "key": "новотроицкое|херсонская область",
-      "name": "Новотроицкое",
-      "lat": 46.35088,
-      "lon": 34.33245,
-      "region": "Херсонская область",
-      "bpla": true,
-      "bplaDim": false,
-      "danger": false,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797723863,
-      "source_text": "20.12.2026 02:44 МСК\nНовотроицкое Геническ и близлежащие Тревога по БПЛА Ещё фиксации в направлении Херсонская область РФ"
-    },
-    {
       "key": "курск|курская область",
       "name": "Курск",
       "lat": 51.72689,
@@ -871,30 +847,6 @@
       "fill": "#ea580c",
       "last_event_ts": 1797755753,
       "source_text": "20.12.2026 11:35 МСК\nОбоянь Пристень и близлежащие Тревога по БПЛА Курская область"
-    },
-    {
-      "key": "красный луч|луганская народная республика",
-      "name": "Красный Луч",
-      "lat": 48.13954,
-      "lon": 38.93715,
-      "region": "Луганская Народная Республика",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1797723996,
-      "source_text": "20.12.2026 02:46 МСК\nКрасный Луч и близлежащие Тревога по БПЛА ЛНР"
     },
     {
       "key": "новоивановка|запорожская область",
@@ -1814,6 +1766,22 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 321710,
+      "text": "Раздольненский район\nВнимание по БПЛА с моря\nРеспублика Крым",
+      "ts": 1797767138,
+      "time_label": "20.12.2026 14:45 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 321709,
+      "text": "Бельбек и близлежащие\nОпасность по БПЛА",
+      "ts": 1797766925,
+      "time_label": "20.12.2026 14:42 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 321708,
       "text": "ЛНР. Угроза атаки БПЛА.\nВ границах муниципальных округов: Краснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск\nРСЧС 14:35",
       "ts": 1797766578,
@@ -2436,22 +2404,6 @@
       "time_label": "20.12.2026 11:35 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 116183,
-      "text": "Воскресенский район\nНижегородская область\nФиксация БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797755724,
-      "time_label": "20.12.2026 11:35 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 116182,
-      "text": "Колпнянский район\nОрловская область\nФиксация БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1797755703,
-      "time_label": "20.12.2026 11:35 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -2461,14 +2413,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1797766578,
-  "last_event_at": "2026-12-20T11:36:18Z",
-  "fetched_at": "2026-12-20T11:40:04.197506Z",
-  "poll_interval_sec": 40,
+  "timestamp": 1797767138,
+  "last_event_at": "2026-12-20T11:45:38Z",
+  "fetched_at": "2026-12-20T11:50:03.976217Z",
+  "poll_interval_sec": 45,
   "meta": {
-    "generated_at": "2026-12-20T11:40:04.197506Z",
-    "source_age_seconds": 226,
-    "city_count": 43,
+    "generated_at": "2026-12-20T11:50:03.976217Z",
+    "source_age_seconds": 265,
+    "city_count": 41,
     "region_count": 14,
     "feed_count": 80
   }
