@@ -2211,14 +2211,14 @@
    "found_at": "2026-12-05T19:25:41Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
-   "verdict": "needs_source",
-   "reject_reason": "нужен второй независимый издатель"
+   "verdict": "rejected",
+   "reject_reason": "schema"
   },
   {
    "id": "2026-12-05-irgc-seizes-us-drone-vessel-hormuz",
@@ -2257,14 +2257,14 @@
    "found_at": "2026-12-05T19:25:41Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
-   "verdict": "needs_source",
-   "reject_reason": "нужен второй независимый издатель"
+   "verdict": "rejected",
+   "reject_reason": "schema"
   },
   {
    "id": "2026-12-05-farasan-port-houthi-strike",
@@ -2303,14 +2303,14 @@
    "found_at": "2026-12-05T19:25:41Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
-   "verdict": "needs_source",
-   "reject_reason": "нужен второй независимый издатель"
+   "verdict": "rejected",
+   "reject_reason": "schema"
   },
   {
    "id": "2026-12-05-hormuz-five-tankers-fire-irgc",
@@ -2344,14 +2344,14 @@
    "found_at": "2026-12-06T03:25:53Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "duplicate:2026-12-04-hormuz-three-tankers-mines"
+   "reject_reason": "schema, duplicate:2026-12-04-hormuz-three-tankers-mines"
   },
   {
    "id": "2026-12-04-venezuela-paraguana-refinery-outage",
@@ -2523,5 +2523,5 @@
    "reject_reason": "нужен второй независимый издатель"
   }
  ],
- "validated_at": "2026-12-19T19:27:57Z"
+ "validated_at": "2026-12-20T03:27:53Z"
 }
