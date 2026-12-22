@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:15:08Z",
+ "generated_at": "2026-12-22T02:16:13Z",
  "methodology_version": "0.2",
  "brand": {
   "short": "ИТН",
@@ -8,10 +8,10 @@
   "en": "Fuel Tension Index"
  },
  "world": {
-  "value": 60,
+  "value": 59,
   "level": "crisis",
   "level_ru": "кризис",
-  "delta_1d": 4,
+  "delta_1d": -1,
   "coverage": 1.0,
   "regions_missing": []
  },
@@ -21,7 +21,7 @@
    "value": 73,
    "level": "crisis",
    "level_ru": "кризис",
-   "delta_1d": 5,
+   "delta_1d": 0,
    "coverage": 0.5,
    "weight_world": 0.24,
    "components": [
@@ -64,16 +64,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
@@ -104,7 +104,7 @@
    "value": 55,
    "level": "crisis",
    "level_ru": "кризис",
-   "delta_1d": 3,
+   "delta_1d": 0,
    "coverage": 0.65,
    "weight_world": 0.3,
    "components": [
@@ -147,16 +147,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
@@ -184,10 +184,10 @@
   },
   "europe": {
    "name": "Европа",
-   "value": 71,
+   "value": 70,
    "level": "crisis",
    "level_ru": "кризис",
-   "delta_1d": 3,
+   "delta_1d": -1,
    "coverage": 0.8,
    "weight_world": 0.15,
    "components": [
@@ -230,16 +230,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
@@ -270,7 +270,7 @@
    "value": 61,
    "level": "crisis",
    "level_ru": "кризис",
-   "delta_1d": 4,
+   "delta_1d": 0,
    "coverage": 0.5,
    "weight_world": 0.09,
    "components": [
@@ -313,16 +313,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
@@ -353,7 +353,7 @@
    "value": 43,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": 5,
+   "delta_1d": 0,
    "coverage": 0.5,
    "weight_world": 0.07,
    "components": [
@@ -396,16 +396,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
@@ -436,7 +436,7 @@
    "value": 40,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": 4,
+   "delta_1d": 0,
    "coverage": 0.5,
    "weight_world": 0.07,
    "components": [
@@ -479,16 +479,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
@@ -519,7 +519,7 @@
    "value": 58,
    "level": "crisis",
    "level_ru": "кризис",
-   "delta_1d": 5,
+   "delta_1d": 0,
    "coverage": 0.5,
    "weight_world": 0.04,
    "components": [
@@ -562,16 +562,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
@@ -602,7 +602,7 @@
    "value": 34,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": 4,
+   "delta_1d": 0,
    "coverage": 0.5,
    "weight_world": 0.04,
    "components": [
@@ -645,16 +645,16 @@
     {
      "id": "prices",
      "label": "Цены нефти и дизеля",
-     "score": 79.2,
+     "score": 79.1,
      "weight": 0.1,
-     "raw": "Brent 83,33 $/барр. (p76); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
+     "raw": "Brent 83,33 $/барр. (p75); ULSD NYH 3,16 $/гал. (p83), процентиль к 10 годам",
      "as_of": "2026-12-15",
      "source": "FRED / EIA"
     },
     {
      "id": "diesel_crack",
      "label": "Дизельный крэк-спред",
-     "score": 85.7,
+     "score": 85.6,
      "weight": 0.05,
      "raw": "ULSD×42 − Brent = 49,5 $/барр. (p86 к 10 годам)",
      "as_of": "2026-12-15",
