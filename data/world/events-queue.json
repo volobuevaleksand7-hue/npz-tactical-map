@@ -2421,14 +2421,14 @@
    "found_at": "2026-12-07T19:26:35Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "unknown",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "duplicate:2026-12-05-hormuz-five-tankers-fire-irgc"
+   "reject_reason": "schema, duplicate:2026-12-05-hormuz-five-tankers-fire-irgc"
   },
   {
    "id": "2026-12-07-qatar-lng-umm-slal-hormuz-attack",
@@ -2467,14 +2467,14 @@
    "found_at": "2026-12-08T19:26:00Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "duplicate:2026-12-05-hormuz-five-tankers-fire-irgc"
+   "reject_reason": "schema, duplicate:2026-12-05-hormuz-five-tankers-fire-irgc"
   },
   {
    "id": "2026-12-07-houthi-missile-riyadh-intercepted",
@@ -2513,15 +2513,15 @@
    "found_at": "2026-12-08T19:26:00Z",
    "agent": "world-events",
    "checks": {
-    "schema": "ok",
+    "schema": "fail: старше 14 дней",
     "urls_alive": "ok",
     "neutral_lexicon": "ok",
     "independent_sources": 1,
     "translation": "ok"
    },
-   "verdict": "needs_source",
-   "reject_reason": "нужен второй независимый издатель"
+   "verdict": "rejected",
+   "reject_reason": "schema"
   }
  ],
- "validated_at": "2026-12-21T19:27:56Z"
+ "validated_at": "2026-12-22T03:27:54Z"
 }
