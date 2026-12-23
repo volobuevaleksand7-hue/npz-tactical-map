@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T16:20:00Z",
+    "generated_at": "2026-12-23T04:07:05Z",
     "data_mode": "ОЦЕНКА / ESTIMATE",
     "confidence": "Статусы и даты — из открытых новостей (Meduza/Moscow Times/The Bell/Kyiv Independent/Ukrainska Pravda/Reuters/Bloomberg/Euronews/GlobalPetrolPrices/Peak Oil News/CNN/FDD/RFE-RL/Business Recorder/Kyiv Independent/Pravda.com.ua/Al Jazeera/ABC News/S&P Global/The Moscow Times/RFE/RL/Kyiv Post/Novaya Gazeta Europe). Объёмы и баланс внутр./экспорт — расчётная оценка по паспортным мощностям и импортным данным. Точных real-time данных по остаткам топлива публично не существует.",
     "disclaimer": "Не является официальной/разведывательной информацией. OSINT-агрегация для аналитики. Все текстовые описания состояния и цифры — оценки на основе открытых источников.",
     "refresh_seconds": 300,
-    "updated_by": "agent:fuel-market"
+    "updated_by": "agent:npz-status"
   },
   "national_balance": {
     "refining_capacity_total_mt_year": 338.6,
@@ -397,9 +397,9 @@
       "status": "down",
       "status_since": "2026-11-18",
       "est_output_pct": 0,
-      "damage": "В ночь на 18 декабря нанесён удар по Ильскому НПЗ в Северском районе Краснодарского края; украинские источники публиковали кадры пожара на территории предприятия. 19 декабря спутниковые данные NASA (FIRMS) и Bloomberg подтвердили крупный очаг возгорания на заводе; по данным украинских источников, горит резервуарный парк, повреждены железнодорожные пути. Официального подтверждения российских властей и компании нет. 19 декабря Генштаб ВСУ заявил, что подтверждает поражение завода; по сообщениям украинских источников, это девятый удар по предприятию с начала года.",
-      "note": "Завод остановлен с 16 ноября; повторные удары 17–18 ноября и атака 18–19 декабря не позволили возобновить переработку. Мощность — 6,6 млн т/год, более 6 млн т нефти в год по проекту. Пожар 18 декабря, по подсчётам украинских источников, стал как минимум девятым ударом по заводу в 2026 году.",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenVPclJ1ZGlOaVU5MUhzUXl5M2JiclpsTTVDMXVjeTl0LXNmdHpUa25Jb0VOQWloQmxVcHN3Yk84ZzdDUE1GSnk1UndFQWR1RGJfNmI2U0dSeUhMelJNYVh5TW9CU0ROeWctZVMtMVdhUHdYd2M4RFlKMWRDdjVZTGxRSm9acU44SC02WV93MEtYSURqQ1cxVng2dWhhTkx4NUlyUmlLbTFNVlpGTkhjbU1DQjc?oc=5",
+      "damage": "В ночь на 18 декабря нанесён удар по Ильскому НПЗ в Северском районе Краснодарского края; украинские источники публиковали кадры пожара на территории предприятия. 19 декабря спутниковые данные NASA (FIRMS) и Bloomberg подтвердили крупный очаг возгорания на заводе; по данным украинских источников, повреждены резервуары и железнодорожные пути. 20 декабря Генштаб ВСУ заявил о повторном ударе по заводу. 21 декабря спутниковые снимки, опубликованные UNITED24 Media и «Українською правдой», показали уничтожение как минимум двух резервуаров с топливом. Официального подтверждения российских властей и компании нет.",
+      "note": "Завод остановлен с 16 ноября; повторные удары 17–18 ноября и атака 18–19 декабря не позволили возобновить переработку. Мощность — 6,6 млн т/год. Спутниковые снимки 21 декабря подтвердили уничтожение двух резервуаров с топливом; по подсчётам украинских источников, удар 18 декабря стал как минимум девятым по заводу в 2026 году.",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa0twRU5EWl9KYlhJaUt0N0VqUHBPbE01dGc0TVlGcVAwd1RjZ0V0ZWhXMk1sSXB3X2oxdjdUTXNBNlJxNy1oYUR3dWk0WVBnb05SRkMxTjJEaW1DSGxvM0pYUy1iS3dQVGsxdGlEUkRkNnNCakhldndOV1k1c2hBNXlUaTBiX2pQaXdLVVRwSVV1eXpBTlYwVUZpSFlZMXRJRkVQNHcwMHgtWkxiNFZhdlBGdlhNRFRzRHptUG50akxZaGNROHNua1RON0JzVmFqamM3NV9GemJKc1JnWVpOT2dJMUdjOUZMZ2xjMHh3?oc=5",
       "confidence": "confirmed"
     },
     {
@@ -1316,6 +1316,21 @@
   ],
   "events": [
     {
+      "date": "2026-12-22",
+      "text": "Отраслевое издание EnergyNow со ссылкой на источники сообщило, что недавние атаки на российские НПЗ сократили перерабатывающие мощности страны примерно на 30%; официального подтверждения оценки нет.",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmU1aVJkeXAzcWZ6WVRfQndReFE4MkYyVnJTR0NBZm01N2NZeU5vRlpYdXF1VkdoNFNyY2lUY3VZLWhoNlh6M3VHNU91dFJVTzV2T0oyRV81SnI5OE9xci1yUkxjRmJvUzE2ZGhZekpQbkxPV0FaQmN4aUt0UHFYUWstN2xzZXc0Y3pLYWszcGVEeU4tdUE5SkxvUEx6TEZHUVpzXzVBZjdNSTlteGVrRGVSc3lWQXpCcGc?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Bloomberg сообщил, что морской экспорт нефти из России опустился до минимума за шесть недель, при этом интенсивность ударов по НПЗ несколько снизилась; данных о возобновлении работы конкретных заводов в сообщении не приводится.",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX3E0VldacjdJUHlDa2tZRlpjZzRXMGV1ZWduT1NQeU5qSTdXVExWbm5mOEZQeUZxYm9QSkhsMlozaXAxOXNQeWczRHNhZ2g2c0ZSV1hFRWxtYVB0Q2hfS3dPRkx5c3FhcVhNdFJZZUo2UEtQZmdJUHhBOEFHMmpiTmJ0WjNiZ01aMWRDNnVoR3NUc29UZGRJdWVQMVBHTTl3S2YxanZPRktmUk5oamVIR1BQd3UwTTh5LUVzdmZPNi0xdmtOaG8w?oc=5"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Спутниковые снимки, опубликованные 21 декабря, подтвердили уничтожение как минимум двух резервуаров с топливом на Ильском НПЗ в Краснодарском крае после удара 18 декабря (UNITED24 Media, «Українська правда», Цензор.НЕТ); 20 декабря Генштаб ВСУ заявлял о повторном ударе по заводу. Официальных данных российских властей о степени повреждений нет.",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa0twRU5EWl9KYlhJaUt0N0VqUHBPbE01dGc0TVlGcVAwd1RjZ0V0ZWhXMk1sSXB3X2oxdjdUTXNBNlJxNy1oYUR3dWk0WVBnb05SRkMxTjJEaW1DSGxvM0pYUy1iS3dQVGsxdGlEUkRkNnNCakhldndOV1k1c2hBNXlUaTBiX2pQaXdLVVRwSVV1eXpBTlYwVUZpSFlZMXRJRkVQNHcwMHgtWkxiNFZhdlBGdlhNRFRzRHptUG50akxZaGNROHNua1RON0JzVmFqamM3NV9GemJKc1JnWVpOT2dJMUdjOUZMZ2xjMHh3?oc=5"
+    },
+    {
       "date": "2026-12-21",
       "text": "Bloomberg сообщил, что добыча нефти в России опустилась до 23-летнего минимума на фоне ударов по НПЗ; независимого подтверждения объёмов добычи нет. Власти Нижегородской области признали проблемы с поставками топлива — на АЗС региона снова очереди и ограничения.",
       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5"
@@ -1349,21 +1364,6 @@
       "date": "2026-12-19",
       "text": "Генштаб ВСУ подтвердил удар по Ильскому НПЗ в Краснодарском крае; по сообщениям украинских источников, это девятый удар по заводу с начала года. Спутниковые данные NASA (FIRMS) и Bloomberg ранее подтвердили крупный пожар на территории предприятия 18–19 декабря; официальных данных российских властей о степени повреждений нет.",
       "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSnpIZGk5T0FPUE9kLUk1dmJsT0hTdWxDVzRsWUY0SlI1Sm1Zdk9GM1ZrMC0yQ0RHeHkyZDB5UEd6dnNmN2xzZU40dw?oc=5"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Правительство РФ продлило действие сниженного до 10% норматива обязательных биржевых продаж бензина до 31 марта 2027 года; при выполнении норматива по бензину и дизелю производители смогут учитывать адресные биржевые и внебиржевые поставки социально значимым организациям, сельхозпроизводителям, компаниям северного завоза, строителям и РЖД.",
-      "source_url": "https://spbdnevnik.ru/news/2026-12-19/pravitelstvo-rf-prodlilo-normativ-birzevyx-prodaz-benzina-na-urovne-10"
-    },
-    {
-      "date": "2026-12-19",
-      "text": "Севастополь с 19 декабря установил новый лимит разовой заправки на АЗС «Атан» и «ТЭС» — не более 40 л на автомобиль любого вида топлива, кроме премиальных; объём можно распределить между баком и канистрой. Ограничения не распространяются на общественный, коммунальный транспорт и экстренные службы.",
-      "source_url": "https://www1.ru/news/2026/12/19/limity-na-prodazu-topliva-vveli-na-azs-sevastopolia-s-19-dekabria.html"
-    },
-    {
-      "date": "2026-12-18",
-      "text": "Международное энергетическое агентство (IEA) сообщило, что переработка нефти в России упала до постсоветского минимума — около 3,3 млн барр. в сутки; по оценке агентства, удары по НПЗ в среднем наносились каждые 1,7 дня. Reuters 17 декабря оценивал загрузку российских заводов примерно в половину номинальной мощности.",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGFrSWdrNVJrclp5SV9YaUdmbUpkTTlrU2tBMXBFMi1kT3lNQVpaaXZvNXc0U01scVg1Y3lsNTJGUzdwaWxtTEpKcGJ5T19hY1otMHZRdDV0ZmQ3VFppRDZLeVFLN1dvS3B3cjNxaW92bm9fa2RaR1hCa0MwSXRvX1BGcFNaT3luRW9CWUtXR1M4UQ?oc=5"
     }
   ]
 }
