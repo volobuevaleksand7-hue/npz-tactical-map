@@ -91,16 +91,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1798136718,
-      "source_text": "24.12.2026 21:25 МСК\nЯсиноватая ДКАД Опасность по БПЛА на электротяге ДНР"
+      "fill": "#dc2626",
+      "last_event_ts": 1798142609,
+      "source_text": "24.12.2026 23:03 МСК\nСелидово ДНР ракетная опасность\n\n24.12.2026 21:25 МСК\nЯсиноватая ДКАД Опасность по БПЛА на электротяге ДНР"
     }
   },
   "cities": [
@@ -225,30 +225,6 @@
       "source_text": "24.12.2026 13:38 МСК\nМетелкино Александровка Северодонецк и близлежащие Опасность по БПЛА ЛНР"
     },
     {
-      "key": "авдеевка|донецкая народная республика",
-      "name": "Авдеевка",
-      "lat": 48.14019,
-      "lon": 37.75008,
-      "region": "Донецкая Народная Республика",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": false,
-      "attention": true,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#f0c4a0",
-      "last_event_ts": 1798136564,
-      "source_text": "24.12.2026 21:22 МСК\nОрловка, Криничное, Авдеевка Внимание по БПЛА Хорнет Особое внимание трасса ДНР"
-    },
-    {
       "key": "ясиноватая|донецкая народная республика",
       "name": "Ясиноватая",
       "lat": 48.129833,
@@ -271,18 +247,42 @@
       "fill": "#ea580c",
       "last_event_ts": 1798136718,
       "source_text": "24.12.2026 21:25 МСК\nЯсиноватая ДКАД Опасность по БПЛА на электротяге ДНР"
+    },
+    {
+      "key": "селидово|донецкая народная республика",
+      "name": "Селидово",
+      "lat": 48.1465,
+      "lon": 37.3022,
+      "region": "Донецкая Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798142609,
+      "source_text": "24.12.2026 23:03 МСК\nСелидово ДНР ракетная опасность"
     }
   ],
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
     {
-      "msg_id": 116969,
-      "text": "Просим службы МЧС РСЧС\nи подразделения ДРО РЛС ПВН ПВО выйти с нами на связь по контакту обратной связи\n@vrv_support\nа\nтак же, ОД(оперативных дежурных) , работников НПЗ, аэродромов и тд, обладающих информацией\nУ нас в команде более 275 человек(со служб ~245), работаем с мая 24 года\nДля подписчиков, свидетелей пролетов/сбитий БПЛА есть обратная связь по кнопке снизу в TG(в MAX в описании, в ВК кнопка сверху страницы)\nОбратная связь MAX для военных:\nhttps://max.ru/u/f9LHodD0cOICV1Ss9Q5rHZiKLYFTeEDqJNO_zKdRskqMng1_JszeCQi7PEE\n❗️\nПоделитесь каналом с близкими\n❗️",
-      "ts": 1798139068,
-      "time_label": "24.12.2026 22:04 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
+      "msg_id": 323876,
+      "text": "Селидово\nДНР\nракетная опасность",
+      "ts": 1798142609,
+      "time_label": "24.12.2026 23:03 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
     },
     {
       "msg_id": 323875,
@@ -924,13 +924,13 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798139068,
-  "last_event_at": "2026-12-24T19:04:28Z",
-  "fetched_at": "2026-12-24T20:00:03.581942Z",
+  "timestamp": 1798142609,
+  "last_event_at": "2026-12-24T20:03:29Z",
+  "fetched_at": "2026-12-24T20:10:02.803549Z",
   "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2026-12-24T20:00:03.581942Z",
-    "source_age_seconds": 3335,
+    "generated_at": "2026-12-24T20:10:02.803549Z",
+    "source_age_seconds": 393,
     "city_count": 7,
     "region_count": 4,
     "feed_count": 80
