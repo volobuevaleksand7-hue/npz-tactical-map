@@ -729,7 +729,7 @@
     "Татарстан": {
       "bpla": false,
       "bplaDim": false,
-      "attention": true,
+      "attention": false,
       "danger": false,
       "uab": false,
       "uabDim": false,
@@ -739,16 +739,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#e8e4c4",
-      "last_event_ts": 1798255353,
-      "source_text": "26.12.2026 06:22 МСК\nБуинский район Республика Татарстан внимание по бпла"
+      "fill": "#dc2626",
+      "last_event_ts": 1798256417,
+      "source_text": "26.12.2026 06:38 МСК\nРеспублика Татарстан Ракетная опасность Карта опасностей - radar-vrv.ru\n\n26.12.2026 06:40 МСК\nРеспублика Татарстан внимание по бпла"
     },
     "Севастополь": {
       "bpla": false,
@@ -3874,30 +3874,6 @@
       "last_event_ts": 1798253303,
       "source_text": "26.12.2026 05:48 МСК\nНижнеломовский район Пензенская область Фиксация БПЛА Карта опасностей - radar-vrv.ru"
     },
-    "RUS.68.17_1": {
-      "gid_2": "RUS.68.17_1",
-      "name_ru": "Буинский район",
-      "region_ru": "Татарстан",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": false,
-      "attention": true,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#f0c4a0",
-      "last_event_ts": 1798255353,
-      "source_text": "26.12.2026 06:22 МСК\nБуинский район Республика Татарстан внимание по бпла"
-    },
     "RUS.79.11_1": {
       "gid_2": "RUS.79.11_1",
       "name_ru": "Кантемировский район",
@@ -4748,6 +4724,22 @@
   ],
   "recent_messages": [
     {
+      "msg_id": 324132,
+      "text": "Республика Татарстан\nвнимание по бпла",
+      "ts": 1798256417,
+      "time_label": "26.12.2026 06:40 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 324131,
+      "text": "Нижегородская область\nвнимание по бпла",
+      "ts": 1798256375,
+      "time_label": "26.12.2026 06:39 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 117097,
       "text": "Республика Татарстан\nРакетная опасность\nКарта опасностей -\nradar-vrv.ru",
       "ts": 1798256333,
@@ -5370,22 +5362,6 @@
       "time_label": "26.12.2026 04:10 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 100192,
-      "text": "Смоленская область, Калужская область - отбой опасности по БПЛА.\nБрянская область, Курская область, Орловская область - опасность по БПЛА сохраняется. Единичные фиксации.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1798247263,
-      "time_label": "26.12.2026 04:07 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 100191,
-      "text": "Продолжаются пролёты БПЛА через Петропавловский район, Воронежской области на северо-восток на западную часть Саратовской области.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1798247188,
-      "time_label": "26.12.2026 04:06 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
     }
   ],
   "sources": [
@@ -5395,13 +5371,13 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798256333,
-  "last_event_at": "2026-12-26T03:38:53Z",
-  "fetched_at": "2026-12-26T03:40:03.852605Z",
-  "poll_interval_sec": 50,
+  "timestamp": 1798256417,
+  "last_event_at": "2026-12-26T03:40:17Z",
+  "fetched_at": "2026-12-26T03:50:04.022147Z",
+  "poll_interval_sec": 40,
   "meta": {
-    "generated_at": "2026-12-26T03:40:03.852605Z",
-    "source_age_seconds": 70,
+    "generated_at": "2026-12-26T03:50:04.022147Z",
+    "source_age_seconds": 587,
     "city_count": 89,
     "region_count": 34,
     "feed_count": 80
