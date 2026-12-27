@@ -30,6 +30,30 @@
       "last_event_ts": 1798358885,
       "source_text": "27.12.2026 11:08 МСК\nОт Мапп в направлении Шебекино Белгородская область внимание по БПЛА"
     },
+    "Херсонская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798360087,
+      "source_text": "27.12.2026 11:28 МСК\nдорога Чаплынка - Новоалексеевка Херсонская область РФ опасность по БПЛА"
+    },
     "Донецкая Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -56,6 +80,54 @@
     }
   },
   "cities": [
+    {
+      "key": "новоалексеевка|херсонская область",
+      "name": "Новоалексеевка",
+      "lat": 46.22995,
+      "lon": 34.64576,
+      "region": "Херсонская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798360087,
+      "source_text": "27.12.2026 11:28 МСК\nдорога Чаплынка - Новоалексеевка Херсонская область РФ опасность по БПЛА"
+    },
+    {
+      "key": "чаплынка|херсонская область",
+      "name": "Чаплынка",
+      "lat": 46.36454,
+      "lon": 33.54087,
+      "region": "Херсонская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798360087,
+      "source_text": "27.12.2026 11:28 МСК\nдорога Чаплынка - Новоалексеевка Херсонская область РФ опасность по БПЛА"
+    },
     {
       "key": "донецк|донецкая народная республика",
       "name": "Донецк",
@@ -319,6 +391,14 @@
     }
   ],
   "recent_messages": [
+    {
+      "msg_id": 324832,
+      "text": "дорога Чаплынка - Новоалексеевка\nХерсонская область РФ\nопасность по БПЛА",
+      "ts": 1798360087,
+      "time_label": "27.12.2026 11:28 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 324831,
       "text": "Енакиево, Шахтерск\nОпасность по БПЛА\nДНР",
@@ -950,14 +1030,6 @@
       "time_label": "27.12.2026 06:46 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 117371,
-      "text": "Анапа\nКраснодарский край\nРабота ПВО по БПЛА\nМеры безопасности",
-      "ts": 1798343057,
-      "time_label": "27.12.2026 06:44 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -967,15 +1039,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798359531,
-  "last_event_at": "2026-12-27T08:18:51Z",
-  "fetched_at": "2026-12-27T08:20:05.188346Z",
+  "timestamp": 1798360087,
+  "last_event_at": "2026-12-27T08:28:07Z",
+  "fetched_at": "2026-12-27T08:30:04.194550Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-27T08:20:05.188346Z",
-    "source_age_seconds": 74,
-    "city_count": 8,
-    "region_count": 2,
+    "generated_at": "2026-12-27T08:30:04.194550Z",
+    "source_age_seconds": 117,
+    "city_count": 10,
+    "region_count": 3,
     "feed_count": 80
   }
 }
