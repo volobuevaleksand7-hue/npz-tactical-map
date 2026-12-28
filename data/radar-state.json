@@ -6,6 +6,30 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Курская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": false,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": true,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798457555,
+      "source_text": "28.12.2026 14:32 МСК\nКурская область и близлежащие авиационная ракетно бомбовая опасность"
+    },
     "Донецкая Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -99,8 +123,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1798455849,
-      "source_text": "28.12.2026 14:04 МСК\nБехтери и близлежащие Херсонская область РФ опасность по БПЛА Хорнет"
+      "last_event_ts": 1798457514,
+      "source_text": "28.12.2026 14:31 МСК\nСадовое и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
     },
     "Белгородская область": {
       "bpla": false,
@@ -302,6 +326,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798453796,
       "source_text": "28.12.2026 13:29 МСК\nАнтрацитовский МО Перевальский МО Свердловский МО Ровеньки Красный Луч Алчевск ЛНР опасность по БПЛА"
+    },
+    {
+      "key": "садовое|херсонская область",
+      "name": "Садовое",
+      "lat": 46.699764,
+      "lon": 32.820093,
+      "region": "Херсонская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798457514,
+      "source_text": "28.12.2026 14:31 МСК\nСадовое и близлежащие Опасность по БПЛА Хорнет Херсонская область РФ"
     }
   ],
   "districts": {
@@ -458,6 +507,22 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 325588,
+      "text": "Курская область и близлежащие\nавиационная ракетно бомбовая опасность",
+      "ts": 1798457555,
+      "time_label": "28.12.2026 14:32 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 325587,
+      "text": "Садовое и близлежащие\nОпасность по БПЛА Хорнет\nХерсонская область РФ",
+      "ts": 1798457514,
+      "time_label": "28.12.2026 14:31 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 325586,
       "text": "Участок трассы\nАкимовка - Владимировка\nОпасность по БПЛА\nЗапорожская область РФ",
@@ -1081,22 +1146,6 @@
       "time_label": "28.12.2026 09:40 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 325524,
-      "text": "Воронежская область\nОпасность по БПЛА",
-      "ts": 1798440021,
-      "time_label": "28.12.2026 09:40 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 100661,
-      "text": "Воронежская область - опасность по БПЛА от ЛНР.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1798440004,
-      "time_label": "28.12.2026 09:40 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
     }
   ],
   "sources": [
@@ -1106,15 +1155,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798457221,
-  "last_event_at": "2026-12-28T11:27:01Z",
-  "fetched_at": "2026-12-28T11:30:03.595121Z",
-  "poll_interval_sec": 10,
+  "timestamp": 1798457555,
+  "last_event_at": "2026-12-28T11:32:35Z",
+  "fetched_at": "2026-12-28T11:40:03.669509Z",
+  "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2026-12-28T11:30:03.595121Z",
-    "source_age_seconds": 182,
-    "city_count": 7,
-    "region_count": 5,
+    "generated_at": "2026-12-28T11:40:03.669509Z",
+    "source_age_seconds": 448,
+    "city_count": 8,
+    "region_count": 6,
     "feed_count": 80
   }
 }
