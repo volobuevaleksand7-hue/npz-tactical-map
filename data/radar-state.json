@@ -54,6 +54,30 @@
       "last_event_ts": 1798455242,
       "source_text": "28.12.2026 13:54 МСК\nБеловодский МО Меловский МО Марковский МО Белокуракинский МО Новопсковский МО Троицкий МО Станично-Луганский МО Новоайдарский МО Старобельский МО Сватовский МО ЛНР опасность по БПЛА"
     },
+    "Запорожская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798457221,
+      "source_text": "28.12.2026 14:27 МСК\nУчасток трассы Акимовка - Владимировка Опасность по БПЛА Запорожская область РФ"
+    },
     "Херсонская область": {
       "bpla": false,
       "bplaDim": false,
@@ -130,6 +154,31 @@
       "source_text": "28.12.2026 13:29 МСК\nАнтрацитовский МО Перевальский МО Свердловский МО Ровеньки Красный Луч Алчевск ЛНР опасность по БПЛА"
     },
     {
+      "key": "акимовка|запорожская область",
+      "name": "Акимовка",
+      "lat": 46.7011,
+      "lon": 35.16334,
+      "region": "Запорожская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798457221,
+      "source_text": "28.12.2026 14:27 МСК\nУчасток трассы Акимовка - Владимировка Опасность по БПЛА Запорожская область РФ"
+    },
+    {
       "key": "чаплынка|херсонская область",
       "name": "Чаплынка",
       "lat": 46.36454,
@@ -153,6 +202,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798453932,
       "source_text": "28.12.2026 13:32 МСК\nдорога Чаплынка - Новотроицкое Херсонская область РФ опасность по БПЛА"
+    },
+    {
+      "key": "владимировка|запорожская область",
+      "name": "Владимировка",
+      "lat": 47.981511,
+      "lon": 35.724975,
+      "region": "Запорожская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798457221,
+      "source_text": "28.12.2026 14:27 МСК\nУчасток трассы Акимовка - Владимировка Опасность по БПЛА Запорожская область РФ"
     },
     {
       "key": "новотроицкое|херсонская область",
@@ -384,6 +458,14 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 325586,
+      "text": "Участок трассы\nАкимовка - Владимировка\nОпасность по БПЛА\nЗапорожская область РФ",
+      "ts": 1798457221,
+      "time_label": "28.12.2026 14:27 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 325584,
       "text": "Бехтери и близлежащие\nХерсонская область РФ\nопасность по БПЛА Хорнет",
@@ -1015,14 +1097,6 @@
       "time_label": "28.12.2026 09:40 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 117635,
-      "text": "Воронежская область\nОпасность по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1798440003,
-      "time_label": "28.12.2026 09:40 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1032,15 +1106,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798455849,
-  "last_event_at": "2026-12-28T11:04:09Z",
-  "fetched_at": "2026-12-28T11:20:03.952343Z",
-  "poll_interval_sec": 20,
+  "timestamp": 1798457221,
+  "last_event_at": "2026-12-28T11:27:01Z",
+  "fetched_at": "2026-12-28T11:30:03.595121Z",
+  "poll_interval_sec": 10,
   "meta": {
-    "generated_at": "2026-12-28T11:20:03.952343Z",
-    "source_age_seconds": 954,
-    "city_count": 5,
-    "region_count": 4,
+    "generated_at": "2026-12-28T11:30:03.595121Z",
+    "source_age_seconds": 182,
+    "city_count": 7,
+    "region_count": 5,
     "feed_count": 80
   }
 }
