@@ -318,6 +318,30 @@
       "last_event_ts": 1798498625,
       "source_text": "29.12.2026 01:57 МСК\nЛуганск Опасность по БПЛА ЛНР внимание по бпла"
     },
+    "Ростовская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798507374,
+      "source_text": "29.12.2026 04:22 МСК\nЮжная часть Ростовская область Опасность по БПЛА внимание по бпла"
+    },
     "Белгородская область": {
       "bpla": false,
       "bplaDim": false,
@@ -389,6 +413,30 @@
       "fill": "#dc2626",
       "last_event_ts": 1798506188,
       "source_text": "29.12.2026 04:03 МСК\nУльяновская область Самарская область Республика Татарстан Республика Чувашия Республика Марий-Эл Ракетная опасность повторно внимание по бпла"
+    },
+    "Кировская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": false,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798507630,
+      "source_text": "29.12.2026 04:27 МСК\nКировская область Ракетная опасность внимание по бпла"
     },
     "Ульяновская область": {
       "bpla": false,
@@ -2239,6 +2287,22 @@
   ],
   "recent_messages": [
     {
+      "msg_id": 325798,
+      "text": "Кировская область \nРакетная опасность\nвнимание по бпла",
+      "ts": 1798507630,
+      "time_label": "29.12.2026 04:27 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 325797,
+      "text": "Южная часть \nРостовская область \nОпасность по БПЛА\nвнимание по бпла",
+      "ts": 1798507374,
+      "time_label": "29.12.2026 04:22 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 325796,
       "text": "Джанкойский район \nПринять меры безопасности \nРеспублика Крым\nвнимание по бпла",
       "ts": 1798506241,
@@ -2861,22 +2925,6 @@
       "time_label": "29.12.2026 02:25 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 117660,
-      "text": "Саратовская область\nПензенская область\nРакетная опасность\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1798500229,
-      "time_label": "29.12.2026 02:23 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 117659,
-      "text": "Волгоградская область\nРакетная опасность\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1798500223,
-      "time_label": "29.12.2026 02:23 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -2886,15 +2934,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798506241,
-  "last_event_at": "2026-12-29T01:04:01Z",
-  "fetched_at": "2026-12-29T01:20:03.662917Z",
-  "poll_interval_sec": 5,
+  "timestamp": 1798507630,
+  "last_event_at": "2026-12-29T01:27:10Z",
+  "fetched_at": "2026-12-29T01:30:04.138248Z",
+  "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-29T01:20:03.662917Z",
-    "source_age_seconds": 962,
+    "generated_at": "2026-12-29T01:30:04.138248Z",
+    "source_age_seconds": 174,
     "city_count": 54,
-    "region_count": 23,
+    "region_count": 25,
     "feed_count": 80
   }
 }
