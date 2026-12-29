@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:14:39Z",
+ "generated_at": "2026-12-29T02:15:07Z",
  "methodology_version": "0.2",
  "brand": {
   "short": "ИТН",
@@ -8,21 +8,21 @@
   "en": "Fuel Tension Index"
  },
  "world": {
-  "value": 70,
+  "value": 59,
   "level": "crisis",
   "level_ru": "кризис",
-  "delta_1d": -5,
+  "delta_1d": -11,
   "coverage": 1.0,
   "regions_missing": []
  },
  "regions": {
   "north_america": {
    "name": "Северная Америка",
-   "value": 69,
-   "level": "crisis",
-   "level_ru": "кризис",
-   "delta_1d": -2,
-   "coverage": 0.5,
+   "value": 75,
+   "level": "critical",
+   "level_ru": "критично",
+   "delta_1d": 6,
+   "coverage": 0.65,
    "weight_world": 0.24,
    "components": [
     {
@@ -37,11 +37,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 93.8,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0050% (7-дн. среднее; p94 к 162 дн.)",
+     "as_of": "2026-12-28",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -84,7 +84,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
@@ -101,30 +101,30 @@
   },
   "east_asia": {
    "name": "Восточная Азия и АТР",
-   "value": 82,
-   "level": "critical",
-   "level_ru": "критично",
-   "delta_1d": -7,
-   "coverage": 0.65,
+   "value": 58,
+   "level": "crisis",
+   "level_ru": "кризис",
+   "delta_1d": -24,
+   "coverage": 0.8,
    "weight_world": 0.3,
    "components": [
     {
      "id": "chokepoints",
      "label": "Узкие места (проливы)",
-     "score": 77.4,
+     "score": 53.6,
      "weight": 0.3,
-     "raw": "Ормуз: 0,6 танк./сут. при медиане года 1,5 (7-дн. среднее); Малакка: 71,9 танк./сут. при медиане года 75,0 (7-дн. среднее)",
+     "raw": "Ормуз: 0,6 танк./сут. при медиане года 1,0 (7-дн. среднее); Малакка: 71,9 танк./сут. при медиане года 75,0 (7-дн. среднее)",
      "as_of": "2026-12-20",
      "source": "IMF PortWatch"
     },
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 0.0,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 162 дн.)",
+     "as_of": "2026-12-28",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -167,7 +167,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
@@ -184,11 +184,11 @@
   },
   "europe": {
    "name": "Европа",
-   "value": 70,
+   "value": 59,
    "level": "crisis",
    "level_ru": "кризис",
-   "delta_1d": -1,
-   "coverage": 0.8,
+   "delta_1d": -11,
+   "coverage": 0.95,
    "weight_world": 0.15,
    "components": [
     {
@@ -203,11 +203,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 0.0,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 162 дн.)",
+     "as_of": "2026-12-28",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -250,7 +250,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
@@ -267,30 +267,30 @@
   },
   "middle_east": {
    "name": "Ближний Восток",
-   "value": 78,
-   "level": "critical",
-   "level_ru": "критично",
+   "value": 69,
+   "level": "crisis",
+   "level_ru": "кризис",
    "delta_1d": -9,
-   "coverage": 0.5,
+   "coverage": 0.65,
    "weight_world": 0.09,
    "components": [
     {
      "id": "chokepoints",
      "label": "Узкие места (проливы)",
-     "score": 77.4,
+     "score": 53.6,
      "weight": 0.3,
-     "raw": "Ормуз: 0,6 танк./сут. при медиане года 1,5 (7-дн. среднее); Баб-эль-Мандеб: 6,7 танк./сут. при медиане года 11,0 (7-дн. среднее)",
+     "raw": "Ормуз: 0,6 танк./сут. при медиане года 1,0 (7-дн. среднее); Баб-эль-Мандеб: 6,7 танк./сут. при медиане года 11,0 (7-дн. среднее)",
      "as_of": "2026-12-20",
      "source": "IMF PortWatch"
     },
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 89.0,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0007% (7-дн. среднее; p89 к 163 дн.)",
+     "as_of": "2026-12-29",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -333,7 +333,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
@@ -350,30 +350,30 @@
   },
   "south_asia": {
    "name": "Южная Азия",
-   "value": 78,
-   "level": "critical",
-   "level_ru": "критично",
-   "delta_1d": -9,
-   "coverage": 0.5,
+   "value": 56,
+   "level": "crisis",
+   "level_ru": "кризис",
+   "delta_1d": -22,
+   "coverage": 0.65,
    "weight_world": 0.07,
    "components": [
     {
      "id": "chokepoints",
      "label": "Узкие места (проливы)",
-     "score": 77.4,
+     "score": 53.6,
      "weight": 0.3,
-     "raw": "Ормуз: 0,6 танк./сут. при медиане года 1,5 (7-дн. среднее)",
+     "raw": "Ормуз: 0,6 танк./сут. при медиане года 1,0 (7-дн. среднее)",
      "as_of": "2026-12-20",
      "source": "IMF PortWatch"
     },
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 29.0,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0003% (7-дн. среднее; p29 к 162 дн.)",
+     "as_of": "2026-12-28",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -416,7 +416,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
@@ -433,11 +433,11 @@
   },
   "latin_america": {
    "name": "Латинская Америка",
-   "value": 36,
+   "value": 28,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": -2,
-   "coverage": 0.5,
+   "delta_1d": -8,
+   "coverage": 0.65,
    "weight_world": 0.07,
    "components": [
     {
@@ -452,11 +452,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 0.0,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 162 дн.)",
+     "as_of": "2026-12-28",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -499,7 +499,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
@@ -516,11 +516,11 @@
   },
   "russia_cis": {
    "name": "Россия и СНГ",
-   "value": 41,
+   "value": 31,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": -2,
-   "coverage": 0.5,
+   "delta_1d": -10,
+   "coverage": 0.65,
    "weight_world": 0.04,
    "components": [
     {
@@ -535,11 +535,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 0.0,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 162 дн.)",
+     "as_of": "2026-12-28",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -582,7 +582,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
@@ -599,11 +599,11 @@
   },
   "africa": {
    "name": "Африка",
-   "value": 48,
+   "value": 37,
    "level": "tense",
    "level_ru": "напряжённо",
-   "delta_1d": -2,
-   "coverage": 0.5,
+   "delta_1d": -11,
+   "coverage": 0.65,
    "weight_world": 0.04,
    "components": [
     {
@@ -618,11 +618,11 @@
     {
      "id": "shortage_news",
      "label": "Новости о дефиците топлива",
-     "score": null,
+     "score": 0.0,
      "weight": 0.15,
-     "raw": "ряд GDELT недоступен, < 30 дней истории или сбой источника (нули во всех регионах)",
-     "as_of": null,
-     "source": null
+     "raw": "доля статей о дефиците топлива 0,0000% (7-дн. среднее; p0 к 162 дн.)",
+     "as_of": "2026-12-28",
+     "source": "GDELT DOC 2.0"
     },
     {
      "id": "retail",
@@ -665,7 +665,7 @@
      "label": "Геополитический риск (GPR)",
      "score": 54.5,
      "weight": 0.05,
-     "raw": "GPR (7-дн. среднее) 137,9; p55 к 5 годам",
+     "raw": "GPR (7-дн. среднее) 137,9; p54 к 5 годам",
      "as_of": "2026-12-28",
      "source": "Caldara-Iacoviello GPR"
     },
