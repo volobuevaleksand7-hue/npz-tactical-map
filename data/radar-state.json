@@ -6,6 +6,30 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Автономная Республика Крым": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798513065,
+      "source_text": "29.12.2026 05:57 МСК\nАрмянск и близлежащие Опасность по БПЛА с севера Республика Крым"
+    },
     "Саратовская область": {
       "bpla": false,
       "bplaDim": false,
@@ -163,14 +187,14 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": true,
-      "rocket_level": true,
+      "rocket": false,
+      "rocket_level": false,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#dc2626",
+      "fill": "#d8c06a",
       "last_event_ts": 1798505781,
       "source_text": "29.12.2026 03:56 МСК\nКурская область Ещё фиксации ракет фламинго внимание по бпла"
     },
@@ -413,6 +437,30 @@
       "fill": "#dc2626",
       "last_event_ts": 1798510149,
       "source_text": "29.12.2026 05:03 МСК\nРеспублика Башкортостан Ракетная опасность Карта опасностей - radar-vrv.ru\n\n29.12.2026 05:09 МСК\nРеспублика Башкортостан Ракетная опасносность КУПОЛ РОССИИ внимание по бпла"
+    },
+    "Севастополь": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798513065,
+      "source_text": "29.12.2026 05:57 МСК\nАрмянск и близлежащие Опасность по БПЛА с севера Республика Крым"
     }
   },
   "cities": [
@@ -867,6 +915,31 @@
       "source_text": "28.12.2026 21:18 МСК\nСчастье и близлежащие Тревога по БПЛА ЛНР"
     },
     {
+      "key": "армянск|автономная республика крым",
+      "name": "Армянск",
+      "lat": 46.10919,
+      "lon": 33.69206,
+      "region": "Автономная Республика Крым",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798513065,
+      "source_text": "29.12.2026 05:57 МСК\nАрмянск и близлежащие Опасность по БПЛА с севера Республика Крым"
+    },
+    {
       "key": "трубчевск|брянская область",
       "name": "Трубчевск",
       "lat": 52.58031,
@@ -1305,53 +1378,33 @@
       "last_event_ts": 1798509721,
       "city": "Ижевск",
       "source_text": "▫️\nАэропорт\nИЖЕВСК\n✈️\nВВЕДЕНЫ\nвременные ограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения необходимы для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMАХ"
-    },
-    {
-      "key": "казань",
-      "name": "КАЗАНЬ",
-      "match_text": "КАЗАНЬ",
-      "lat": 55.606201,
-      "lon": 49.278702,
-      "closed": true,
-      "last_event_ts": 1798507947,
-      "city": "Казань",
-      "source_text": "⛔️\nАэропорты\n—\nКАЗАНЬ\n—\nСАРАНСК\n—\nУЛЬЯНОВСК\n(Баратаевка)\n—\nЧЕБОКСАРЫ\n✈️\nВВЕДЕНЫ\nвременные ограничения\nна прием и выпуск воздушных судов.\n✈️\nОграничения необходимы для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMAX"
-    },
-    {
-      "key": "самара (курумоч)",
-      "name": "САМАРА",
-      "match_text": "САМАРА (Курумоч)",
-      "lat": 53.504902,
-      "lon": 50.164299,
-      "closed": true,
-      "last_event_ts": 1798509646,
-      "city": "Самара",
-      "source_text": "▫️\nАэропорт\nСАМАРА\n(Курумоч)\n✈️\nВВЕДЕНЫ\nвременные ограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения необходимы для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMАХ"
-    },
-    {
-      "key": "ульяновск (баратаевка)",
-      "name": "УЛЬЯНОВСК",
-      "match_text": "УЛЬЯНОВСК (Баратаевка)",
-      "lat": 54.27016,
-      "lon": 48.225569,
-      "closed": true,
-      "last_event_ts": 1798507947,
-      "city": "Ульяновск",
-      "source_text": "⛔️\nАэропорты\n—\nКАЗАНЬ\n—\nСАРАНСК\n—\nУЛЬЯНОВСК\n(Баратаевка)\n—\nЧЕБОКСАРЫ\n✈️\nВВЕДЕНЫ\nвременные ограничения\nна прием и выпуск воздушных судов.\n✈️\nОграничения необходимы для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMAX"
-    },
-    {
-      "key": "чебоксары",
-      "name": "ЧЕБОКСАРЫ",
-      "match_text": "ЧЕБОКСАРЫ",
-      "lat": 56.090302,
-      "lon": 47.347301,
-      "closed": true,
-      "last_event_ts": 1798507947,
-      "city": "Чебоксары",
-      "source_text": "⛔️\nАэропорты\n—\nКАЗАНЬ\n—\nСАРАНСК\n—\nУЛЬЯНОВСК\n(Баратаевка)\n—\nЧЕБОКСАРЫ\n✈️\nВВЕДЕНЫ\nвременные ограничения\nна прием и выпуск воздушных судов.\n✈️\nОграничения необходимы для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMAX"
     }
   ],
   "recent_messages": [
+    {
+      "msg_id": 325820,
+      "text": "Армянск и близлежащие\nОпасность по БПЛА с севера\nРеспублика Крым",
+      "ts": 1798513065,
+      "time_label": "29.12.2026 05:57 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 10025,
+      "text": "⬜️\nАэропорты\n— КАЗАНЬ\n— ЧЕБОКСАРЫ\n✈️\nСНЯТЫ\nвременные ограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения вводили для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMАХ",
+      "ts": 1798513057,
+      "time_label": "29.12.2026 05:57 МСК",
+      "source_id": "favt_info",
+      "source_label": "Росавиация"
+    },
+    {
+      "msg_id": 10024,
+      "text": "⬜️\nАэропорты\n—\nСАРАНСК\n—\nСАМАРА\n(Курумоч)\n—\nУЛЬЯНОВСК\n(Баратаевка)\n✈️\nСНЯТЫ\nвременные ограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения вводили для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMАХ",
+      "ts": 1798512645,
+      "time_label": "29.12.2026 05:50 МСК",
+      "source_id": "favt_info",
+      "source_label": "Росавиация"
+    },
     {
       "msg_id": 325819,
       "text": "Север\nЮго-Восток \nКаланчак \nОпасность по БПЛА \nФиксации БПЛА \nХерсонская область РФ\nвнимание по бпла",
@@ -1967,30 +2020,6 @@
       "time_label": "29.12.2026 03:20 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 325772,
-      "text": "Республики Татарстан\nКУПОЛ РОССИИ\nвнимание по бпла",
-      "ts": 1798503596,
-      "time_label": "29.12.2026 03:19 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 325771,
-      "text": "Портовое\nКумово \nРаздольное и близлежащие \nОпасность по БПЛА с моря \nРеспублика Крым\nвнимание по бпла",
-      "ts": 1798503528,
-      "time_label": "29.12.2026 03:18 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 325770,
-      "text": "Фиксации БПЛА \nКаркинитский  залив по направлению Раздольненский район \nРеспублика Крым\nвнимание по бпла",
-      "ts": 1798503475,
-      "time_label": "29.12.2026 03:17 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2000,15 +2029,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798512540,
-  "last_event_at": "2026-12-29T02:49:00Z",
-  "fetched_at": "2026-12-29T02:50:03.679789Z",
-  "poll_interval_sec": 20,
+  "timestamp": 1798513065,
+  "last_event_at": "2026-12-29T02:57:45Z",
+  "fetched_at": "2026-12-29T03:00:04.806155Z",
+  "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-29T02:50:03.679789Z",
-    "source_age_seconds": 63,
-    "city_count": 26,
-    "region_count": 17,
+    "generated_at": "2026-12-29T03:00:04.806155Z",
+    "source_age_seconds": 139,
+    "city_count": 27,
+    "region_count": 19,
     "feed_count": 80
   }
 }
