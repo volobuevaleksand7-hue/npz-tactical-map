@@ -75,13 +75,13 @@
    "agent": "world-events",
    "checks": {
     "schema": "fail: старше 14 дней",
-    "urls_alive": "fail",
+    "urls_alive": "unknown",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "schema, dead_url"
+   "reject_reason": "schema"
   },
   {
    "id": "2026-10-24-germany-reserves-release",
@@ -339,13 +339,13 @@
    "agent": "world-events",
    "checks": {
     "schema": "fail: старше 14 дней",
-    "urls_alive": "fail",
+    "urls_alive": "unknown",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "schema, dead_url, duplicate:2026-10-30-hormuz-irgc-four-tankers-mine-claim"
+   "reject_reason": "schema, duplicate:2026-10-30-hormuz-irgc-four-tankers-mine-claim"
   },
   {
    "id": "2026-11-01-hormuz-selat-storm-tug-struck",
@@ -2523,5 +2523,5 @@
    "reject_reason": "schema"
   }
  ],
- "validated_at": "2026-12-29T19:21:05Z"
+ "validated_at": "2026-12-30T03:21:05Z"
 }
