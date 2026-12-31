@@ -6,30 +6,6 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
-    "Севастополь": {
-      "bpla": false,
-      "bplaDim": false,
-      "attention": false,
-      "danger": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "bplaFill": false,
-      "uabFill": false,
-      "mvshFill": true,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "aviation": false,
-      "pvo": false,
-      "explosionOnRegion": false,
-      "bplaLaunchAnim": false,
-      "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1798656869,
-      "source_text": "30.12.2026 21:54 МСК\nКрасноперекопск Опасность по МРШ со сбросами Республика Крым"
-    },
     "Херсонская область": {
       "bpla": false,
       "bplaDim": false,
@@ -99,8 +75,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1798714090,
-      "source_text": "31.12.2026 13:48 МСК\nНетайлово и близлежащие Опасность по БПЛА ДНР"
+      "last_event_ts": 1798715714,
+      "source_text": "31.12.2026 14:15 МСК\nАвдеевка и близлежащие Опасность по БПЛА Единичные фиксации ДНР"
     },
     "Брянская область": {
       "bpla": false,
@@ -327,6 +303,31 @@
       "source_text": "31.12.2026 11:11 МСК\nМихайловка Центр Фиксация БПЛА Принять меры безопасности Запорожская область РФ"
     },
     {
+      "key": "авдеевка|донецкая народная республика",
+      "name": "Авдеевка",
+      "lat": 48.14019,
+      "lon": 37.75008,
+      "region": "Донецкая Народная Республика",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798715714,
+      "source_text": "31.12.2026 14:15 МСК\nАвдеевка и близлежащие Опасность по БПЛА Единичные фиксации ДНР"
+    },
+    {
       "key": "селидово|донецкая народная республика",
       "name": "Селидово",
       "lat": 48.1465,
@@ -480,6 +481,22 @@
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 327425,
+      "text": "Самые искренние и важные поздравления — от наших маленьких патриотов!\n🇷🇺\n✨\nПосмотрите, какая достойная смена у нас растёт! Эти ребята с самого детства воспитываются в духе любви к Родине, уважения к старшим и гордости за свою страну. А шеврон LPR 1 на их одежде — это не просто знак, а символ сопричастности, поддержки и настоящей дружбы с нашей большой командой.\nВ их словах — чистая детская вера в добро, светлые пожелания и огромная поддержка для каждого из нас\nвнимание по бпла",
+      "ts": 1798715916,
+      "time_label": "31.12.2026 14:18 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 327424,
+      "text": "Авдеевка и близлежащие\nОпасность по БПЛА\nЕдиничные фиксации\nДНР",
+      "ts": 1798715714,
+      "time_label": "31.12.2026 14:15 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 327423,
       "text": "Троицкое\nЛНР\nВнимание по БЛПА",
@@ -1103,22 +1120,6 @@
       "time_label": "30.12.2026 23:30 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 327374,
-      "text": "Республика Крым\nОтбой опасности БПЛА по ранее объявленным",
-      "ts": 1798662528,
-      "time_label": "30.12.2026 23:28 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 100996,
-      "text": "Саратовская область - отбой ракетной опасности!\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1798662518,
-      "time_label": "30.12.2026 23:28 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
     }
   ],
   "sources": [
@@ -1128,15 +1129,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798714748,
-  "last_event_at": "2026-12-31T10:59:08Z",
-  "fetched_at": "2026-12-31T11:10:03.350500Z",
+  "timestamp": 1798715916,
+  "last_event_at": "2026-12-31T11:18:36Z",
+  "fetched_at": "2026-12-31T11:20:03.927418Z",
   "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2026-12-31T11:10:03.350500Z",
-    "source_age_seconds": 655,
-    "city_count": 12,
-    "region_count": 7,
+    "generated_at": "2026-12-31T11:20:03.927418Z",
+    "source_age_seconds": 87,
+    "city_count": 13,
+    "region_count": 6,
     "feed_count": 80
   }
 }
