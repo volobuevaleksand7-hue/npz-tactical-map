@@ -54,6 +54,30 @@
       "last_event_ts": 1798718048,
       "source_text": "31.12.2026 14:54 МСК\nТокмак Новомихайловка и близлежащие Опасность по БПЛА Запорожская область РФ\n\n31.12.2026 12:21 МСК\nВнимание На дорожном участке Р-280 Владимировка - Инзовка - Приморск Опасность по МРШ со сбросами Запорожская область РФ"
     },
+    "Белгородская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798722978,
+      "source_text": "31.12.2026 16:16 МСК\nГрайворонский МО Опасность по БПЛА Белгородская область"
+    },
     "Донецкая Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -147,8 +171,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1798722352,
-      "source_text": "31.12.2026 16:05 МСК\nСтаробельск Опасность по БПЛА Повторно ЛНР"
+      "last_event_ts": 1798723184,
+      "source_text": "31.12.2026 16:19 МСК\nНово Астрахань в направлении Старобельск Фиксация БПЛА Хорнет ЛНР"
     }
   },
   "cities": [
@@ -528,9 +552,51 @@
       "source_text": "31.12.2026 11:11 МСК\nТрасса Михайловка -Мелитополь Опасность по БПЛА Запорожская область РФ"
     }
   ],
-  "districts": {},
+  "districts": {
+    "RUS.7.7_1": {
+      "gid_2": "RUS.7.7_1",
+      "name_ru": "Грайворонский район",
+      "region_ru": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798722978,
+      "source_text": "31.12.2026 16:16 МСК\nГрайворонский МО Опасность по БПЛА Белгородская область"
+    }
+  },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 327446,
+      "text": "Ново Астрахань в направлении Старобельск\nФиксация БПЛА Хорнет\nЛНР",
+      "ts": 1798723184,
+      "time_label": "31.12.2026 16:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 327445,
+      "text": "Грайворонский МО\nОпасность по БПЛА\nБелгородская область",
+      "ts": 1798722978,
+      "time_label": "31.12.2026 16:16 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 327444,
       "text": "Старобельск\nОпасность по БПЛА\nПовторно\nЛНР",
@@ -1154,22 +1220,6 @@
       "time_label": "31.12.2026 00:01 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 327384,
-      "text": "Светлодарск и близлежащие\nТревога по БПЛА\nДНР",
-      "ts": 1798664445,
-      "time_label": "31.12.2026 00:00 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 117969,
-      "text": "Болховский район\nОрловская область\nФиксация БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1798664350,
-      "time_label": "30.12.2026 23:59 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
     }
   ],
   "sources": [
@@ -1179,15 +1229,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798722352,
-  "last_event_at": "2026-12-31T13:05:52Z",
-  "fetched_at": "2026-12-31T13:10:03.065120Z",
-  "poll_interval_sec": 30,
+  "timestamp": 1798723184,
+  "last_event_at": "2026-12-31T13:19:44Z",
+  "fetched_at": "2026-12-31T13:20:03.369088Z",
+  "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2026-12-31T13:10:03.065120Z",
-    "source_age_seconds": 251,
+    "generated_at": "2026-12-31T13:20:03.369088Z",
+    "source_age_seconds": 19,
     "city_count": 15,
-    "region_count": 6,
+    "region_count": 7,
     "feed_count": 80
   }
 }
