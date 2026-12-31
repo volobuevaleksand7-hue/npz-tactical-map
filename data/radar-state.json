@@ -125,6 +125,30 @@
       "fill": "#d8c06a",
       "last_event_ts": 1798656869,
       "source_text": "30.12.2026 21:54 МСК\nКрасноперекопск Опасность по МРШ со сбросами Республика Крым"
+    },
+    "Луганская Народная Республика": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798722352,
+      "source_text": "31.12.2026 16:05 МСК\nСтаробельск Опасность по БПЛА Повторно ЛНР"
     }
   },
   "cities": [
@@ -252,6 +276,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798716339,
       "source_text": "31.12.2026 14:25 МСК\nДонецк Опасность по БПЛА ДНР"
+    },
+    {
+      "key": "старобельск|луганская народная республика",
+      "name": "Старобельск",
+      "lat": 49.282243,
+      "lon": 38.897393,
+      "region": "Луганская Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798722352,
+      "source_text": "31.12.2026 16:05 МСК\nСтаробельск Опасность по БПЛА Повторно ЛНР"
     },
     {
       "key": "владимировка|запорожская область",
@@ -482,6 +531,22 @@
   "districts": {},
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 327444,
+      "text": "Старобельск\nОпасность по БПЛА\nПовторно\nЛНР",
+      "ts": 1798722352,
+      "time_label": "31.12.2026 16:05 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 327443,
+      "text": "Льгов и близлежащие\nСоблюдаем меры безопасности\nКурская область",
+      "ts": 1798722133,
+      "time_label": "31.12.2026 16:02 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 327442,
       "text": "ОПАСНОСТЬ АТАКИ БПЛА в Ракитянском и Краснояружском МО\nБелгородская область",
@@ -1105,22 +1170,6 @@
       "time_label": "30.12.2026 23:59 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 327383,
-      "text": "Воронежская область\nракетная опасность\nБаллистика от Белгородской области",
-      "ts": 1798664213,
-      "time_label": "30.12.2026 23:56 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 327382,
-      "text": "Белгородская область\nракетная опасность\nБаллистика",
-      "ts": 1798664170,
-      "time_label": "30.12.2026 23:56 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1130,15 +1179,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798720434,
-  "last_event_at": "2026-12-31T12:33:54Z",
-  "fetched_at": "2026-12-31T13:00:03.804087Z",
-  "poll_interval_sec": 20,
+  "timestamp": 1798722352,
+  "last_event_at": "2026-12-31T13:05:52Z",
+  "fetched_at": "2026-12-31T13:10:03.065120Z",
+  "poll_interval_sec": 30,
   "meta": {
-    "generated_at": "2026-12-31T13:00:03.804087Z",
-    "source_age_seconds": 1569,
-    "city_count": 14,
-    "region_count": 5,
+    "generated_at": "2026-12-31T13:10:03.065120Z",
+    "source_age_seconds": 251,
+    "city_count": 15,
+    "region_count": 6,
     "feed_count": 80
   }
 }
