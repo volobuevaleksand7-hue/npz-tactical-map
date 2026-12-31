@@ -6,6 +6,30 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Курская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798725264,
+      "source_text": "31.12.2026 16:54 МСК\nОт Коренево в сторону Льгова фиксации БПЛА (Барсук) Курская область"
+    },
     "Херсонская область": {
       "bpla": false,
       "bplaDim": false,
@@ -171,8 +195,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1798723184,
-      "source_text": "31.12.2026 16:19 МСК\nНово Астрахань в направлении Старобельск Фиксация БПЛА Хорнет ЛНР"
+      "last_event_ts": 1798725290,
+      "source_text": "31.12.2026 16:54 МСК\nИрмино и близлежащие Опасность по БПЛА ЛНР"
     }
   },
   "cities": [
@@ -575,6 +599,56 @@
       "fill": "#ea580c",
       "last_event_ts": 1798724197,
       "source_text": "31.12.2026 16:36 МСК\nБелгородская область Белгород Опасность по БПЛА"
+    },
+    {
+      "key": "коренево|курская область",
+      "name": "Коренево",
+      "lat": 51.41065,
+      "lon": 34.90008,
+      "region": "Курская область",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798725264,
+      "source_text": "31.12.2026 16:54 МСК\nОт Коренево в сторону Льгова фиксации БПЛА (Барсук) Курская область"
+    },
+    {
+      "key": "ирмино|луганская народная республика",
+      "name": "Ирмино",
+      "lat": 48.59905,
+      "lon": 38.58824,
+      "region": "Луганская Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798725290,
+      "source_text": "31.12.2026 16:54 МСК\nИрмино и близлежащие Опасность по БПЛА ЛНР"
     }
   ],
   "districts": {
@@ -606,6 +680,30 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 327452,
+      "text": "Ирмино и близлежащие\nОпасность по БПЛА\nЛНР",
+      "ts": 1798725290,
+      "time_label": "31.12.2026 16:54 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 327451,
+      "text": "От Коренево в сторону Льгова фиксации БПЛА (Барсук)\nКурская область",
+      "ts": 1798725264,
+      "time_label": "31.12.2026 16:54 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 117981,
+      "text": "✅\nУважаемые подписчики! В связи с праздниками на улице массово запускают пиротехнику.\n✅\nПожалуйста, не паникуйте при звуках хлопков и не заваливайте обратную связь сообщениями о салютах — из-за этого мы можем пропустить действительно важные сигналы.\nМы на посту и контролируем обстановку. Если появится реальная угроза — сразу дадим знать. С Новым годом!\n🎄\n✨",
+      "ts": 1798725115,
+      "time_label": "31.12.2026 16:51 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
     {
       "msg_id": 327450,
       "text": "Кировский район Донецк\nОпасность по БПЛА\nДНР",
@@ -1221,30 +1319,6 @@
       "time_label": "31.12.2026 00:09 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 327387,
-      "text": "Снежное, ДНР\nАнтрацит, ЛНР\nи близлежащие\nТревога по БПЛА",
-      "ts": 1798664988,
-      "time_label": "31.12.2026 00:09 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 101002,
-      "text": "Краснодарский край, Республика Адыгея - отбой опасности по БПЛА.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1798664794,
-      "time_label": "31.12.2026 00:06 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 327386,
-      "text": "Белгородская область\nВоронежская область\nОтбой ракетной опасности",
-      "ts": 1798664649,
-      "time_label": "31.12.2026 00:04 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1254,15 +1328,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798724906,
-  "last_event_at": "2026-12-31T13:48:26Z",
-  "fetched_at": "2026-12-31T13:50:03.755343Z",
+  "timestamp": 1798725290,
+  "last_event_at": "2026-12-31T13:54:50Z",
+  "fetched_at": "2026-12-31T14:00:04.613041Z",
   "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2026-12-31T13:50:03.755343Z",
-    "source_age_seconds": 97,
-    "city_count": 16,
-    "region_count": 7,
+    "generated_at": "2026-12-31T14:00:04.613041Z",
+    "source_age_seconds": 314,
+    "city_count": 18,
+    "region_count": 8,
     "feed_count": 80
   }
 }
