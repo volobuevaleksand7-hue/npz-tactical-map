@@ -115,16 +115,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1798724906,
-      "source_text": "31.12.2026 16:48 МСК\nКировский район Донецк Опасность по БПЛА ДНР"
+      "fill": "#dc2626",
+      "last_event_ts": 1798754968,
+      "source_text": "01.01.2027 01:09 МСК\nСелидово Украинск Ракетная опасность ДНР\n\n31.12.2026 16:48 МСК\nКировский район Донецк Опасность по БПЛА ДНР"
     },
     "Белгородская область": {
       "bpla": false,
@@ -353,31 +353,6 @@
       "source_text": "31.12.2026 14:54 МСК\nТокмак Новомихайловка и близлежащие Опасность по БПЛА Запорожская область РФ"
     },
     {
-      "key": "климово|брянская область",
-      "name": "Климово",
-      "lat": 52.37877,
-      "lon": 32.1963,
-      "region": "Брянская область",
-      "bpla": false,
-      "bplaDim": false,
-      "danger": true,
-      "attention": false,
-      "uab": false,
-      "uabDim": false,
-      "mvsh": false,
-      "mvshDim": false,
-      "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
-      "rocketFixed": false,
-      "aviation": false,
-      "pvo": false,
-      "bplaLaunchAnim": false,
-      "fill": "#ea580c",
-      "last_event_ts": 1798711522,
-      "source_text": "31.12.2026 13:05 МСК\nКлимово Хохловка и близлежащие Опасность по БПЛА в том числе на электротяге Брянская область"
-    },
-    {
       "key": "почеп|брянская область",
       "name": "Почеп",
       "lat": 52.9287784,
@@ -451,6 +426,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798715714,
       "source_text": "31.12.2026 14:15 МСК\nАвдеевка и близлежащие Опасность по БПЛА Единичные фиксации ДНР"
+    },
+    {
+      "key": "селидово|донецкая народная республика",
+      "name": "Селидово",
+      "lat": 48.1465,
+      "lon": 37.3022,
+      "region": "Донецкая Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798754968,
+      "source_text": "01.01.2027 01:09 МСК\nСелидово Украинск Ракетная опасность ДНР"
     },
     {
       "key": "артемовск|донецкая народная республика",
@@ -701,6 +701,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798731191,
       "source_text": "31.12.2026 18:33 МСК\nГородище И близлежащие Опасность по БПЛА ЛНР"
+    },
+    {
+      "key": "украинск|донецкая народная республика",
+      "name": "Украинск",
+      "lat": 48.09777,
+      "lon": 37.36526,
+      "region": "Донецкая Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798754968,
+      "source_text": "01.01.2027 01:09 МСК\nСелидово Украинск Ракетная опасность ДНР"
     }
   ],
   "districts": {
@@ -783,6 +808,14 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 327543,
+      "text": "Селидово\nУкраинск\nРакетная опасность\nДНР",
+      "ts": 1798754968,
+      "time_label": "01.01.2027 01:09 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 327542,
       "text": "Попасная и далее в направлении на Первомайск\nФиксация БПЛА\nЛНР",
       "ts": 1798751425,
@@ -805,6 +838,14 @@
       "time_label": "01.01.2027 00:03 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 101018,
+      "text": "Дорогие наши читатели!\nОт всей команды «Локатор России» поздравляем вас с наступающим Новым 2027 годом!\nЖелаем каждому крепкого здоровья, благополучия, душевного спокойствия, семейного тепла и новых достижений. Пусть все намеченные планы воплощаются в жизнь, а каждый дом будет наполнен счастьем, добротой, любовью и взаимопониманием.\nПусть новый год принесёт больше хороших новостей, уверенности в завтрашнем дне, мирных дней и поводов для радости. Желаем, чтобы родные и близкие всегда были рядом, а все трудности оставались позади.\nБлагодарим каждого, кто был с нами, поддерживал нашу команду и оставался частью сообщества «Локатор России». Ваша поддержка и доверие имеют для нас большое значение.\nС Новым 2027 годом! Мира, добра и благополучия каждому дому!\nПобеда будет за нами!\n🇷🇺\n🫡\n🫡\nПоддержать нашу команду можно с помощью сервиса от Т-Банк (оплата по СБП):\nhttps://pay.cloudtips.ru/p/45774fc7\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1798750905,
+      "time_label": "01.01.2027 00:01 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
     },
     {
       "msg_id": 327535,
@@ -1405,22 +1446,6 @@
       "time_label": "31.12.2026 13:40 МСК",
       "source_id": "locatorru",
       "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 101011,
-      "text": "Малиновка, Отрадное, Октябрьский, Белгородский район, Белгородская область - активность FPV-дронов на оптоволокне.\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1798713508,
-      "time_label": "31.12.2026 13:38 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
-    },
-    {
-      "msg_id": 101010,
-      "text": "ЛНР, ДНР - активность БПЛА самолетного типа, в том числе БПЛА «Хорнет».\n📡\nЛокатор России -\n@locatorru",
-      "ts": 1798713296,
-      "time_label": "31.12.2026 13:34 МСК",
-      "source_id": "locatorru",
-      "source_label": "Локатор России"
     }
   ],
   "sources": [
@@ -1430,14 +1455,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798751425,
-  "last_event_at": "2026-12-31T21:10:25Z",
-  "fetched_at": "2026-12-31T22:00:04.227614Z",
+  "timestamp": 1798754968,
+  "last_event_at": "2026-12-31T22:09:28Z",
+  "fetched_at": "2026-12-31T22:10:03.278131Z",
   "poll_interval_sec": 25,
   "meta": {
-    "generated_at": "2026-12-31T22:00:04.227614Z",
-    "source_age_seconds": 2979,
-    "city_count": 22,
+    "generated_at": "2026-12-31T22:10:03.278131Z",
+    "source_age_seconds": 35,
+    "city_count": 23,
     "region_count": 6,
     "feed_count": 80
   }
