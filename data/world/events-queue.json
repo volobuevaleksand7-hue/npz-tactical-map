@@ -75,13 +75,13 @@
    "agent": "world-events",
    "checks": {
     "schema": "fail: старше 14 дней",
-    "urls_alive": "unknown",
+    "urls_alive": "fail",
     "neutral_lexicon": "ok",
     "independent_sources": 2,
     "translation": "ok"
    },
    "verdict": "rejected",
-   "reject_reason": "schema"
+   "reject_reason": "schema, dead_url"
   },
   {
    "id": "2026-10-24-germany-reserves-release",
@@ -2523,5 +2523,5 @@
    "reject_reason": "schema"
   }
  ],
- "validated_at": "2027-01-01T03:21:03Z"
+ "validated_at": "2027-01-01T11:21:02Z"
 }
