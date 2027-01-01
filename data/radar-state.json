@@ -54,6 +54,30 @@
       "last_event_ts": 1798737703,
       "source_text": "31.12.2026 20:21 МСК\nВыгоничи Бежица и близлежащие Опасность по БПЛА Шарк. Брянская область"
     },
+    "Курская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798807760,
+      "source_text": "01.01.2027 15:49 МСК\nОт Журавлино на Курск фиксация БПЛА Курская область"
+    },
     "Донецкая Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -277,6 +301,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798802814,
       "source_text": "01.01.2027 14:26 МСК\nЧкалово Минчикуры Весёлое и близлежащие Опасность по БПЛА с севера. Запорожская область РФ Особое внимание дорога Великая Белозерка -Чкалово"
+    },
+    {
+      "key": "курск|курская область",
+      "name": "Курск",
+      "lat": 51.72689,
+      "lon": 36.18457,
+      "region": "Курская область",
+      "bpla": true,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798807760,
+      "source_text": "01.01.2027 15:49 МСК\nОт Журавлино на Курск фиксация БПЛА Курская область"
     },
     {
       "key": "белгород|белгородская область",
@@ -633,6 +682,14 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 327588,
+      "text": "От Журавлино на Курск фиксация БПЛА\nКурская область",
+      "ts": 1798807760,
+      "time_label": "01.01.2027 15:49 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 117989,
       "text": "Список отдельных каналов оповещений по городам.\nС 1 января реклама в telegram запрещена, если хотите поддержать нашу деятельность, подписывайтесь на отдельные каналы в MAX, скоро откроем отдельные каналы для других городов, свой город пишите в чат.\nСписок в TG\nСписок в MAX",
@@ -1264,14 +1321,6 @@
       "time_label": "31.12.2026 21:01 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 327518,
-      "text": "Бельбек\nКача и близлежащие\nОпасность по БПЛА",
-      "ts": 1798738979,
-      "time_label": "31.12.2026 20:42 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -1281,15 +1330,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798806836,
-  "last_event_at": "2027-01-01T12:33:56Z",
-  "fetched_at": "2027-01-01T12:50:03.020897Z",
-  "poll_interval_sec": 20,
+  "timestamp": 1798807760,
+  "last_event_at": "2027-01-01T12:49:20Z",
+  "fetched_at": "2027-01-01T13:00:04.213381Z",
+  "poll_interval_sec": 35,
   "meta": {
-    "generated_at": "2027-01-01T12:50:03.020897Z",
-    "source_age_seconds": 967,
-    "city_count": 15,
-    "region_count": 5,
+    "generated_at": "2027-01-01T13:00:04.213381Z",
+    "source_age_seconds": 644,
+    "city_count": 16,
+    "region_count": 6,
     "feed_count": 80
   }
 }
