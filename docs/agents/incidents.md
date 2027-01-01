@@ -31,13 +31,22 @@ opened: <дата МСК> — <кто/что завёл>
 
 <!-- INCIDENTS BELOW (newest first) -->
 
-## [OPEN] video-disk-2027-01-01
+## [OPEN] cover-fallback-2027-01-01
 status: OPEN
+opened: 2027-01-01 08:15 МСК — summary-watchdog
+Карточка за 2027-01-01 на месте, но обложка = заглушка og-image. Обычно самолечение чинит само (Codex работает и на VPS, и на Маке); если висит — вероятно кончились image-кредиты Codex-воркспейса.
+Что сделать:
+- `python3 hermes/scripts/build-covers.py --dates 2027-01-01` (Codex-first) → `python3 agents/gen-news.py` → git-sync + деплой;
+- если Codex «out of credits» — пополнить воркспейс, либо разово `NPZ_COVERS_ALLOW_OPENROUTER=1` при живом OpenRouter-ключе.
+
+## [RESOLVED] video-disk-2027-01-01
+status: RESOLVED
 opened: 2027-01-01 03:00 МСК — video-watchdog
 сервер за 2027-01-01: disk-low. свободно 1.3 ГБ
 Что сделать:
 - освободи место: `du -xh /root --max-depth=2 | sort -h | tail -20`; `video/cleanup.sh`; не трогать video/reel/cache/tts, /root/tts-models, data/
 
+resolved: 2027-01-01 08:15 МСК — проблема исчезла (авто, сторож)
 ## [OPEN] video-disk-2026-12-31
 status: OPEN
 opened: 2026-12-31 20:20 МСК — video-watchdog
