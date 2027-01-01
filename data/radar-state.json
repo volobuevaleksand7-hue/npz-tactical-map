@@ -101,6 +101,30 @@
       "fill": "#d8c06a",
       "last_event_ts": 1798724906,
       "source_text": "31.12.2026 16:48 МСК\nКировский район Донецк Опасность по БПЛА ДНР"
+    },
+    "Белгородская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798788388,
+      "source_text": "01.01.2027 10:26 МСК\nКорочанский район Белгородская область опасность по БПЛА"
     }
   },
   "cities": [
@@ -305,9 +329,43 @@
       "source_text": "01.01.2027 07:09 МСК\nОпасность по БПЛА и ФПВ на участке трассы Р-280 Акимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле . Запорожская область РФ"
     }
   ],
-  "districts": {},
+  "districts": {
+    "RUS.7.11_1": {
+      "gid_2": "RUS.7.11_1",
+      "name_ru": "Корочанский район",
+      "region_ru": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798788388,
+      "source_text": "01.01.2027 10:26 МСК\nКорочанский район Белгородская область опасность по БПЛА"
+    }
+  },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 327562,
+      "text": "Корочанский район\nБелгородская область\nопасность по БПЛА",
+      "ts": 1798788388,
+      "time_label": "01.01.2027 10:26 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 327561,
       "text": "Белицкое\nДНР\nБПЛА разведка",
@@ -939,14 +997,6 @@
       "time_label": "31.12.2026 16:51 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 327450,
-      "text": "Кировский район Донецк\nОпасность по БПЛА\nДНР",
-      "ts": 1798724906,
-      "time_label": "31.12.2026 16:48 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -956,15 +1006,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798787770,
-  "last_event_at": "2027-01-01T07:16:10Z",
-  "fetched_at": "2027-01-01T07:20:03.489197Z",
-  "poll_interval_sec": 15,
+  "timestamp": 1798788388,
+  "last_event_at": "2027-01-01T07:26:28Z",
+  "fetched_at": "2027-01-01T07:30:03.944229Z",
+  "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2027-01-01T07:20:03.489197Z",
-    "source_age_seconds": 233,
+    "generated_at": "2027-01-01T07:30:03.944229Z",
+    "source_age_seconds": 215,
     "city_count": 8,
-    "region_count": 4,
+    "region_count": 5,
     "feed_count": 80
   }
 }
