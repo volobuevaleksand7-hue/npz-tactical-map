@@ -174,6 +174,30 @@
       "last_event_ts": 1798905122,
       "source_text": "02.01.2027 18:52 МСК\nСкадовск Скадовский район Опасность по БПЛА с севера Херсонская область РФ"
     },
+    "Курская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798905552,
+      "source_text": "02.01.2027 18:59 МСК\nБольше Солдатское Любимовка И близлежащие Опасность по БПЛА Курская область"
+    },
     "Автономная Республика Крым": {
       "bpla": false,
       "bplaDim": false,
@@ -1498,6 +1522,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798902495,
       "source_text": "02.01.2027 18:08 МСК\nЧаплынка Каланчак и близлежащие Опасность по БПЛА Херсонская область РФ"
+    },
+    {
+      "key": "любимовка|курская область",
+      "name": "Любимовка",
+      "lat": 51.5027777777778,
+      "lon": 35.6666666666667,
+      "region": "Курская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798905552,
+      "source_text": "02.01.2027 18:59 МСК\nБольше Солдатское Любимовка И близлежащие Опасность по БПЛА Курская область"
     }
   ],
   "districts": {
@@ -1755,6 +1804,22 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 328180,
+      "text": "ЛНР. Угроза атаки БПЛА.\nВ границах муниципальных округов: Краснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск",
+      "ts": 1798906087,
+      "time_label": "02.01.2027 19:08 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 328179,
+      "text": "Больше Солдатское\nЛюбимовка\nИ близлежащие\nОпасность по БПЛА\nКурская область",
+      "ts": 1798905552,
+      "time_label": "02.01.2027 18:59 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
       "msg_id": 328178,
       "text": "Скадовск\nСкадовский район\nОпасность по БПЛА с севера\nХерсонская область РФ",
       "ts": 1798905122,
@@ -1937,6 +2002,14 @@
       "time_label": "02.01.2027 17:37 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 118124,
+      "text": "📡\nТочные данные 24/7 — благодаря каждому из вас.\nМы не зарабатываем на безопасности, мы помогаем её обеспечить.\n🙌\nСпасибо всем, кто ценит наш труд. Ваша поддержка помогает нам быть в строю каждую ночь.\nПоддержать канал:\n👉\nhttps://clck.ru/3VgBJu",
+      "ts": 1798900468,
+      "time_label": "02.01.2027 17:34 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
     },
     {
       "msg_id": 328155,
@@ -2369,30 +2442,6 @@
       "time_label": "02.01.2027 13:58 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 328110,
-      "text": "Селидово и далее на Юго-Восток\nФиксация БПЛА\nДНР",
-      "ts": 1798887276,
-      "time_label": "02.01.2027 13:54 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 118120,
-      "text": "Воронежская область\nВнимание по БПЛА",
-      "ts": 1798886465,
-      "time_label": "02.01.2027 13:41 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 328108,
-      "text": "Старобельск и близлежащие\nОпасность по БПЛА с запада\nЛНР",
-      "ts": 1798884738,
-      "time_label": "02.01.2027 13:12 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2402,15 +2451,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798905122,
-  "last_event_at": "2027-01-02T15:52:02Z",
-  "fetched_at": "2027-01-02T16:00:04.126674Z",
+  "timestamp": 1798906087,
+  "last_event_at": "2027-01-02T16:08:07Z",
+  "fetched_at": "2027-01-02T16:10:03.261312Z",
   "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2027-01-02T16:00:04.126674Z",
-    "source_age_seconds": 482,
-    "city_count": 51,
-    "region_count": 9,
+    "generated_at": "2027-01-02T16:10:03.261312Z",
+    "source_age_seconds": 116,
+    "city_count": 52,
+    "region_count": 10,
     "feed_count": 80
   }
 }
