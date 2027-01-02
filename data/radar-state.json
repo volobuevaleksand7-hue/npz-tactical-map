@@ -102,6 +102,30 @@
       "last_event_ts": 1798888606,
       "source_text": "02.01.2027 14:16 МСК\nПриграничные районы Курской области, Брянской области, Белгородской области - опасность по БПЛА. По всем остальным регионам обстановка спокойная. 📡 Локатор России - @locatorru\n\n01.01.2027 19:19 МСК\nФокинский район Брянская область Опасность по МВШ"
     },
+    "Луганская Народная Республика": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": true,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#d8c06a",
+      "last_event_ts": 1798898918,
+      "source_text": "02.01.2027 17:08 МСК\nОпасность по БПЛА со стороны северной части ЛНР. 📡 Локатор России - @locatorru"
+    },
     "Севастополь": {
       "bpla": false,
       "bplaDim": false,
@@ -1655,6 +1679,14 @@
   "airport_markers": [],
   "recent_messages": [
     {
+      "msg_id": 101166,
+      "text": "Опасность по БПЛА со стороны северной части ЛНР.\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1798898918,
+      "time_label": "02.01.2027 17:08 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
+    {
       "msg_id": 328142,
       "text": "Скадовский район\nОпасность по БПЛА сохраняется\nМеры безопасности\nХерсонская область РФ",
       "ts": 1798898296,
@@ -2285,14 +2317,6 @@
       "time_label": "02.01.2027 11:32 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 328075,
-      "text": "Спартак\nДонецкий аэропорт и близлежащие\nОпасность по БПЛА\nПовторно\nДНР",
-      "ts": 1798878708,
-      "time_label": "02.01.2027 11:31 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2302,15 +2326,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798898296,
-  "last_event_at": "2027-01-02T13:58:16Z",
-  "fetched_at": "2027-01-02T14:00:03.837169Z",
-  "poll_interval_sec": 10,
+  "timestamp": 1798898918,
+  "last_event_at": "2027-01-02T14:08:38Z",
+  "fetched_at": "2027-01-02T14:10:03.576186Z",
+  "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2027-01-02T14:00:03.837169Z",
-    "source_age_seconds": 107,
+    "generated_at": "2027-01-02T14:10:03.576186Z",
+    "source_age_seconds": 85,
     "city_count": 47,
-    "region_count": 9,
+    "region_count": 10,
     "feed_count": 80
   }
 }
