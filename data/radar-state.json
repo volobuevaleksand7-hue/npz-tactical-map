@@ -6,6 +6,30 @@
   "upstream_type": "state",
   "upstream_version": 23,
   "regions": {
+    "Ростовская область": {
+      "bpla": false,
+      "bplaDim": false,
+      "attention": false,
+      "danger": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "bplaFill": false,
+      "uabFill": false,
+      "mvshFill": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798881676,
+      "source_text": "02.01.2027 12:21 МСК\nТаганрог и близлежащие Ракетная опасность Ростовская область"
+    },
     "Донецкая Народная Республика": {
       "bpla": false,
       "bplaDim": false,
@@ -91,16 +115,16 @@
       "uabFill": false,
       "mvshFill": false,
       "fpv": false,
-      "rocket": false,
-      "rocket_level": false,
+      "rocket": true,
+      "rocket_level": true,
       "aviation": false,
       "pvo": false,
       "explosionOnRegion": false,
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
-      "fill": "#d8c06a",
-      "last_event_ts": 1798881447,
-      "source_text": "02.01.2027 12:17 МСК\nНовоайдарский МО Старобельский МО Сватовский МО Опасность по БПЛА ЛНР"
+      "fill": "#dc2626",
+      "last_event_ts": 1798882136,
+      "source_text": "02.01.2027 12:20 МСК\nЛНР Ракетная опасность\n\n02.01.2027 12:28 МСК\nТрасса Луганск-Алчевск Опасность по БПЛА ЛНР"
     },
     "Севастополь": {
       "bpla": false,
@@ -425,6 +449,31 @@
       "source_text": "02.01.2027 04:35 МСК\nШульгинка Старобельский МО Тревога по БПЛА Меры безопасности ЛНР"
     },
     {
+      "key": "старобельск|луганская народная республика",
+      "name": "Старобельск",
+      "lat": 49.282243,
+      "lon": 38.897393,
+      "region": "Луганская Народная Республика",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798881708,
+      "source_text": "02.01.2027 12:21 МСК\nСтаробельск и близлежащие Тревога по БПЛА ЛНР"
+    },
+    {
       "key": "приморский посад|запорожская область",
       "name": "Приморский Посад",
       "lat": 46.614723,
@@ -448,6 +497,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798848953,
       "source_text": "02.01.2027 03:15 МСК\nВладимировка Строгановка Приморский Посад Опасность по БПЛА Запорожская область РФ"
+    },
+    {
+      "key": "таганрог|ростовская область",
+      "name": "Таганрог",
+      "lat": 47.215495,
+      "lon": 38.928362,
+      "region": "Ростовская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798881676,
+      "source_text": "02.01.2027 12:21 МСК\nТаганрог и близлежащие Ракетная опасность Ростовская область"
     },
     {
       "key": "лазурное|херсонская область",
@@ -1823,6 +1897,31 @@
       "fill": "#ea580c",
       "last_event_ts": 1798879959,
       "source_text": "02.01.2027 11:52 МСК\nЖирятино Брянская обл фиксация бпла в направлении Сеща Брянская область"
+    },
+    {
+      "key": "азов|ростовская область",
+      "name": "Азов",
+      "lat": 47.1069,
+      "lon": 39.41486,
+      "region": "Ростовская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": false,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": true,
+      "rocket_level": true,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#dc2626",
+      "last_event_ts": 1798881627,
+      "source_text": "02.01.2027 12:20 МСК\nТаганрог, Азов и близлежащие, Ростовская область - ракетная опасность! 📡 Локатор России - @locatorru"
     }
   ],
   "districts": {
@@ -2154,6 +2253,78 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 328095,
+      "text": "Трасса Луганск-Алчевск\nОпасность по БПЛА\nЛНР",
+      "ts": 1798882136,
+      "time_label": "02.01.2027 12:28 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 328094,
+      "text": "Старобельск и близлежащие\nТревога по БПЛА\nЛНР",
+      "ts": 1798881708,
+      "time_label": "02.01.2027 12:21 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 328093,
+      "text": "Таганрог и близлежащие\nРакетная опасность\nРостовская область",
+      "ts": 1798881676,
+      "time_label": "02.01.2027 12:21 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 328092,
+      "text": "Часов Яр и далее на Юго-Восток фиксация БПЛА противника\nДНР",
+      "ts": 1798881651,
+      "time_label": "02.01.2027 12:20 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 101161,
+      "text": "Таганрог, Азов и близлежащие, Ростовская область - ракетная опасность!\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1798881627,
+      "time_label": "02.01.2027 12:20 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
+    {
+      "msg_id": 118116,
+      "text": "Ростовская область\nРакетная опасность",
+      "ts": 1798881626,
+      "time_label": "02.01.2027 12:20 МСК",
+      "source_id": "vrv_radar",
+      "source_label": "ВРВ"
+    },
+    {
+      "msg_id": 101160,
+      "text": "Ростовская область - ракетная опасность!\n📡\nЛокатор России -\n@locatorru",
+      "ts": 1798881607,
+      "time_label": "02.01.2027 12:20 МСК",
+      "source_id": "locatorru",
+      "source_label": "Локатор России"
+    },
+    {
+      "msg_id": 328091,
+      "text": "ЛНР\nРакетная опасность",
+      "ts": 1798881603,
+      "time_label": "02.01.2027 12:20 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 328090,
+      "text": "Ростовская область\nРакетная опасность",
+      "ts": 1798881553,
+      "time_label": "02.01.2027 12:19 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 328089,
       "text": "Новоайдарский МО\nСтаробельский МО\nСватовский МО\nОпасность по БПЛА\nЛНР",
@@ -2721,78 +2892,6 @@
       "time_label": "02.01.2027 08:28 МСК",
       "source_id": "vrv_radar",
       "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 328026,
-      "text": "Воронежская область\nотбой опасности по БПЛА",
-      "ts": 1798867674,
-      "time_label": "02.01.2027 08:27 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 328025,
-      "text": "Р—280\nАкимовка- Мелитополь Мелитополь-Владимировка Владимировка-Приморск Приморск-Бердянск Бердянск-Червоное Поле\nЗапорожская область РФ\nопасность по БПЛА",
-      "ts": 1798867666,
-      "time_label": "02.01.2027 08:27 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 118109,
-      "text": "Тульская область\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1798867658,
-      "time_label": "02.01.2027 08:27 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 118108,
-      "text": "Воронежская область\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1798867623,
-      "time_label": "02.01.2027 08:27 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 10057,
-      "text": "⬜️\nАэропорты\n—\nКАЛУГА\n(Грабцево)\n—\nТАМБОВ\n(Донское)\n✈️\nСНЯТЫ\nограничения на прием и выпуск\nвоздушных судов.\n✈️\nОграничения вводили для обеспечения безопасности полетов.\n✈\nГоворит Росавиация\n|\nMАХ",
-      "ts": 1798867620,
-      "time_label": "02.01.2027 08:27 МСК",
-      "source_id": "favt_info",
-      "source_label": "Росавиация"
-    },
-    {
-      "msg_id": 118107,
-      "text": "Тамбовская область\nОтбой опасности по БПЛА\nКарта опасностей -\nradar-vrv.ru",
-      "ts": 1798867593,
-      "time_label": "02.01.2027 08:26 МСК",
-      "source_id": "vrv_radar",
-      "source_label": "ВРВ"
-    },
-    {
-      "msg_id": 328024,
-      "text": "Липецкая область\nотбой по бпла",
-      "ts": 1798867503,
-      "time_label": "02.01.2027 08:25 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 328023,
-      "text": "Орловская область\nотбой опасности по БПЛА",
-      "ts": 1798867435,
-      "time_label": "02.01.2027 08:23 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 328022,
-      "text": "Акимовка\nМелитопольский район и далее на юг\nЗапорожская область РФ\nопасность по БПЛА",
-      "ts": 1798867410,
-      "time_label": "02.01.2027 08:23 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -2802,15 +2901,15 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798881447,
-  "last_event_at": "2027-01-02T09:17:27Z",
-  "fetched_at": "2027-01-02T09:20:04.356651Z",
+  "timestamp": 1798882136,
+  "last_event_at": "2027-01-02T09:28:56Z",
+  "fetched_at": "2027-01-02T09:30:03.130372Z",
   "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2027-01-02T09:20:04.356651Z",
-    "source_age_seconds": 157,
-    "city_count": 64,
-    "region_count": 9,
+    "generated_at": "2027-01-02T09:30:03.130372Z",
+    "source_age_seconds": 67,
+    "city_count": 67,
+    "region_count": 10,
     "feed_count": 80
   }
 }
