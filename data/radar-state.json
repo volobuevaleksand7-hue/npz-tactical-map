@@ -75,8 +75,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1798870482,
-      "source_text": "02.01.2027 09:14 МСК\nЮго-запад Токмак по направлению Астраханка Фиксация БПЛА Принять меры безопасности Запорожская область РФ"
+      "last_event_ts": 1798870944,
+      "source_text": "02.01.2027 09:22 МСК\nКонстантиновка Садовое Мордвиновка Запорожская область РФ опасность по БПЛА принять меры безопасности"
     },
     "Брянская область": {
       "bpla": false,
@@ -231,7 +231,7 @@
       "uabDim": false,
       "mvsh": false,
       "mvshDim": false,
-      "bplaFill": false,
+      "bplaFill": true,
       "uabFill": false,
       "mvshFill": true,
       "fpv": false,
@@ -243,8 +243,8 @@
       "bplaLaunchAnim": false,
       "rocketOnRegion": false,
       "fill": "#d8c06a",
-      "last_event_ts": 1798841090,
-      "source_text": "02.01.2027 01:04 МСК\nТомаровка И близлежащие Яковлевский МО Опасность по МРШ Белгородская область"
+      "last_event_ts": 1798871029,
+      "source_text": "02.01.2027 09:23 МСК\nБелгородский МО Белгородская область Опасность по БПЛА\n\n02.01.2027 01:04 МСК\nТомаровка И близлежащие Яковлевский МО Опасность по МРШ Белгородская область"
     }
   },
   "cities": [
@@ -2447,9 +2447,59 @@
       "fill": "#ea580c",
       "last_event_ts": 1798870482,
       "source_text": "02.01.2027 09:14 МСК\nЮго-запад Токмак по направлению Астраханка Фиксация БПЛА Принять меры безопасности Запорожская область РФ"
+    },
+    {
+      "key": "константиновка|запорожская область",
+      "name": "Константиновка",
+      "lat": 46.81778,
+      "lon": 35.42424,
+      "region": "Запорожская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "bplaLaunchAnim": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798870944,
+      "source_text": "02.01.2027 09:22 МСК\nКонстантиновка Садовое Мордвиновка Запорожская область РФ опасность по БПЛА принять меры безопасности"
     }
   ],
   "districts": {
+    "RUS.7.4_1": {
+      "gid_2": "RUS.7.4_1",
+      "name_ru": "Белгородский район",
+      "region_ru": "Белгородская область",
+      "bpla": false,
+      "bplaDim": false,
+      "danger": true,
+      "attention": false,
+      "uab": false,
+      "uabDim": false,
+      "mvsh": false,
+      "mvshDim": false,
+      "fpv": false,
+      "rocket": false,
+      "rocket_level": false,
+      "rocketFixed": false,
+      "aviation": false,
+      "pvo": false,
+      "explosionOnRegion": false,
+      "bplaLaunchAnim": false,
+      "rocketOnRegion": false,
+      "fill": "#ea580c",
+      "last_event_ts": 1798871029,
+      "source_text": "02.01.2027 09:23 МСК\nБелгородский МО Белгородская область Опасность по БПЛА"
+    },
     "RUS.8.28_1": {
       "gid_2": "RUS.8.28_1",
       "name_ru": "Выгоничский район",
@@ -2878,6 +2928,22 @@
   },
   "airport_markers": [],
   "recent_messages": [
+    {
+      "msg_id": 328046,
+      "text": "Белгородский МО\nБелгородская область\nОпасность по БПЛА",
+      "ts": 1798871029,
+      "time_label": "02.01.2027 09:23 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
+    {
+      "msg_id": 328045,
+      "text": "Константиновка\nСадовое\nМордвиновка\nЗапорожская область РФ\nопасность по БПЛА\nпринять меры безопасности",
+      "ts": 1798870944,
+      "time_label": "02.01.2027 09:22 МСК",
+      "source_id": "lpr1_treugolnik",
+      "source_label": "ЛПР"
+    },
     {
       "msg_id": 328044,
       "text": "Юго-запад Токмак по направлению Астраханка\nФиксация БПЛА\nПринять меры безопасности\nЗапорожская область РФ",
@@ -3501,22 +3567,6 @@
       "time_label": "02.01.2027 06:49 МСК",
       "source_id": "lpr1_treugolnik",
       "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 327989,
-      "text": "Новофедоровка\nТревога по БПЛА\nРеспублика Крым",
-      "ts": 1798861442,
-      "time_label": "02.01.2027 06:44 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
-    },
-    {
-      "msg_id": 327988,
-      "text": "Фатеж\nИ далее в направлении\nЗолотухино\nТревога по реактивным БПЛА\nМеры безопасности\nКурская область",
-      "ts": 1798861121,
-      "time_label": "02.01.2027 06:38 МСК",
-      "source_id": "lpr1_treugolnik",
-      "source_label": "ЛПР"
     }
   ],
   "sources": [
@@ -3526,14 +3576,14 @@
       "url": "https://radar-map.ru/"
     }
   ],
-  "timestamp": 1798870482,
-  "last_event_at": "2027-01-02T06:14:42Z",
-  "fetched_at": "2027-01-02T06:20:03.874677Z",
+  "timestamp": 1798871029,
+  "last_event_at": "2027-01-02T06:23:49Z",
+  "fetched_at": "2027-01-02T06:30:04.078839Z",
   "poll_interval_sec": 20,
   "meta": {
-    "generated_at": "2027-01-02T06:20:03.874677Z",
-    "source_age_seconds": 321,
-    "city_count": 88,
+    "generated_at": "2027-01-02T06:30:04.078839Z",
+    "source_age_seconds": 375,
+    "city_count": 89,
     "region_count": 10,
     "feed_count": 80
   }
